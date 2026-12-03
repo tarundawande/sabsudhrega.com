@@ -1,0 +1,1251 @@
+{
+  "p1bProfile": "Professional profile",
+  "p1bCompany": "Company profile",
+  "p1bDemo": "Fictional demo · Illustrative photos, work and reviews",
+  "p1bNotVerified": "Demo — not verified",
+  "p1bVerification": "Verification explained",
+  "p1bVerificationBody": "This is a fictional demo profile. Identity, qualifications, business status and GST have not been verified. Illustrative stock photos do not identify real providers. Public credential examples below are not genuine certificates.",
+  "p1bExperience": "Years of experience",
+  "p1bBusinessYears": "Years in business",
+  "p1bCompleted": "Completed work",
+  "p1bTeam": "Team capacity",
+  "p1bServices": "Services & pricing",
+  "p1bPortfolio": "Work portfolio",
+  "p1bReviews": "Ratings & reviews",
+  "p1bAbout": "About & expertise",
+  "p1bAvailability": "Availability & coverage",
+  "p1bLanguages": "Languages spoken",
+  "p1bCredentials": "Qualifications & public credentials",
+  "p1bBusiness": "Business information",
+  "p1bBranches": "Service branches",
+  "p1bCapabilities": "Residential & commercial service capability",
+  "p1bGst": "GST status: not verified in this demo. Confirm tax treatment in the quotation.",
+  "p1bAmc": "AMC & maintenance",
+  "p1bAmcBody": "Sample maintenance plans are available for eligible services. Equipment, visit frequency, exclusions and price require an agreed quotation. No contract is created here.",
+  "p1bWarranty": "Warranty & service terms",
+  "p1bQuote": "Request quotation",
+  "p1bAllWork": "View all work",
+  "p1bAllServices": "View all services",
+  "p1bService": "Service details",
+  "p1bScope": "Scope of work",
+  "p1bIncluded": "What's included",
+  "p1bExcluded": "Not included",
+  "p1bDuration": "Estimated duration",
+  "p1bPriceNote": "Illustrative INR prices · Not a final quotation",
+  "p1bFixed": "Fixed sample price",
+  "p1bStarting": "Starting price",
+  "p1bInspection": "Inspection charge",
+  "p1bQuotation": "Quotation required",
+  "p1bVisitFee": "Visit charge",
+  "p1bNoExtraVisit": "No additional visit fee in this sample",
+  "p1bConfirmFee": "Confirm visit charges before accepting a quote",
+  "p1bApplies": "Suitable for",
+  "p1bEligible": "AMC eligible · Ask for a maintenance quote",
+  "p1bChooseService": "Choose the service you need",
+  "p1bContinueSelected": "Continue with your selected service",
+  "p1bRequestNotice": "This entry saves a local demo requirement only. No professional is contacted and no booking, slot, quote or payment is confirmed.",
+  "p1bChat": "Chat",
+  "p1bChatBody": "A secure conversation for this professional requires a connected messaging service. No message has been sent. Your selected profile is preserved; an unrelated inbox will not be opened.",
+  "p1bShare": "Share profile",
+  "p1bShareBody": "Public profile links require backend integration. You can copy this local demo reference; it is not a public website or a delivered message.",
+  "p1bCopy": "Copy demo reference",
+  "p1bCopied": "Demo reference copied",
+  "p1bReport": "Report profile",
+  "p1bReportHint": "Describe the profile issue. This is a local draft, not a submitted complaint.",
+  "p1bSaveDraft": "Save local report draft",
+  "p1bDraftSaved": "Draft saved on this device. No report was submitted.",
+  "p1bEnterReport": "Enter at least 10 characters",
+  "p1bProject": "Project details",
+  "p1bCompletion": "Sample completion date",
+  "p1bLocation": "General project location",
+  "p1bEquipment": "Materials & equipment",
+  "p1bHighlights": "Project highlights",
+  "p1bRelated": "Related service",
+  "p1bFeedback": "Sample customer feedback",
+  "p1bBeforeAfter": "Before & after",
+  "p1bBefore": "Before",
+  "p1bAfter": "After",
+  "p1bNoPair": "No before/after photo pair provided for this sample project.",
+  "p1bPhotoUnavailable": "Photo unavailable",
+  "p1bPhotos": "Project photos",
+  "p1bNoReviews": "No sample reviews yet",
+  "p1bNoReviewHint": "No reviews match this selection. Clear the rating filter or explore another sample profile.",
+  "p1bNewest": "Newest first",
+  "p1bHighest": "Highest rating",
+  "p1bLowest": "Lowest rating",
+  "p1bAllRatings": "All ratings",
+  "p1bResponse": "Sample professional response",
+  "p1bUnavailable": "This record is unavailable or does not belong to this professional.",
+  "p1bRetry": "Could not load this profile. Try again.",
+  "p1bEmptyServices": "No public services listed yet",
+  "p1bEmptyPortfolio": "No public projects listed yet",
+  "p1bPublicOnly": "Public demo information only · No private employee, identity or financial documents",
+  "discoverDemo": "Demo marketplace · Illustrative photos and ratings",
+  "discoverWork": "Top Professionals & Their Work",
+  "discoverWorkHint": "Meet the people and teams behind sample projects.",
+  "discoverViewWork": "View work",
+  "discoverViewAll": "All categories",
+  "discoverResults": "Matching professionals",
+  "discoverRecent": "Recent searches",
+  "discoverSuggestions": "Suggestions",
+  "discoverClear": "Clear",
+  "discoverLocal": "Selected city only",
+  "discoverAnyCity": "All demo cities",
+  "discoverSort": "Sort by",
+  "discoverRelevant": "Local first",
+  "discoverRating": "Highest rating",
+  "discoverExperience": "Most experienced",
+  "discoverEmpty": "No matching demo professionals. Try another city, search or filter.",
+  "discoverUnavailable": "This professional is unavailable.",
+  "discoverRetry": "Try again",
+  "discoverLoadError": "Couldn’t load local discovery data.",
+  "discoverSave": "Save professional",
+  "discoverSaved": "Saved professional",
+  "discoverDemoSettings": "Demo data settings",
+  "discoverSelected": "Selected service",
+  "discoverBrowse": "Browse services",
+  "discoverSearchAll": "Search all results",
+  "discoverQuote": "Quote on request",
+  "discoverNoWork": "No sample projects available.",
+  "discoverCityHint": "Demo location",
+  "discoverReviews": "sample reviews",
+  "@@locale": "en",
+  "appTitle": "Sabsudhrega",
+  "tagline": "Har Kaam Ka, Sahi Technician.",
+  "welcomeTitle": "Welcome to Sabsudhrega",
+  "serviceProfessionalRegistration": "Service professional registration",
+  "mobileOrEmailLabel": "Mobile number or email",
+  "mobileOrEmailHint": "9876543210 or you@example.com",
+  "continueButton": "Continue",
+  "validationEmpty": "Enter your mobile number or email address.",
+  "validationEmail": "Enter a valid email address.",
+  "validationMobile": "Enter a valid 10-digit mobile number.",
+  "orDivider": "OR",
+  "continueWithGoogle": "Continue with Google",
+  "continueWithApple": "Continue with Apple",
+  "continueWithFacebook": "Continue with Facebook",
+  "continueAsGuest": "Continue as Guest",
+  "providerCtaTitle": "Are you a Service Professional?",
+  "providerCtaSubtitle": "Join as an Individual Technician or Business",
+  "footerCopyright": "© TEETASK. All rights reserved.",
+  "termsAndConditions": "Terms & Conditions",
+  "termsComingSoon": "Terms & Conditions coming soon.",
+  "verificationContinue": "Verification will continue in the next step.",
+  "providerRegistrationContinue": "Service professional registration will continue after authentication.",
+  "googleComingSoon": "Google sign-in coming soon.",
+  "appleComingSoon": "Apple sign-in coming soon.",
+  "facebookComingSoon": "Facebook sign-in coming soon.",
+  "customerHomeTitle": "Customer Home",
+  "browseAsGuest": "Browse services as a guest.",
+  "languageSelectorTitle": "Choose Language",
+  "searchLanguages": "Search languages",
+  "popularLanguages": "Popular",
+  "indianLanguages": "Indian Languages",
+  "internationalLanguages": "International Languages",
+  "selectedLanguage": "Selected language",
+  "comingSoon": "Coming soon",
+  "languageUpdated": "Language updated.",
+  "continueWithMobile": "Continue with Mobile Number",
+  "continueWithEmail": "Continue with Email",
+  "mobileLoginTitle": "Continue with Mobile Number",
+  "countryCodeLabel": "Country code",
+  "mobileNumberLabel": "Mobile number",
+  "emailLoginTitle": "Continue with Email",
+  "emailLabel": "Email address",
+  "accountTypeSelectionTitle": "Create Account",
+  "accountTypeSelectionSubtitle": "How would you like to join Sabsudhrega?",
+  "individualCustomerTitle": "I Need a Service",
+  "individualCustomerDescription": "Find trusted technicians for home or personal work.",
+  "individualTechnicianTitle": "I Am a Technician",
+  "individualTechnicianDescription": "Get work through your skills and services.",
+  "serviceProviderCompanyTitle": "My Service Company",
+  "serviceProviderCompanyDescription": "Manage your company, team and services.",
+  "corporateCustomerCompanyTitle": "My Company Needs Maintenance",
+  "corporateCustomerCompanyDescription": "Manage AMC, equipment and maintenance requests.",
+  "accountTypeNextStep": "Next steps for this account type will be available soon.",
+  "accountTypeSelectionHeading": "Choose Your Account Type",
+  "accountTypeIndividualCustomerTitle": "Individual Customer",
+  "accountTypeIndividualCustomerDescription": "Book services for your home or personal work.",
+  "accountTypeIndividualTechnicianTitle": "Individual Technician",
+  "accountTypeIndividualTechnicianDescription": "I do repair or service work and want to get jobs.",
+  "accountTypeServiceProviderTitle": "Service Provider Company / Business",
+  "accountTypeServiceProviderDescription": "My company or business provides services to customers.",
+  "accountTypeCorporateCustomerTitle": "Corporate Customer Company (AMC Customer)",
+  "accountTypeCorporateCustomerDescription": "My company needs AMC and maintenance for its equipment.",
+  "accountTypePlaceholderBadge": "Registration coming soon",
+  "accountTypePlaceholderNote": "This registration form is not ready yet. No account has been created - your account will be created only after this form is completed.",
+  "individualCustomerRegistrationTitle": "Individual Customer Registration",
+  "fullNameLabel": "Full Name",
+  "fullNameHint": "Enter your full name",
+  "fullNameRequired": "Full name is required.",
+  "verifiedMobileLabel": "Verified Mobile Number",
+  "verifiedEmailLabel": "Verified Email",
+  "verifiedIndicator": "Verified",
+  "notAvailable": "Not available",
+  "savedAddressSection": "Registered Address",
+  "addAddress": "Add Address",
+  "saveAddress": "Save Address",
+  "addressLabel": "Address Label",
+  "homeLabel": "Home",
+  "officeLabel": "Office",
+  "otherLabel": "Other",
+  "stateLabel": "State",
+  "cityLabel": "City",
+  "areaLabel": "Area / Locality",
+  "pincodeLabel": "Pincode",
+  "fullAddressLabel": "Full Address (optional)",
+  "defaultAddress": "Default address",
+  "requiredField": "This field is required.",
+  "pincodeInvalid": "Enter a valid 6-digit pincode.",
+  "atLeastOneAddress": "Add at least one saved address.",
+  "currentServiceLocationSection": "Current Service Location",
+  "useCurrentGpsLocation": "Use Current GPS Location",
+  "gpsPermissionMessage": "Location permission is requested only after you choose this option.",
+  "chooseSavedAddress": "Choose Saved Address",
+  "searchAnotherLocation": "Search Another Location",
+  "selectedServiceLocation": "Selected service location",
+  "changeLocation": "Change Location",
+  "noServiceLocationSelected": "No service location selected.",
+  "reviewRegistration": "Review Registration",
+  "temporaryReviewTitle": "Registration Review",
+  "temporaryReviewMessage": "This is a temporary review screen. No account has been created.",
+  "editRegistration": "Edit",
+  "verifiedMobileUnavailable": "Verified mobile number will appear here.",
+  "verifiedEmailUnavailable": "Verified email will appear here if available.",
+  "otpVerificationTitle": "OTP Verification",
+  "verifyButton": "Verify",
+  "resendOtp": "Resend OTP",
+  "incorrectOtp": "Incorrect OTP. Use 123456 for the demo.",
+  "demoAuthDisabled": "Demo authentication is disabled in this build.",
+  "serviceProfessionalSelectionTitle": "Join as a Service Professional",
+  "serviceProfessionalSelectionSubtitle": "Choose how you want to register on Sabsudhrega.",
+  "addressSectionTitle": "Your Address",
+  "addressSectionSubtitle": "Enter your PIN code to find your location automatically.",
+  "pincodeInputLabel": "PIN Code",
+  "pincodeLookupLoading": "Finding your location...",
+  "pincodeInvalidError": "Enter a valid 6-digit PIN code.",
+  "pincodeNotFoundError": "No post office found for this PIN code. Check the PIN code and try again.",
+  "pincodeNetworkError": "Network error. Check your internet connection and try again.",
+  "pincodeApiError": "Could not fetch location details. Please try again.",
+  "retryButton": "Retry",
+  "districtLabel": "District",
+  "postOfficeLabel": "Post Office / Area",
+  "selectPostOfficeHint": "Select Post Office / Area",
+  "postOfficeRequiredError": "Select your Post Office / Area.",
+  "houseNumberLabel": "House / Flat / Door Number",
+  "buildingLabel": "Building / Apartment / Society",
+  "streetLabel": "Street / Road / Locality",
+  "landmarkLabel": "Landmark",
+  "optionalField": "Optional",
+  "houseNumberRequiredError": "House / Flat / Door Number is required.",
+  "streetRequiredError": "Street / Road / Locality is required.",
+  "autoFilledFromPincode": "Filled automatically from your PIN code",
+  "addressSavedMessage": "Address saved.",
+  "fullNameInvalidError": "Enter your full name (at least 2 characters).",
+  "registrationPendingMessage": "Registration will be completed once the Sabsudhrega backend is connected. Your details are saved in this review only.",
+  "locationDetailsLabel": "Location Details (from PIN code)",
+  "personalDetailsLabel": "Personal Details",
+  "aadhaarHelp": "Your Aadhaar number is used only to verify your identity.",
+  "aadhaarHint": "12-digit Aadhaar number",
+  "aadhaarInvalidError": "Enter a valid 12-digit Aadhaar number.",
+  "aadhaarLabel": "Aadhaar Number",
+  "addAnotherCoverage": "Add another coverage area",
+  "addButton": "Add",
+  "addCoverageArea": "Add coverage area",
+  "addWorkLocationAsCoverage": "Add work location as a coverage area",
+  "addressAndCoverageLabel": "Address & Coverage",
+  "addressProofLabel": "Address Proof",
+  "addressProofRequired": "Address proof document is required.",
+  "backButton": "Back",
+  "cameraOption": "Camera",
+  "cancelOption": "Cancel",
+  "catalogLoadError": "Could not load services. Please try again.",
+  "categoriesLabel": "Categories",
+  "changeButton": "Change",
+  "changePhotoButton": "Change photo",
+  "chooseDocumentSource": "Add document",
+  "choosePhotoButton": "Choose photo",
+  "choosePhotoSource": "Add photo",
+  "chooseSubcategoriesHint": "Choose one or more sub-services",
+  "completeAllSectionsMessage": "Complete the highlighted sections before continuing.",
+  "continueLater": "Continue later",
+  "coverageAlreadyAdded": "This coverage area is already added.",
+  "coverageAreasSubtitle": "Areas where you can take jobs",
+  "coverageAreasTitle": "Coverage Areas",
+  "coverageEmptyHint": "No coverage areas added yet.",
+  "coverageFormHelper": "Enter a PIN code for an area you serve.",
+  "coverageFormTitle": "Add a coverage area",
+  "coverageRequiredError": "Add at least one coverage area.",
+  "dashboardRestrictedNote": "You can browse the app, but taking jobs starts after your profile is approved.",
+  "documentUploadHint": "Upload a clear photo or PDF of your document.",
+  "doneButton": "Done",
+  "amcDraftSavedMessage": "AMC enquiry draft saved locally.",
+  "amcBranchLabel": "Branch",
+  "amcFrequencyLabel": "Visit frequency",
+  "reviewAmcButton": "Review enquiry",
+  "saveAmcDraftButton": "Save draft",
+  "reviewAmcTitle": "Review AMC enquiry",
+  "providerLabel": "Provider",
+  "notProvidedLabel": "Not provided",
+  "editAmcButton": "Edit enquiry",
+  "enquiryIdLabel": "Enquiry ID",
+  "myAmcEnquiriesTitle": "My AMC enquiries",
+  "noAmcEnquiriesMessage": "No AMC enquiries yet.",
+  "enquiryDetailsTitle": "Enquiry details",
+  "amcStatusLabel": "Status",
+  "amcStatusTrackingTitle": "Status tracking",
+  "simulateNextStatusButton": "Simulate next status",
+  "amcStatusDraft": "Draft",
+  "amcStatusSubmitted": "Submitted",
+  "amcStatusUnderReview": "Under review",
+  "amcStatusQuoted": "Quote received",
+  "amcStatusAccepted": "Accepted",
+  "draftRestoredMessage": "Draft restored. Finish the remaining steps.",
+  "draftSavedMessage": "Draft saved. You can continue later.",
+  "fileOption": "File",
+  "galleryOption": "Gallery",
+  "identityProofLabel": "Identity Proof",
+  "identityProofRequired": "Identity proof document is required.",
+  "individualTechnicianRegistrationTitle": "Individual Technician Registration",
+  "kycDetailsLabel": "KYC Details",
+  "kycPendingNote": "Your KYC is reviewed by the Sabsudhrega team after you submit.",
+  "kycStatusLabel": "KYC Status",
+  "kycStatusPending": "Pending",
+  "kycStatusRejected": "Rejected",
+  "kycStatusVerified": "Verified",
+  "kycVerificationPendingNote": "Your KYC documents are being verified.",
+  "kycVerificationSubtitle": "Enter your identity details and upload the required documents",
+  "kycVerificationTitle": "KYC Verification",
+  "legalNameLabel": "Legal Name (as on ID)",
+  "noServicesFound": "No services match your search.",
+  "notAddedLabel": "Not added",
+  "notApplicableLabel": "N/A",
+  "panHint": "e.g. ABCDE1234F",
+  "panInvalidError": "Enter a valid PAN (e.g. ABCDE1234F).",
+  "panLabel": "PAN Number",
+  "personalDetailsSubtitle": "Your basic details, as customers will see them",
+  "photoNotAdded": "No photo added",
+  "profilePhotoHelp": "Use a clear photo of your face. Customers see this on your profile.",
+  "profilePhotoRequired": "Profile photo is required.",
+  "profilePhotoStepSubtitle": "Add a clear photo so customers recognize you",
+  "profilePhotoSubtitle": "A clear photo helps customers trust you",
+  "profilePhotoTitle": "Profile Photo",
+  "registrationReviewIntro": "Check your details before submitting. Tap Edit to change anything.",
+  "registrationSubmittedNote": "Your registration has been submitted.",
+  "registrationSuccessTitle": "Registration Submitted!",
+  "removeButton": "Remove",
+  "removePhotoButton": "Remove photo",
+  "reviewIncompleteHint": "Some sections are incomplete. Tap Edit to finish them.",
+  "reviewRegistrationTitle": "Review Registration",
+  "searchServicesHint": "Search services",
+  "selectServicesSubtitle": "Pick the services you want to offer",
+  "selectServicesTitle": "Select Services",
+  "selectedCountLabel": "{count} selected",
+  "@selectedCountLabel": {
+    "description": "",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "selectedServicesLabel": "Selected Services",
+  "servicesRequiredError": "Select at least one service and one sub-service.",
+  "stepProgress": "Step {current} of {total}",
+  "@stepProgress": {
+    "description": "",
+    "placeholders": {
+      "current": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "subcategoriesLabel": "Sub-services",
+  "subcategoryCountLabel": "{count} sub-services",
+  "@subcategoryCountLabel": {
+    "description": "",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "submitRegistration": "Submit Registration",
+  "takePhotoButton": "Take a photo",
+  "workAddressLabel": "Work Address",
+  "workLocationSubtitle": "Where you work and the areas you serve",
+  "workLocationTitle": "Work Location",
+  "addBranchButton": "Add branch",
+  "addLogoButton": "Add company logo",
+  "addTeamButton": "Add team",
+  "alternateContactHint": "Alternate phone or email",
+  "alternateContactLabel": "Alternate Contact",
+  "atLeastOneBranchError": "Add at least one branch.",
+  "authorizedPersonFullNameHint": "Full name of the authorized person",
+  "authorizedPersonFullNameLabel": "Full Name",
+  "authorizedPersonIdLabel": "Authorized Person ID Proof",
+  "authorizedPersonSubtitle": "Who is registering this company",
+  "authorizedPersonTitle": "Authorized Person Details",
+  "branchContactPersonHint": "Contact person at this branch",
+  "branchContactPersonLabel": "Contact Person",
+  "branchEmailHint": "branch@example.com",
+  "branchEmailLabel": "Branch Email",
+  "branchNameHint": "e.g. Head Office, Pune Branch",
+  "branchNameLabel": "Branch Name",
+  "branchPhoneHint": "Branch phone number",
+  "branchPhoneLabel": "Branch Phone",
+  "branchesAndLocationsSubtitle": "Your offices and the areas you serve",
+  "branchesAndLocationsTitle": "Branches & Work Locations",
+  "branchesEmptyHint": "No branches added yet.",
+  "buildingHint": "Building / apartment / society",
+  "businessAddressProofLabel": "Business Address Proof",
+  "businessDescriptionHint": "What your company does",
+  "businessDescriptionLabel": "Business Description",
+  "businessDisplayNameHint": "Name shown to customers",
+  "businessDisplayNameLabel": "Business Display Name",
+  "businessTypeLabel": "Business Type",
+  "businessTypeLlp": "LLP",
+  "businessTypeOther": "Other",
+  "businessTypePartnership": "Partnership",
+  "businessTypePrivateLimited": "Private Limited",
+  "businessTypeProprietorship": "Proprietorship",
+  "businessTypePublicLimited": "Public Limited",
+  "companyBasicDetailsSubtitle": "Your company's basic information",
+  "companyBasicDetailsTitle": "Company Basic Details",
+  "companyKycSubtitle": "Company verification documents",
+  "companyKycTitle": "Company KYC & Documents",
+  "companyLogoLabel": "Company Logo",
+  "companyPanHint": "e.g. ABCDE1234F",
+  "companyPanInvalid": "Enter a valid company PAN.",
+  "companyPanLabel": "Company PAN",
+  "companyRegistrationCertLabel": "Business Registration Certificate",
+  "designationAuthorizedRepresentative": "Authorized Representative",
+  "designationDirector": "Director",
+  "designationLabel": "Designation",
+  "designationOther": "Other",
+  "designationOwner": "Owner",
+  "designationPartner": "Partner",
+  "editBranchButton": "Edit branch",
+  "editTeamButton": "Edit team",
+  "gstCertificateLabel": "GST Certificate",
+  "gstinHint": "15-character GSTIN",
+  "gstinInvalid": "Enter a valid 15-character GSTIN.",
+  "gstinLabel": "GSTIN",
+  "houseNumberHint": "House / flat / door number",
+  "landmarkHint": "Nearby landmark",
+  "otherDocumentLabel": "Other Document",
+  "primaryBranchLabel": "Primary Branch",
+  "primaryBranchRequiredError": "Mark one branch as primary.",
+  "registeredCompanyNameHint": "Registered company name",
+  "registeredCompanyNameLabel": "Registered Company / Business Name",
+  "registeredCompanyNameRequired": "Company name is required.",
+  "requiredDocumentsMissingError": "Upload all required documents.",
+  "serviceProviderCompanyRegistrationTitle": "Service Provider Company Registration",
+  "streetHint": "Street / road / locality",
+  "teamBranchLabel": "Branch",
+  "teamLeaderEmailHint": "leader@example.com",
+  "teamLeaderEmailLabel": "Team Leader Email",
+  "teamLeaderNameHint": "Team leader name",
+  "teamLeaderNameLabel": "Team Leader Name",
+  "teamLeaderPhoneHint": "Team leader phone",
+  "teamLeaderPhoneLabel": "Team Leader Phone",
+  "teamNameHint": "e.g. AC Installation Team",
+  "teamNameLabel": "Team Name",
+  "teamSpecializationsHint": "Select services this team handles",
+  "teamSpecializationsLabel": "Specializations",
+  "teamsEmptyHint": "No teams added yet.",
+  "teamsOptionalNote": "Team setup is optional. You can add teams later.",
+  "teamsSetupSubtitle": "Organize your workforce into teams",
+  "teamsSetupTitle": "Teams & Workforce Setup",
+  "websiteHint": "https://example.com",
+  "websiteInvalid": "Enter a valid website URL.",
+  "websiteLabel": "Website",
+  "yearOfEstablishmentHint": "e.g. 2015",
+  "yearOfEstablishmentInvalid": "Enter a valid year.",
+  "yearOfEstablishmentLabel": "Year of Establishment",
+  "addEquipmentButton": "Add equipment",
+  "addRequirementButton": "Add requirement",
+  "addServiceLocationButton": "Add service location",
+  "companyTypeGovernment": "Government",
+  "companyTypeLabel": "Company Type",
+  "companyTypeSocietyTrust": "Society / Trust",
+  "corporateCompanyDetailsSubtitle": "Your organization's basic information",
+  "corporateCompanyDetailsTitle": "Corporate Company Details",
+  "corporateCustomerRegistrationTitle": "Corporate Customer Registration",
+  "corporateKycSubtitle": "Company verification documents",
+  "corporateKycTitle": "Corporate KYC & Documents",
+  "designationAdmin": "Admin",
+  "designationFacilityManager": "Facility Manager",
+  "designationPurchaseManager": "Purchase Manager",
+  "editEquipmentButton": "Edit equipment",
+  "editRequirementButton": "Edit requirement",
+  "equipmentAssetsSubtitle": "Equipment that needs maintenance",
+  "equipmentAssetsTitle": "Equipment & Assets",
+  "equipmentBranchLabel": "Installed At Branch",
+  "equipmentBrandHint": "Brand name",
+  "equipmentBrandLabel": "Brand",
+  "equipmentCategoryHint": "e.g. Air Conditioner",
+  "equipmentCategoryLabel": "Equipment Category",
+  "equipmentEmptyHint": "No equipment added yet.",
+  "equipmentModelHint": "Model number",
+  "equipmentModelLabel": "Model",
+  "equipmentNameHint": "e.g. Split AC 1.5 Ton",
+  "equipmentNameLabel": "Equipment Name / Type",
+  "equipmentNotesHint": "Additional notes",
+  "equipmentNotesLabel": "Notes",
+  "equipmentOptionalNote": "Equipment inventory is optional. You can add it later.",
+  "equipmentQuantityHint": "Quantity",
+  "equipmentQuantityLabel": "Quantity",
+  "frequencyAsNeeded": "As Needed",
+  "frequencyHalfYearly": "Half-yearly",
+  "frequencyMonthly": "Monthly",
+  "frequencyQuarterly": "Quarterly",
+  "frequencyYearly": "Yearly",
+  "industryHint": "e.g. Healthcare, Manufacturing",
+  "industryLabel": "Industry / Business Sector",
+  "installationYearHint": "e.g. 2022",
+  "installationYearLabel": "Installation Year",
+  "maintenanceRequirementsEmptyHint": "No maintenance requirements added yet.",
+  "maintenanceRequirementsNote": "Initial requirement profile only, not a confirmed contract.",
+  "maintenanceRequirementsSubtitle": "Services your company needs",
+  "maintenanceRequirementsTitle": "Maintenance Requirements",
+  "quantityInvalidError": "Enter a valid quantity (1 or more).",
+  "requirementDescriptionHint": "Describe your maintenance needs",
+  "requirementDescriptionLabel": "Requirement Description",
+  "requirementTypeAmc": "AMC",
+  "requirementTypeLabel": "Requirement Type",
+  "requirementTypeOnDemand": "On-demand Service",
+  "requirementTypeRegular": "Regular Maintenance",
+  "serviceFrequencyLabel": "Preferred Frequency",
+  "serviceLocationsEmptyHint": "No service locations added yet.",
+  "serviceLocationsSubtitle": "Where services are needed",
+  "serviceLocationsTitle": "Service Locations",
+  "emailRequiredError": "Email is required.",
+  "emailInvalidError": "Enter a valid email address.",
+  "mobileRequiredError": "Mobile number is required.",
+  "mobileInvalidError": "Enter a valid mobile number.",
+  "navHome": "Home",
+  "navRequestsShort": "Requests",
+  "navWork": "Work",
+  "navJobs": "Jobs",
+  "navContracts": "Contracts",
+  "navTickets": "Tickets",
+  "profileVisibility": "Profile visibility",
+  "listedProducts": "Listed products",
+  "noListedProducts": "No products listed yet.",
+  "equipmentUpdates": "Equipment & company updates",
+  "noEquipmentUpdates": "No new updates.",
+  "maintenanceSchedule": "Upcoming maintenance",
+  "noScheduledMaintenance": "No upcoming visits scheduled.",
+  "navExplore": "Explore",
+  "navMyRequests": "My Requests",
+  "navChat": "Chat",
+  "navProfile": "Profile",
+  "customerGreeting": "Hello, {name}",
+  "@customerGreeting": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "customerFallbackName": "Customer",
+  "technicianFallbackName": "Technician",
+  "companyFallbackName": "Company",
+  "corporateFallbackName": "Corporate",
+  "locationNotSet": "Set your service location",
+  "searchHint": "Search services, technicians...",
+  "serviceCategoriesTitle": "Service Categories",
+  "viewAll": "View All",
+  "needTechnicianTitle": "Need a technician?",
+  "needTechnicianDescription": "Tell us what you need and find the right professional for your work.",
+  "findTechnicianButton": "Find a Technician",
+  "postRequirementButton": "Post a Requirement",
+  "yourServiceRequestsTitle": "Your Service Requests",
+  "activeRequests": "Active",
+  "pendingResponses": "Pending",
+  "acceptedRequests": "Accepted",
+  "completedRequests": "Completed",
+  "professionalsNearYouTitle": "Professionals Near You",
+  "emptyNoProfessionalsTitle": "No professionals nearby yet",
+  "emptyNoProfessionalsHint": "Professionals in your area will appear here.",
+  "quickActionsTitle": "Quick Actions",
+  "myRequirementsQuick": "My Requirements",
+  "findServicesQuick": "Find Services",
+  "savedProfessionalsQuick": "Saved Professionals",
+  "chatMessagesQuick": "Chat & Messages",
+  "emptyNoRequestsTitle": "No service requests yet",
+  "emptyNoRequestsHint": "Your service requests will appear here once you create one.",
+  "emptyNoChatsTitle": "No chats yet",
+  "emptyNoChatsHint": "Conversations with professionals will appear here.",
+  "emptyNoSavedProfessionalsTitle": "No saved professionals",
+  "emptyNoSavedProfessionalsHint": "Professionals you save will appear here.",
+  "emptyNoNotificationsTitle": "No notifications",
+  "emptyNoNotificationsHint": "You will see updates and alerts here.",
+  "exploreTitle": "Explore",
+  "myRequestsTitle": "My Requests",
+  "chatTitle": "Chat",
+  "profileTitle": "Profile",
+  "notificationsTitle": "Notifications",
+  "savedProfessionalsTitle": "Saved Professionals",
+  "postRequirementTitle": "Post a Requirement",
+  "serviceCategoryDetailsTitle": "Service Category",
+  "serviceCategoryDetailsHint": "Services in this category will appear here.",
+  "technicianSearchResultsTitle": "Find a Technician",
+  "technicianSearchResultsHint": "Technician results will appear here.",
+  "technicianProfileTitle": "Professional Profile",
+  "technicianProfileHint": "Professional details will appear here.",
+  "requirementDetailsTitle": "Requirement Details",
+  "requirementDetailsHint": "Requirement details will appear here.",
+  "postRequirementHint": "Requirement posting will be available soon.",
+  "noServicesAvailableHint": "No services available right now.",
+  "servicesCount": "{count} services",
+  "@servicesCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "logoutButton": "Logout",
+  "viewDetails": "View Details",
+  "homeSearchHint": "What service do you need today?",
+  "promoTrustedTitle": "Find trusted professionals",
+  "promoTrustedSubtitle": "Verified experts for every home need",
+  "promoAmcTitle": "Annual Maintenance Plans",
+  "promoAmcSubtitle": "Save more with yearly service plans",
+  "promoEmergencyTitle": "Emergency Services",
+  "promoEmergencySubtitle": "Quick help when you need it most",
+  "promoTopRatedTitle": "Top-rated near you",
+  "promoTopRatedSubtitle": "Highly rated professionals in your area",
+  "recommendedForYouTitle": "Recommended Professionals",
+  "recommendedForYouSubtitle": "Professionals matched to your services and location",
+  "workShowcaseTitle": "Top Professionals – Work Showcase",
+  "workShowcaseSubtitle": "See real completed work before you decide",
+  "individualTechnicianLabel": "Individual Technician",
+  "serviceProviderCompanyLabel": "Service Provider Company",
+  "verifiedLabel": "Verified",
+  "ratingLabel": "Rating",
+  "reviewsLabel": "reviews",
+  "experienceLabel": "Experience",
+  "servicesLabel": "Services",
+  "distanceLabel": "away",
+  "completedJobsLabel": "Completed Jobs",
+  "viewProfileButton": "View Profile",
+  "requestServiceButton": "Request Service",
+  "viewWorkButton": "View Work",
+  "likesLabel": "likes",
+  "beforeLabel": "Before",
+  "afterLabel": "After",
+  "sampleDemoLabel": "Sample",
+  "loginRequiredTitle": "Login required",
+  "loginRequiredMessage": "Please log in to continue with this action.",
+  "loginButton": "Login",
+  "cancelButton": "Cancel",
+  "guestBrowseHint": "Browsing as guest",
+  "exploreServicesTitle": "Explore Services",
+  "exploreServicesSubtitle": "Find services, technicians and companies",
+  "exploreSearchHint": "Search services, technicians or companies",
+  "popularCategoriesTitle": "Popular Categories",
+  "popularServicesTitle": "Popular Services",
+  "professionalsTitle": "Professionals",
+  "filtersTitle": "Filters",
+  "filterAll": "All",
+  "filterIndividual": "Individual",
+  "filterCompany": "Company",
+  "filterVerified": "Verified",
+  "filterRating": "Rating 4+",
+  "filterExperience": "3+ yrs",
+  "emptyProfessionalsTitle": "No professionals found",
+  "emptyProfessionalsHint": "Try changing filters or search.",
+  "emptyServicesTitle": "No services found",
+  "emptyServicesHint": "Try a different search.",
+  "serviceOptionsTitle": "Service Options",
+  "whatsIncludedTitle": "What's Included",
+  "availableProfessionalsTitle": "Available Professionals",
+  "relatedServicesTitle": "Related Services",
+  "viewProfessionalsButton": "View Professionals",
+  "serviceIntroSubtitle": "Professional service by trusted experts",
+  "serviceDescriptionFallback": "Choose a service option and connect with a suitable professional.",
+  "noCategoryFoundTitle": "Service not found",
+  "noCategoryFoundHint": "This service is not available right now.",
+  "aboutTitle": "About",
+  "servicesOfferedTitle": "Services Offered",
+  "serviceAreasTitle": "Service Areas",
+  "skillsTitle": "Skills & Qualifications",
+  "reviewsTitle": "Reviews",
+  "ratingSummaryTitle": "Rating Summary",
+  "contactButton": "Contact",
+  "availableStatus": "Available",
+  "sampleReviewLabel": "Sample",
+  "noReviewsTitle": "No reviews yet",
+  "noReviewsHint": "Reviews will appear here once available.",
+  "workDetailTitle": "Work Detail",
+  "experienceYearsLabel": "Years experience",
+  "requestServiceFlowTitle": "Request Service",
+  "stepSelectService": "Select Service",
+  "stepRequirements": "Requirements",
+  "stepLocation": "Location",
+  "stepSchedule": "Schedule",
+  "stepReview": "Review",
+  "stepConfirm": "Confirm",
+  "problemDescriptionLabel": "Describe the problem",
+  "problemDescriptionHint": "Tell us what needs to be fixed",
+  "addPhotosButton": "Add Photos",
+  "savedLocationLabel": "Saved location",
+  "addNewAddressButton": "Add new address",
+  "preferredDateLabel": "Preferred date",
+  "preferredTimeLabel": "Preferred time",
+  "reviewRequestTitle": "Review Request",
+  "confirmRequestButton": "Confirm Request",
+  "requestCreatedMessage": "Demo request created",
+  "requestIdLabel": "Request ID",
+  "allRequestsTab": "All",
+  "pendingTab": "Pending",
+  "acceptedTab": "Accepted",
+  "inProgressTab": "In Progress",
+  "completedTab": "Completed",
+  "cancelledTab": "Cancelled",
+  "requestDetailsTitle": "Request Details",
+  "assignedProfessionalLabel": "Assigned Professional",
+  "statusTimelineTitle": "Status Timeline",
+  "cancelRequestButton": "Cancel Request",
+  "requestCancelledMessage": "Demo request cancelled",
+  "searchConversationsHint": "Search conversations",
+  "noConversationsTitle": "No conversations yet",
+  "noConversationsHint": "Conversations will appear here.",
+  "typeMessageHint": "Type a message",
+  "sendButton": "Send",
+  "removeSavedButton": "Remove",
+  "noSavedProfessionalsHint2": "Save professionals to see them here.",
+  "customerProfileTitle": "My Profile",
+  "editProfileButton": "Edit Profile",
+  "savedAddressesTitle": "Saved Addresses",
+  "notificationsTitle2": "Notifications",
+  "languageTitle": "Language",
+  "settingsTitle": "Settings",
+  "helpSupportTitle": "Help & Support",
+  "termsTitle": "Terms & Conditions",
+  "privacyTitle": "Privacy Policy",
+  "technicianDashboardTitle": "Technician Dashboard",
+  "technicianRequirementsTitle": "New Requirements",
+  "technicianJobsTitle": "My Jobs",
+  "technicianServicesTitle": "My Services",
+  "technicianLocationsTitle": "My Locations",
+  "technicianPortfolioTitle": "My Portfolio",
+  "technicianProfileTitle2": "My Profile",
+  "newRequirementsLabel": "New Requirements",
+  "appliedRequirementsLabel": "Applied",
+  "incomingRequestsLabel": "Incoming Requests",
+  "activeJobsLabel": "Active Jobs",
+  "viewDetailsButton": "View Details",
+  "interestedButton": "Interested",
+  "applyButton": "Apply",
+  "acceptButton": "Accept",
+  "rejectButton": "Reject",
+  "scheduleButton": "Schedule",
+  "markInProgressButton": "Mark In Progress",
+  "markCompletedButton": "Mark Completed",
+  "addServiceButton": "Add Service",
+  "addLocationButton": "Add Location",
+  "addWorkButton": "Add Work",
+  "editButton": "Edit",
+  "activateButton": "Activate",
+  "deactivateButton": "Deactivate",
+  "primaryLocationLabel": "Primary",
+  "onlineStatus": "Online",
+  "offlineStatus": "Offline",
+  "technicianChatTitle": "Technician Chat",
+  "companyDashboardTitle": "Company Dashboard",
+  "companyRequirementsTitle": "Business Requirements",
+  "companyJobsTitle": "Company Jobs",
+  "companyServicesTitle": "Company Services",
+  "companyLocationsTitle": "Company Locations",
+  "companyPortfolioTitle": "Company Portfolio",
+  "companyProfileTitle": "Company Profile",
+  "corporateProfileTitle": "Corporate Profile",
+  "companyTeamTitle": "Team Overview",
+  "activeJobsLabel2": "Active Jobs",
+  "newRequirementsLabel2": "New Requirements",
+  "pendingRequestsLabel2": "Pending Requests",
+  "completedJobsLabel2": "Completed Jobs",
+  "teamSizeLabel": "Team Size",
+  "activeTechniciansLabel": "Active Technicians",
+  "assignedWorkLabel": "Assigned Work",
+  "recentActivityTitle": "Recent Activity",
+  "manageServicesButton": "Manage Services",
+  "manageLocationsButton": "Manage Locations",
+  "addWorkButton2": "Add Work",
+  "viewRequirementsButton": "View Requirements",
+  "manageTeamButton": "Manage Team",
+  "businessRequestsTitle": "Business Requests",
+  "legalSectionTitle": "Legal",
+  "supportSectionTitle": "Support",
+  "aboutSectionTitle": "About",
+  "privacyPolicyTitle": "Privacy Policy",
+  "termsTitle2": "Terms & Conditions",
+  "refundTitle": "Refund & Cancellation Policy",
+  "paymentTitle": "Payment Policy",
+  "disclaimerTitle": "Disclaimer",
+  "serviceTermsTitle": "Service Terms & Policy",
+  "userConductTitle": "User Conduct / Community Guidelines",
+  "technicianGuidelinesTitle": "Technician & Service Provider Guidelines",
+  "safetyTitle": "Safety Guidelines",
+  "accountDeletionTitle": "Account Deletion & Data Deletion Policy",
+  "aboutTitle2": "About Sabsudhrega",
+  "contactTitle": "Contact Us",
+  "helpTitle": "Help & Support",
+  "grievanceTitle": "Grievance & Complaint Support",
+  "reportUserTitle": "Report a User",
+  "appInfoTitle": "App Information",
+  "licensesTitle": "Open Source Licenses",
+  "privacyPolicyBody": "Privacy Policy\n\nThis page provides general information about Sabsudhrega and its services. Sabsudhrega is a platform that connects customers with individual technicians and service provider companies.\n\nInformation may be provided by users when they create accounts, browse services, submit requirements, communicate with professionals, upload profile or work portfolio images, and use available features.\n\nSabsudhrega does not claim that all backend features are currently live. Some features may be introduced or improved over time.\n\nFor questions or support, contact:\nPhone: 7987497838\nEmail: teetaskindia@gmail.com\n\nThis content is a static informational draft and is not legal advice.",
+  "termsBody2": "Terms & Conditions\n\nThis page provides general information about Sabsudhrega and its services. Sabsudhrega is a platform that connects customers with individual technicians and service provider companies.\n\nInformation may be provided by users when they create accounts, browse services, submit requirements, communicate with professionals, upload profile or work portfolio images, and use available features.\n\nSabsudhrega does not claim that all backend features are currently live. Some features may be introduced or improved over time.\n\nFor questions or support, contact:\nPhone: 7987497838\nEmail: teetaskindia@gmail.com\n\nThis content is a static informational draft and is not legal advice.",
+  "refundBody": "Refund & Cancellation Policy\n\nThis page provides general information about Sabsudhrega and its services. Sabsudhrega is a platform that connects customers with individual technicians and service provider companies.\n\nInformation may be provided by users when they create accounts, browse services, submit requirements, communicate with professionals, upload profile or work portfolio images, and use available features.\n\nSabsudhrega does not claim that all backend features are currently live. Some features may be introduced or improved over time.\n\nFor questions or support, contact:\nPhone: 7987497838\nEmail: teetaskindia@gmail.com\n\nThis content is a static informational draft and is not legal advice.",
+  "paymentBody": "Payment Policy\n\nThis page provides general information about Sabsudhrega and its services. Sabsudhrega is a platform that connects customers with individual technicians and service provider companies.\n\nInformation may be provided by users when they create accounts, browse services, submit requirements, communicate with professionals, upload profile or work portfolio images, and use available features.\n\nSabsudhrega does not claim that all backend features are currently live. Some features may be introduced or improved over time.\n\nFor questions or support, contact:\nPhone: 7987497838\nEmail: teetaskindia@gmail.com\n\nThis content is a static informational draft and is not legal advice.",
+  "disclaimerBody": "Disclaimer\n\nThis page provides general information about Sabsudhrega and its services. Sabsudhrega is a platform that connects customers with individual technicians and service provider companies.\n\nInformation may be provided by users when they create accounts, browse services, submit requirements, communicate with professionals, upload profile or work portfolio images, and use available features.\n\nSabsudhrega does not claim that all backend features are currently live. Some features may be introduced or improved over time.\n\nFor questions or support, contact:\nPhone: 7987497838\nEmail: teetaskindia@gmail.com\n\nThis content is a static informational draft and is not legal advice.",
+  "serviceTermsBody": "Service Terms & Policy\n\nThis page provides general information about Sabsudhrega and its services. Sabsudhrega is a platform that connects customers with individual technicians and service provider companies.\n\nInformation may be provided by users when they create accounts, browse services, submit requirements, communicate with professionals, upload profile or work portfolio images, and use available features.\n\nSabsudhrega does not claim that all backend features are currently live. Some features may be introduced or improved over time.\n\nFor questions or support, contact:\nPhone: 7987497838\nEmail: teetaskindia@gmail.com\n\nThis content is a static informational draft and is not legal advice.",
+  "userConductBody": "User Conduct / Community Guidelines\n\nThis page provides general information about Sabsudhrega and its services. Sabsudhrega is a platform that connects customers with individual technicians and service provider companies.\n\nInformation may be provided by users when they create accounts, browse services, submit requirements, communicate with professionals, upload profile or work portfolio images, and use available features.\n\nSabsudhrega does not claim that all backend features are currently live. Some features may be introduced or improved over time.\n\nFor questions or support, contact:\nPhone: 7987497838\nEmail: teetaskindia@gmail.com\n\nThis content is a static informational draft and is not legal advice.",
+  "technicianGuidelinesBody": "Technician & Service Provider Guidelines\n\nThis page provides general information about Sabsudhrega and its services. Sabsudhrega is a platform that connects customers with individual technicians and service provider companies.\n\nInformation may be provided by users when they create accounts, browse services, submit requirements, communicate with professionals, upload profile or work portfolio images, and use available features.\n\nSabsudhrega does not claim that all backend features are currently live. Some features may be introduced or improved over time.\n\nFor questions or support, contact:\nPhone: 7987497838\nEmail: teetaskindia@gmail.com\n\nThis content is a static informational draft and is not legal advice.",
+  "safetyBody": "Safety Guidelines\n\nThis page provides general information about Sabsudhrega and its services. Sabsudhrega is a platform that connects customers with individual technicians and service provider companies.\n\nInformation may be provided by users when they create accounts, browse services, submit requirements, communicate with professionals, upload profile or work portfolio images, and use available features.\n\nSabsudhrega does not claim that all backend features are currently live. Some features may be introduced or improved over time.\n\nFor questions or support, contact:\nPhone: 7987497838\nEmail: teetaskindia@gmail.com\n\nThis content is a static informational draft and is not legal advice.",
+  "accountDeletionBody": "Account Deletion & Data Deletion Policy\n\nThis page provides general information about Sabsudhrega and its services. Sabsudhrega is a platform that connects customers with individual technicians and service provider companies.\n\nInformation may be provided by users when they create accounts, browse services, submit requirements, communicate with professionals, upload profile or work portfolio images, and use available features.\n\nSabsudhrega does not claim that all backend features are currently live. Some features may be introduced or improved over time.\n\nFor questions or support, contact:\nPhone: 7987497838\nEmail: teetaskindia@gmail.com\n\nThis content is a static informational draft and is not legal advice.",
+  "aboutBody2": "About Sabsudhrega\n\nThis page provides general information about Sabsudhrega and its services. Sabsudhrega is a platform that connects customers with individual technicians and service provider companies.\n\nInformation may be provided by users when they create accounts, browse services, submit requirements, communicate with professionals, upload profile or work portfolio images, and use available features.\n\nSabsudhrega does not claim that all backend features are currently live. Some features may be introduced or improved over time.\n\nFor questions or support, contact:\nPhone: 7987497838\nEmail: teetaskindia@gmail.com\n\nThis content is a static informational draft and is not legal advice.",
+  "contactBody": "Contact Us\n\nThis page provides general information about Sabsudhrega and its services. Sabsudhrega is a platform that connects customers with individual technicians and service provider companies.\n\nInformation may be provided by users when they create accounts, browse services, submit requirements, communicate with professionals, upload profile or work portfolio images, and use available features.\n\nSabsudhrega does not claim that all backend features are currently live. Some features may be introduced or improved over time.\n\nFor questions or support, contact:\nPhone: 7987497838\nEmail: teetaskindia@gmail.com\n\nThis content is a static informational draft and is not legal advice.",
+  "helpBody": "Help & Support\n\nThis page provides general information about Sabsudhrega and its services. Sabsudhrega is a platform that connects customers with individual technicians and service provider companies.\n\nInformation may be provided by users when they create accounts, browse services, submit requirements, communicate with professionals, upload profile or work portfolio images, and use available features.\n\nSabsudhrega does not claim that all backend features are currently live. Some features may be introduced or improved over time.\n\nFor questions or support, contact:\nPhone: 7987497838\nEmail: teetaskindia@gmail.com\n\nThis content is a static informational draft and is not legal advice.",
+  "grievanceBody": "Grievance & Complaint Support\n\nThis page provides general information about Sabsudhrega and its services. Sabsudhrega is a platform that connects customers with individual technicians and service provider companies.\n\nInformation may be provided by users when they create accounts, browse services, submit requirements, communicate with professionals, upload profile or work portfolio images, and use available features.\n\nSabsudhrega does not claim that all backend features are currently live. Some features may be introduced or improved over time.\n\nFor questions or support, contact:\nPhone: 7987497838\nEmail: teetaskindia@gmail.com\n\nThis content is a static informational draft and is not legal advice.",
+  "reportUserBody": "Report a User\n\nThis page provides general information about Sabsudhrega and its services. Sabsudhrega is a platform that connects customers with individual technicians and service provider companies.\n\nInformation may be provided by users when they create accounts, browse services, submit requirements, communicate with professionals, upload profile or work portfolio images, and use available features.\n\nSabsudhrega does not claim that all backend features are currently live. Some features may be introduced or improved over time.\n\nFor questions or support, contact:\nPhone: 7987497838\nEmail: teetaskindia@gmail.com\n\nThis content is a static informational draft and is not legal advice.",
+  "appInfoBody": "App Information\n\nThis page provides general information about Sabsudhrega and its services. Sabsudhrega is a platform that connects customers with individual technicians and service provider companies.\n\nInformation may be provided by users when they create accounts, browse services, submit requirements, communicate with professionals, upload profile or work portfolio images, and use available features.\n\nSabsudhrega does not claim that all backend features are currently live. Some features may be introduced or improved over time.\n\nFor questions or support, contact:\nPhone: 7987497838\nEmail: teetaskindia@gmail.com\n\nThis content is a static informational draft and is not legal advice.",
+  "licensesBody": "Open Source Licenses\n\nThis page provides general information about Sabsudhrega and its services. Sabsudhrega is a platform that connects customers with individual technicians and service provider companies.\n\nInformation may be provided by users when they create accounts, browse services, submit requirements, communicate with professionals, upload profile or work portfolio images, and use available features.\n\nSabsudhrega does not claim that all backend features are currently live. Some features may be introduced or improved over time.\n\nFor questions or support, contact:\nPhone: 7987497838\nEmail: teetaskindia@gmail.com\n\nThis content is a static informational draft and is not legal advice.",
+  "faqQ1": "How do I find a technician?",
+  "faqA1": "Use Explore or Home categories, search services, and open professional profiles.",
+  "faqQ2": "How can I request a service?",
+  "faqA2": "Open a professional profile or service details and use Request Service. Login is required.",
+  "faqQ3": "Can I browse without creating an account?",
+  "faqA3": "Yes, guests can browse Home, Explore, services, profiles and work showcase.",
+  "faqQ4": "How do I contact a professional?",
+  "faqA4": "Use the Contact/Chat option after logging in.",
+  "faqQ5": "How can I cancel a request?",
+  "faqA5": "Open My Requests and use Cancel Request where permitted.",
+  "faqQ6": "How can I report an issue?",
+  "faqA6": "Use Report a User or Grievance & Complaint Support.",
+  "faqQ7": "How do technicians register?",
+  "faqA7": "Use service professional registration from the welcome screen.",
+  "faqQ8": "How can a company register?",
+  "faqA8": "Use service professional registration and choose company account.",
+  "faqQ9": "How can I manage my profile?",
+  "faqA9": "Open Profile and edit your details, addresses and settings.",
+  "faqQ10": "How do I delete my account?",
+  "faqA10": "Use Account Deletion & Data Deletion Policy or contact support.",
+  "complaintTypeLabel": "Complaint type",
+  "complaintSubjectLabel": "Subject",
+  "complaintDescriptionLabel": "Description",
+  "complaintReferenceLabel": "Reference/Request ID (optional)",
+  "submitComplaintButton": "Submit Complaint",
+  "complaintNotConnectedMessage": "Complaint submission is not connected to a backend yet. Please contact support.",
+  "contactSupportButton": "Contact Support",
+  "legalSupportTitle": "Legal & Support",
+  "corporateDashboardTitle": "Corporate Dashboard",
+  "amcOverviewTitle": "AMC Overview",
+  "activeAmcLabel": "Active AMC",
+  "upcomingExpiryLabel": "Upcoming Expiry",
+  "openTicketsLabel": "Open Tickets",
+  "completedServicesLabel": "Completed Services",
+  "amcContractsTitle": "AMC Contracts",
+  "equipmentTitle": "Equipment / Assets",
+  "serviceRequestsTitle": "Service Requests",
+  "maintenanceProvidersTitle": "Maintenance Providers",
+  "branchesTitle": "Branches & Locations",
+  "serviceHistoryTitle": "Service History",
+  "billingTitle": "Billing & Invoices",
+  "raiseRequestTitle": "Raise Maintenance Request",
+  "contractDetailsTitle": "Contract Details",
+  "ticketDetailsTitle": "Ticket Details",
+  "equipmentDetailsTitle": "Equipment Details",
+  "invoiceDetailsTitle": "Invoice Details",
+  "invitationsTitle": "Invitations",
+  "acceptInvitationButton": "Accept",
+  "rejectInvitationButton": "Reject",
+  "raiseServiceRequestButton": "Raise Service Request",
+  "viewAmcButton": "View AMC",
+  "myEquipmentButton": "My Equipment",
+  "serviceHistoryButton": "Service History",
+  "contactProviderButton": "Contact Provider",
+  "viewInvoicesButton": "View Invoices",
+  "profileAccountSection": "Account",
+  "profilePreferencesSection": "Preferences",
+  "profileSupportSection": "Support",
+  "profileSecuritySection": "Security",
+  "profileBusinessSection": "Business",
+  "profileProfessionalSection": "Professional",
+  "profileOrganizationSection": "Organization",
+  "profileVerificationPending": "Verification pending",
+  "profileVerified": "Verified account",
+  "editProfileButton2": "Edit Profile",
+  "addressesTitle": "My Addresses",
+  "bookingHistoryTitle": "Booking History",
+  "privacySecurityTitle": "Privacy & Security",
+  "aboutUsTitle": "About Sabsudhrega",
+  "deleteAccountTitle": "Delete Account",
+  "skillsCategoriesTitle": "Skills & Service Categories",
+  "workExperienceTitle": "Work Experience",
+  "serviceAreasTitle": "Service Areas",
+  "documentsKycTitle": "Documents & KYC",
+  "availabilityTitle": "Availability Settings",
+  "workPreferencesTitle": "Work Preferences",
+  "earningsPayoutTitle": "Earnings & Payouts",
+  "bankAccountTitle": "Bank Account Details",
+  "ratingsReviewsTitle": "Ratings & Reviews",
+  "businessDetailsTitle": "Business Details",
+  "contactInformationTitle": "Contact Information",
+  "registeredAddressTitle": "Registered Address",
+  "registrationDetailsTitle": "GST / Registration Details",
+  "branchManagementTitle": "Branch Management",
+  "teamMembersTitle": "Team Members",
+  "serviceCategoriesTitle": "Service Categories",
+  "operatingLocationsTitle": "Operating Locations",
+  "businessDocumentsTitle": "Business Documents",
+  "paymentBillingTitle": "Payment & Billing Details",
+  "organizationDetailsTitle": "Organization Details",
+  "authorizedContactTitle": "Authorized Contact Person",
+  "employeeManagementTitle": "Employee / User Management",
+  "rolesPermissionsTitle": "Roles & Permissions",
+  "contractsTitle": "AMC / Service Contracts",
+  "billingInformationTitle": "Billing Information",
+  "invoicesPaymentsTitle": "Invoices & Payments",
+  "notificationPreferencesTitle": "Notification Preferences",
+  "securitySettingsTitle": "Security Settings",
+  "backendDependencyTitle": "Backend connection required",
+  "backendDependencyMessage": "This account feature will be available when the profile service is connected. No changes were made.",
+  "profileNameLabel": "Display name",
+  "profileMobileReadOnlyMessage": "Mobile number is tied to the demo identity.",
+  "profileDetailsInvalidMessage": "Enter a name and a valid email address.",
+  "saveProfileButton": "Save profile",
+  "profileAddressLabel": "Address",
+  "profileCityLabel": "City",
+  "profileServiceCategoryLabel": "Primary service category",
+  "profileServiceAreasLabel": "Service areas",
+  "profileExperienceLabel": "Experience",
+  "profileBusinessTypeLabel": "Business type",
+  "profileWebsiteLabel": "Website",
+  "profileIndustryLabel": "Industry",
+  "profileAuthorizedContactLabel": "Authorized contact",
+  "profileAddressesLabel": "Saved addresses",
+  "profileListHint": "Add one item per line",
+  "profilePortfolioLabel": "Portfolio items",
+  "profileDocumentsLabel": "Demo documents",
+  "profileEmailNotificationsLabel": "Email notifications",
+  "profilePushNotificationsLabel": "Push notifications",
+  "oneTimeServiceTitle": "One-time service request",
+  "serviceLabel": "Service",
+  "branchLabel": "Corporate branch",
+  "requirementsLabel": "Requirements",
+  "requirementsHint": "Describe the issue, equipment, and access instructions",
+  "requirementsValidationMessage": "Describe the requirements in at least 10 characters.",
+  "preferredDateLabel": "Preferred date",
+  "preferredTimeLabel": "Preferred time",
+  "attachmentsLabel": "Attachments",
+  "attachmentsHint": "Demo only: add one filename per line",
+  "reviewRequestButton": "Review request",
+  "saveRequestDraftButton": "Save request draft",
+  "serviceDraftSavedMessage": "Service request draft saved locally.",
+  "reviewRequestTitle": "Review service request",
+  "submitServiceRequestButton": "Submit demo request",
+  "editRequestButton": "Edit request",
+  "requestConfirmationTitle": "Request submitted",
+  "serviceRequestSubmittedMessage": "Demo request submitted locally. No provider was contacted.",
+  "requestIdLabel": "Request ID",
+  "myServiceRequestsTitle": "My service requests",
+  "noServiceRequestsMessage": "No one-time service requests yet.",
+  "requestDetailsTitle": "Service request details",
+  "statusLabel": "Status",
+  "demoContactUnavailableMessage": "Demo contact action is unavailable on this device.",
+  "demoContactOptionsTitle": "Demo contact options",
+  "callButton": "Call",
+  "whatsappButton": "WhatsApp",
+  "emailButton": "Email",
+  "inAppEnquiryButton": "In-app enquiry",
+  "providerSearchHint": "Search providers",
+  "noProvidersFoundMessage": "No providers match this search.",
+  "providerVerified": "Verified provider",
+  "providerPending": "Verification pending",
+  "providerCoverageTitle": "Coverage",
+  "requestAmcQuoteButton": "Request AMC quote",
+  "amcEnquiryNextStepMessage": "AMC enquiry form is the next local workflow.",
+  "amcEnquiryTitle": "AMC enquiry",
+  "equipmentLabel": "Equipment",
+  "amcNotesLabel": "Notes (optional)",
+  "amcEquipmentRequired": "Enter the equipment needing coverage.",
+  "submitAmcEnquiryButton": "Submit AMC enquiry",
+  "amcEnquirySubmittedMessage": "AMC enquiry submitted locally. No provider was contacted.",
+  "doneButton": "Done",
+  "deleteAccountConfirmTitle": "Delete account?",
+  "deleteAccountConfirmMessage": "This action requires backend confirmation. Your account has not been deleted.",
+  "cancelButton": "Cancel",
+  "confirmButton": "Confirm",
+  "cookiePolicyTitle": "Cookie Policy",
+  "helpCenterTitle": "Help Center",
+  "faqsTitle": "FAQs",
+  "contactSupportTitle": "Contact Support",
+  "reportProblemTitle": "Report a Problem",
+  "workReportsTitle": "Work Reports",
+  "receiptsTitle": "Payment Receipts",
+  "documentsTitle": "Documents",
+  "searchRecordsHint": "Search demo records",
+  "filterStatusLabel": "Filter by status",
+  "allStatusesLabel": "All statuses",
+  "noMatchingRecordsMessage": "No matching demo records",
+  "previewPdfButton": "Preview PDF",
+  "sharePdfButton": "Share demo PDF",
+  "demoRecordNotice": "Fictional demo record. External processing has not occurred.",
+  "workOrderLabel": "Work order",
+  "technicianLabel": "Technician",
+  "customerLabel": "Customer",
+  "completionLabel": "Completion",
+  "paymentReceiptLabel": "Payment receipt",
+  "invoiceLabel": "Invoice",
+  "amountLabel": "Amount",
+  "paidOnLabel": "Paid on",
+  "methodLabel": "Payment method",
+  "documentVersionLabel": "Document version",
+  "fileNameLabel": "File name",
+  "createdAtLabel": "Created at",
+  "gstSettingsTitle": "GST Settings",
+  "businessLegalNameLabel": "Business legal name",
+  "gstRegisteredLabel": "GST registered",
+  "gstinDemoIdentifierLabel": "GSTIN / demo identifier",
+  "supplierStateCodeLabel": "Supplier state code",
+  "saveGstSettingsButton": "Save GST settings",
+  "gstSettingsSavedMessage": "GST settings saved locally as demo data.",
+  "invoicePreviewTitle": "Invoice preview",
+  "paymentDetailsTitle": "Payment details",
+  "recordStatusLabel": "Record status"
+  ,"invoicesTitle": "Invoices"
+  ,"paymentsTitle": "Payments"
+  ,"amcCoveredServicesLabel": "Covered services"
+  ,"relatedInvoiceLabel": "Related invoice"
+  ,"demoBillingNotice": "Fictional demo billing record. No payment was processed."
+  ,"problemLabel": "Problem"
+  ,"workPerformedLabel": "Work performed"
+  ,"versionLabel": "Version"
+  ,"invoiceNumberLabel": "Invoice number"
+  ,"supplierLabel": "Supplier"
+  ,"recipientLabel": "Recipient"
+  ,"invoiceDateLabel": "Invoice date"
+  ,"placeOfSupplyLabel": "Place of supply"
+  ,"descriptionLabel": "Description"
+  ,"taxableValueLabel": "Taxable value"
+  ,"cgstLabel": "CGST"
+  ,"sgstLabel": "SGST"
+  ,"igstLabel": "IGST"
+  ,"totalLabel": "Total"
+  ,"contractNumberLabel": "Contract number"
+  ,"providerLabel": "Provider"
+  ,"clientLabel": "Client"
+  ,"effectivePeriodLabel": "Effective period"
+  ,"closeButton": "Close"
+  ,"gstDemoNotice": "GSTIN and registration details are fictional and have not been verified."
+  ,"maharashtraStateOption": "27 - Maharashtra"
+   ,"karnatakaStateOption": "29 - Karnataka"
+   ,"companyWorkforceTitle": "Workforce management"
+   ,"workforceOverviewTitle": "Overview"
+   ,"workforceTeamTitle": "Team"
+   ,"workforceWorkOrdersTitle": "Work orders"
+    ,"workforceAttendanceTitle": "Attendance"
+    ,"workforcePerformanceTitle": "Performance"
+    ,"companySettingsTitle": "Company settings"
+    ,"companyLocalSettingsTitle": "Account-scoped local settings"
+    ,"companyLocalSettingsNotice": "These preferences apply to this Company demo account. Delivery and authorization remain backend responsibilities."
+    ,"companyLanguageLabel": "Language"
+    ,"companyEmailNotificationsLabel": "Email notifications"
+    ,"companyInAppUpdatesLabel": "In-app updates"
+    ,"companySmsNotificationsLabel": "SMS notifications"
+    ,"companySecurityTitle": "Security and access"
+    ,"companySecurityNotice": "Real identity, role authorization, sessions and account deletion require backend support."
+    ,"companyWorkspaceTitle": "Company workspace"
+    ,"companyWorkspaceLoadError": "Unable to load company workspace."
+    ,"companyWorkspaceCrmLeads": "CRM & Leads"
+    ,"companyWorkspaceServicesBranches": "Services & Branches"
+    ,"companyWorkspaceFinance": "Finance"
+    ,"companyWorkspaceAmcMaintenance": "AMC & Maintenance"
+    ,"companyWorkspaceReports": "Reports"
+    ,"companyPortfolioReviews": "Portfolio & reviews"
+    ,"companySupportComplaints": "Support & complaints"
+    ,"companyAddRecord": "Add record"
+    ,"companyAddRecordTitle": "Add company record"
+    ,"companyNameTitleLabel": "Name / title"
+    ,"companySummaryLabel": "Summary"
+    ,"companyDetailsLabel": "Details"
+    ,"companyRecordTypeLabel": "Record type"
+    ,"companyCancel": "Cancel"
+    ,"companySave": "Save"
+    ,"companyCreatedLocally": "Created locally"
+    ,"companyFollowUpRequired": "Follow-up required"
+    ,"companyRecordsLabel": "Records"
+    ,"companyActiveLabel": "Active"
+    ,"companyQuoteLabel": "Quote"
+    ,"companyNoRecords": "No records yet. Add a local demo record to begin."
+    ,"companyAdvanceStatus": "Advance status"
+    ,"companyToggleActive": "Toggle active state"
+    ,"companyOpenDetailNote": "Open detail note"
+    ,"companyStatusLabel": "Status"
+    ,"companyBranchLabel": "Branch"
+    ,"companyClose": "Close"
+    ,"companyMarketplaceTitle": "Marketplace operations"
+    ,"companyLeadOffers": "Lead offers"
+    ,"companyAcceptedJobs": "Accepted jobs"
+    ,"companyHistory": "History"
+    ,"companyNoEligibleOffers": "No eligible Company offers. New offers remain sequential and consent-scoped."
+    ,"companyNoAcceptedJobs": "No accepted Company jobs yet."
+    ,"companyNoHandledOffers": "No declined, expired or handled Company offers yet."
+    ,"companyRetryMarketplace": "Retry marketplace"
+    ,"companyDecline": "Decline"
+    ,"companyAcceptOffer": "Accept offer"
+    ,"companyConsentLabel": "Consent"
+    ,"companyAuthorizedChannels": "Authorized channels available"
+    ,"companyContactScoped": "Contact remains scoped"
+    ,"companySendToDispatch": "Send to company dispatch"
+    ,"companyCrmLeadLabel": "CRM lead"
+    ,"subscriptionLabel": "Subscription"
+    ,"portfolioLabel": "Portfolio"
+    ,"quoteLabel": "Quote"
+    ,"expenseLabel": "Expense"
+    ,"amcContractLabel": "AMC contract"
+    ,"reportLabel": "Report"
+    ,"notificationLabel": "Notification"
+    ,"companyAddProject": "Add project"
+    ,"companyRetryPortfolio": "Retry portfolio"
+    ,"companyPublicationBoundaryTitle": "Review and publication boundary"
+    ,"companyPublicationBoundaryNotice": "Published work is illustrative until backend media and review moderation are available."
+    ,"companyNoProjects": "No projects yet. Add a draft to begin."
+    ,"companyPortfolioSubmitted": "Portfolio submitted"
+    ,"companyProjectPendingReview": "The project is pending local review."
+    ,"companyProjectDetails": "Project details"
+    ,"companyEditProject": "Edit project"
+    ,"companySubmitForReview": "Submit for review"
+    ,"companyDelete": "Delete"
+    ,"companyReviewNote": "Review note"
+    ,"companyMediaMetadata": "Media metadata"
+    ,"companyBefore": "before"
+    ,"companyAfter": "after"
+    ,"companyNewProject": "New portfolio project"
+    ,"companyEditPortfolioProject": "Edit portfolio project"
+    ,"companyProjectTitle": "Project title"
+    ,"companyLocationLabel": "Location"
+    ,"companyDescriptionLabel": "Description"
+    ,"companyStatusLabel2": "Status"
+    ,"companyAddBefore": "Add before"
+    ,"companyAddAfter": "Add after"
+    ,"companyMediaMetadataNotice": "local media metadata record(s); files are not uploaded."
+    ,"companyServiceProject": "Service project"
+    ,"companyNotSpecified": "Not specified"
+    ,"companyNewTicket": "New ticket"
+    ,"companyRetrySupport": "Retry support"
+    ,"companyLocalSupportHistory": "Local support history"
+    ,"companyNoSupportTickets": "No support tickets yet."
+    ,"companyCreateSupportTicket": "Create support ticket"
+    ,"companyGeneral": "General"
+    ,"companyComplaint": "Complaint"
+    ,"companyAccount": "Account"
+    ,"companyPortfolioReview": "Portfolio review"
+    ,"companyCategory": "Category"
+    ,"companySubject": "Subject"
+    ,"companyChooseAttachment": "Choose attachment metadata"
+    ,"companyDetails": "Details"
+    ,"companyAttachmentName": "Attachment name (metadata only)"
+    ,"companyCreate": "Create"
+    ,"companyTicketSaved": "Support ticket saved"
+    ,"companyNoLocalReplies": "No local replies yet."
+    ,"companyAddLocalMessage": "Add local message"
+    ,"companyAttachmentMetadata": "Attachment metadata"
+    ,"companySaveMessage": "Save message"
+    ,"draftStatus": "Draft"
+    ,"pendingReviewStatus": "Pending review"
+    ,"publishedStatus": "Published"
+    ,"rejectedStatus": "Rejected"
+    ,"companySupportHistoryNotice": "Tickets are stored locally. No external ticket has been opened."
+    ,"companyConversation": "Conversation"
+    ,"companySupportDemo": "Support demo"
+    ,"companyStartReview": "Start review"
+    ,"companyAdvanceStatus": "Advance status"
+    ,"companyOpenStatus": "Open"
+    ,"companyInProgressStatus": "In progress"
+    ,"companyResolvedStatus": "Resolved"
+    ,"companyClosedStatus": "Closed"
+    ,"companyLocalTicketNotice": "Your local Company support ticket is ready for review."
+    ,"companyLabel": "Company"
+    ,"workforceActiveEmployees": "Active employees"
+    ,"workforceActiveJobs": "Active jobs"
+    ,"workforceHighPriorityJobs": "High-priority jobs"
+    ,"workforceClosedJobs": "Closed jobs"
+    ,"workforceOperationsWorkflow": "Operations workflow"
+    ,"workforceSearchHint": "Search name, employee ID or branch"
+    ,"workforceActiveOnly": "Active employees only"
+    ,"workforceNoEmployees": "No employees match these filters."
+    ,"workforceAddEmployee": "Add employee"
+    ,"workforceFullName": "Full name"
+    ,"workforceFullNameRequired": "Enter a full name"
+    ,"workforceDesignation": "Designation"
+    ,"workforceDesignationRequired": "Enter a designation"
+    ,"workforceSaveEmployee": "Save employee"
+    ,"workforceEditEmployee": "Edit employee"
+    ,"workforceBranch": "Branch"
+    ,"workforceSaveChanges": "Save changes"
+    ,"workforceApproveClose": "Approve and close job"
+    ,"workforceReassignTechnician": "Reassign technician"
+    ,"workforceAssignTechnician": "Assign technician"
+    ,"workforceCustomerLocation": "Customer and location"
+    ,"workforceServiceEquipment": "Service and equipment"
+    ,"workforceSchedulePriority": "Schedule and priority"
+    ,"workforceRequiredSkills": "Required skills"
+    ,"workforceInstructions": "Instructions"
+    ,"workforceProgressUpdate": "Progress update"
+    ,"workforceAssignedTechnicians": "Assigned technicians"
+    ,"workforceUnassigned": "Unassigned"
+    ,"workforceStatusTimeline": "Status timeline"
+    ,"workforceCheckIn": "Check in"
+    ,"workforceAttendanceRecords": "Attendance records"
+    ,"workforceTrackedJobs": "Tracked jobs"
+    ,"workforceCompletedJobs": "Completed jobs"
+    ,"workforceCompletionRate": "Completion rate"
+    ,"workforcePendingWorkload": "Pending workload"
+    ,"workforceTechnicianWorkload": "Technician workload"
+    ,"workforceCompleted": "completed"
+    ,"workforcePending": "pending"
+    ,"workforceJobs": "jobs"
+    ,"workforcePriority": "priority"
+    ,"workforceAssignedJobs": "Assigned workforce jobs"
+    ,"workforceNoAssignedJobs": "No jobs are assigned to you."
+    ,"workforceProgress": "Progress"
+    ,"workforceAccept": "Accept"
+    ,"workforceReject": "Reject"
+    ,"workforceStartWork": "Start work"
+    ,"workforceUpdateProgress": "Update progress"
+    ,"workforceSubmitReport": "Submit report"
+    ,"workforceRejectJob": "Reject job"
+    ,"workforceRejectionReason": "Rejection reason"
+    ,"workforceConfirmRejection": "Confirm rejection"
+    ,"workforceProgressDetails": "Progress details"
+    ,"workforceDescribeProgress": "Describe work completed so far"
+    ,"workforceSaveProgress": "Save progress"
+    ,"workforceCompletionReport": "Submit completion report"
+    ,"workforceDiagnosticFindings": "Diagnostic findings"
+    ,"workforceServiceNotes": "Service notes"
+    ,"workforceDemoNotice": "Local demo workforce data. Assignment, attendance and approval actions are not connected to a backend."
+    ,"workforceNewRequest": "New request"
+    ,"workforceAssigned": "Assigned"
+    ,"workforceAccepted": "Accepted"
+    ,"workforceOnTheWay": "On the way"
+    ,"workforceArrived": "Arrived"
+    ,"workforceWorkStarted": "Work started"
+    ,"workforceInProgress": "In progress"
+    ,"workforceOnHold": "On hold"
+    ,"workforceAwaitingParts": "Awaiting parts"
+    ,"workforceAwaitingCustomer": "Awaiting customer"
+    ,"workforceCompletedStatus": "Completed"
+    ,"workforceAwaitingApproval": "Awaiting approval"
+    ,"workforceClosed": "Closed"
+    ,"workforceCancelled": "Cancelled"
+  }

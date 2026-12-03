@@ -1,0 +1,252 @@
+00:00 +0: loading /Users/tarundawande/Developer/Projects/Sabsudhrega_Frontend/test/operations_workflows_test.dart
+00:00 +0: /Users/tarundawande/Developer/Projects/Sabsudhrega_Frontend/test/inner_workflows_test.dart: technician job, service, location, and portfolio changes persist
+00:00 +1: /Users/tarundawande/Developer/Projects/Sabsudhrega_Frontend/test/inner_workflows_test.dart: corporate invitations and tickets persist local decisions
+00:00 +2: /Users/tarundawande/Developer/Projects/Sabsudhrega_Frontend/test/operations_workflows_test.dart: operation seed has required document counts and linked IDs
+00:00 +3: /Users/tarundawande/Developer/Projects/Sabsudhrega_Frontend/test/operations_workflows_test.dart: contract transitions enforce workflow and append audit/version records
+00:00 +4: /Users/tarundawande/Developer/Projects/Sabsudhrega_Frontend/test/operations_workflows_test.dart: GST calculator handles registered intra/interstate and unregistered suppliers
+00:00 +5: /Users/tarundawande/Developer/Projects/Sabsudhrega_Frontend/test/operations_workflows_test.dart: work status and payment receipt are separate actions
+00:00 +6: /Users/tarundawande/Developer/Projects/Sabsudhrega_Frontend/test/operations_workflows_test.dart: PDF templates return non-empty sample documents
+00:00 +7: /Users/tarundawande/Developer/Projects/Sabsudhrega_Frontend/test/operations_workflows_test.dart: PDF templates return non-empty sample documents
+00:00 +8: /Users/tarundawande/Developer/Projects/Sabsudhrega_Frontend/test/corporate_service_request_test.dart: one-time service form validates, reviews, and submits
+00:00 +9: /Users/tarundawande/Developer/Projects/Sabsudhrega_Frontend/test/corporate_service_request_test.dart: one-time service form validates, reviews, and submits
+00:01 +10: /Users/tarundawande/Developer/Projects/Sabsudhrega_Frontend/test/corporate_service_request_test.dart: one-time service form validates, reviews, and submits
+00:01 +11: /Users/tarundawande/Developer/Projects/Sabsudhrega_Frontend/test/corporate_service_request_test.dart: one-time service form validates, reviews, and submits
+00:01 +12: /Users/tarundawande/Developer/Projects/Sabsudhrega_Frontend/test/corporate_service_request_test.dart: one-time service form validates, reviews, and submits
+00:01 +13: /Users/tarundawande/Developer/Projects/Sabsudhrega_Frontend/test/corporate_service_request_test.dart: one-time service form validates, reviews, and submits
+00:01 +14: /Users/tarundawande/Developer/Projects/Sabsudhrega_Frontend/test/corporate_service_request_test.dart: one-time service form validates, reviews, and submits
+00:01 +15: /Users/tarundawande/Developer/Projects/Sabsudhrega_Frontend/test/corporate_service_request_test.dart: one-time service form validates, reviews, and submits
+00:01 +16: /Users/tarundawande/Developer/Projects/Sabsudhrega_Frontend/test/customer_discovery_phase1a_test.dart: unknown or absent ID never opens a same-name or first profile
+00:01 +17: /Users/tarundawande/Developer/Projects/Sabsudhrega_Frontend/test/customer_phase1b_test.dart: technician and company have differentiated headers and explicit trust state
+00:02 +18: /Users/tarundawande/Developer/Projects/Sabsudhrega_Frontend/test/corporate_amc_enquiry_test.dart: my enquiries lists provider-linked enquiry and advances status
+00:02 +19: /Users/tarundawande/Developer/Projects/Sabsudhrega_Frontend/test/customer_discovery_phase1a_test.dart: service row retains selection; explicit save and exact company profile; back retains query, filter and sort
+00:02 +20: /Users/tarundawande/Developer/Projects/Sabsudhrega_Frontend/test/customer_discovery_phase1a_test.dart: service row retains selection; explicit save and exact company profile; back retains query, filter and sort
+00:02 +21: /Users/tarundawande/Developer/Projects/Sabsudhrega_Frontend/test/customer_discovery_phase1a_test.dart: service row retains selection; explicit save and exact company profile; back retains query, filter and sort
+00:03 +22: /Users/tarundawande/Developer/Projects/Sabsudhrega_Frontend/test/corporate_providers_test.dart: corporate providers search and open local detail
+00:03 +23: /Users/tarundawande/Developer/Projects/Sabsudhrega_Frontend/test/corporate_providers_test.dart: corporate providers search and open local detail
+00:03 +24: /Users/tarundawande/Developer/Projects/Sabsudhrega_Frontend/test/corporate_providers_test.dart: corporate providers search and open local detail
+00:03 +25: /Users/tarundawande/Developer/Projects/Sabsudhrega_Frontend/test/corporate_providers_test.dart: corporate providers search and open local detail
+00:03 +26: /Users/tarundawande/Developer/Projects/Sabsudhrega_Frontend/test/corporate_providers_test.dart: corporate providers search and open local detail
+00:03 +27: /Users/tarundawande/Developer/Projects/Sabsudhrega_Frontend/test/corporate_providers_test.dart: corporate providers search and open local detail
+00:03 +28: /Users/tarundawande/Developer/Projects/Sabsudhrega_Frontend/test/corporate_providers_test.dart: corporate providers search and open local detail
+00:03 +29: /Users/tarundawande/Developer/Projects/Sabsudhrega_Frontend/test/corporate_providers_test.dart: corporate providers search and open local detail
+00:03 +30: /Users/tarundawande/Developer/Projects/Sabsudhrega_Frontend/test/customer_discovery_phase1a_test.dart: home location, full catalog, portfolio owner, Explore tab
+00:04 +31: /Users/tarundawande/Developer/Projects/Sabsudhrega_Frontend/test/customer_discovery_phase1a_test.dart: home location, full catalog, portfolio owner, Explore tab
+00:04 +32: /Users/tarundawande/Developer/Projects/Sabsudhrega_Frontend/test/customer_discovery_phase1a_test.dart: home location, full catalog, portfolio owner, Explore tab
+00:04 +33: /Users/tarundawande/Developer/Projects/Sabsudhrega_Frontend/test/customer_discovery_phase1a_test.dart: home location, full catalog, portfolio owner, Explore tab
+00:04 +34: /Users/tarundawande/Developer/Projects/Sabsudhrega_Frontend/test/customer_discovery_phase1a_test.dart: home location, full catalog, portfolio owner, Explore tab
+00:04 +35: /Users/tarundawande/Developer/Projects/Sabsudhrega_Frontend/test/customer_discovery_phase1a_test.dart: home location, full catalog, portfolio owner, Explore tab
+00:04 +36: /Users/tarundawande/Developer/Projects/Sabsudhrega_Frontend/test/customer_discovery_phase1a_test.dart: home location, full catalog, portfolio owner, Explore tab
+00:04 +37: /Users/tarundawande/Developer/Projects/Sabsudhrega_Frontend/test/customer_discovery_phase1a_test.dart: home location, full catalog, portfolio owner, Explore tab
+00:04 +38: /Users/tarundawande/Developer/Projects/Sabsudhrega_Frontend/test/customer_discovery_phase1a_test.dart: home location, full catalog, portfolio owner, Explore tab
+00:04 +39: /Users/tarundawande/Developer/Projects/Sabsudhrega_Frontend/test/customer_phase1b_test.dart: missing images and empty records remain usable
+00:04 +40: /Users/tarundawande/Developer/Projects/Sabsudhrega_Frontend/test/customer_phase1b_test.dart: missing images and empty records remain usable
+00:04 +41: /Users/tarundawande/Developer/Projects/Sabsudhrega_Frontend/test/customer_discovery_phase1a_test.dart: Hindi search, recents, clear and no matches at enlarged text
+00:04 +42: /Users/tarundawande/Developer/Projects/Sabsudhrega_Frontend/test/customer_discovery_phase1a_test.dart: Hindi search, recents, clear and no matches at enlarged text
+00:05 +43: /Users/tarundawande/Developer/Projects/Sabsudhrega_Frontend/test/customer_discovery_phase1a_test.dart: Hindi search, recents, clear and no matches at enlarged text
+00:05 +44: /Users/tarundawande/Developer/Projects/Sabsudhrega_Frontend/test/customer_phase1b_test.dart: Hindi 2x text public pages at 320.0 logical px have no layout exception
+00:05 +45: /Users/tarundawande/Developer/Projects/Sabsudhrega_Frontend/test/customer_phase1b_test.dart: Hindi 2x text public pages at 320.0 logical px have no layout exception
+00:05 +46: /Users/tarundawande/Developer/Projects/Sabsudhrega_Frontend/test/customer_phase1b_test.dart: Hindi 2x text public pages at 320.0 logical px have no layout exception
+00:05 +47: /Users/tarundawande/Developer/Projects/Sabsudhrega_Frontend/test/customer_phase1b_test.dart: Hindi 2x text public pages at 320.0 logical px have no layout exception
+00:05 +48: /Users/tarundawande/Developer/Projects/Sabsudhrega_Frontend/test/customer_phase1b_test.dart: Hindi 2x text public pages at 320.0 logical px have no layout exception
+00:05 +49: /Users/tarundawande/Developer/Projects/Sabsudhrega_Frontend/test/customer_phase1b_test.dart: Hindi 2x text public pages at 320.0 logical px have no layout exception
+00:05 +50: /Users/tarundawande/Developer/Projects/Sabsudhrega_Frontend/test/corporate_customer_registration_test.dart: CorporateCustomerRegistrationScreen shows company step with progress
+00:05 +51: /Users/tarundawande/Developer/Projects/Sabsudhrega_Frontend/test/corporate_customer_registration_test.dart: CorporateCustomerRegistrationScreen shows company step with progress
+00:05 +52: /Users/tarundawande/Developer/Projects/Sabsudhrega_Frontend/test/corporate_customer_registration_test.dart: CorporateCustomerRegistrationScreen shows company step with progress
+00:05 +53: /Users/tarundawande/Developer/Projects/Sabsudhrega_Frontend/test/corporate_customer_registration_test.dart: CorporateCustomerRegistrationScreen shows company step with progress
+00:05 +54: /Users/tarundawande/Developer/Projects/Sabsudhrega_Frontend/test/corporate_customer_registration_test.dart: CorporateCustomerRegistrationScreen shows company step with progress
+00:05 +55: /Users/tarundawande/Developer/Projects/Sabsudhrega_Frontend/test/corporate_customer_registration_test.dart: CorporateCustomerRegistrationScreen shows company step with progress
+00:05 +56: /Users/tarundawande/Developer/Projects/Sabsudhrega_Frontend/test/corporate_customer_registration_test.dart: CorporateCustomerRegistrationScreen shows company step with progress
+00:06 +57: /Users/tarundawande/Developer/Projects/Sabsudhrega_Frontend/test/customer_discovery_phase1a_test.dart: hero company search opens local results without a visual replacement
+00:06 +58: /Users/tarundawande/Developer/Projects/Sabsudhrega_Frontend/test/corporate_customer_registration_test.dart: CorporateCustomerRegistrationScreen validates company name
+00:06 +59: /Users/tarundawande/Developer/Projects/Sabsudhrega_Frontend/test/corporate_customer_registration_test.dart: CorporateCustomerRegistrationScreen validates company name
+00:06 +60: /Users/tarundawande/Developer/Projects/Sabsudhrega_Frontend/test/corporate_customer_registration_test.dart: CorporateCustomerRegistrationScreen validates company name
+00:06 +61: /Users/tarundawande/Developer/Projects/Sabsudhrega_Frontend/test/corporate_customer_registration_test.dart: CorporateCustomerRegistrationScreen validates company name
+00:06 +62: /Users/tarundawande/Developer/Projects/Sabsudhrega_Frontend/test/corporate_customer_registration_test.dart: CorporateCustomerRegistrationScreen validates company name
+00:06 +63: /Users/tarundawande/Developer/Projects/Sabsudhrega_Frontend/test/corporate_customer_registration_test.dart: CorporateCustomerRegistrationScreen validates company name
+00:06 +64: /Users/tarundawande/Developer/Projects/Sabsudhrega_Frontend/test/corporate_customer_registration_test.dart: CorporateCustomerRegistrationScreen validates company name
+00:06 +65: /Users/tarundawande/Developer/Projects/Sabsudhrega_Frontend/test/compact_layout_test.dart: Compact Hindi layout: OtpVerificationScreen
+00:06 +66: /Users/tarundawande/Developer/Projects/Sabsudhrega_Frontend/test/compact_layout_test.dart: Compact Hindi layout: OtpVerificationScreen
+00:07 +67: /Users/tarundawande/Developer/Projects/Sabsudhrega_Frontend/test/corporate_customer_registration_test.dart: CorporateCustomerRegistrationScreen branches required and primary required
+00:07 +68: /Users/tarundawande/Developer/Projects/Sabsudhrega_Frontend/test/corporate_customer_registration_test.dart: CorporateCustomerRegistrationScreen branches required and primary required
+00:07 +69: /Users/tarundawande/Developer/Projects/Sabsudhrega_Frontend/test/demo_data_store_test.dart: central demo seed has requested counts and stable relationships
+00:07 +70: /Users/tarundawande/Developer/Projects/Sabsudhrega_Frontend/test/compact_layout_test.dart: Compact Hindi layout: AccountTypeRegistrationPlaceholderScreen
+00:07 +71: /Users/tarundawande/Developer/Projects/Sabsudhrega_Frontend/test/corporate_customer_registration_test.dart: CorporateCustomerRegistrationScreen add branch and continue
+00:07 +72: /Users/tarundawande/Developer/Projects/Sabsudhrega_Frontend/test/corporate_customer_registration_test.dart: CorporateCustomerRegistrationScreen add branch and continue
+00:07 +73: /Users/tarundawande/Developer/Projects/Sabsudhrega_Frontend/test/corporate_customer_registration_test.dart: CorporateCustomerRegistrationScreen add branch and continue
+00:07 +74: /Users/tarundawande/Developer/Projects/Sabsudhrega_Frontend/test/corporate_customer_registration_test.dart: CorporateCustomerRegistrationScreen add branch and continue
+00:07 +75: /Users/tarundawande/Developer/Projects/Sabsudhrega_Frontend/test/corporate_customer_registration_test.dart: CorporateCustomerRegistrationScreen add branch and continue
+00:07 +76: /Users/tarundawande/Developer/Projects/Sabsudhrega_Frontend/test/corporate_customer_registration_test.dart: CorporateCustomerRegistrationScreen add branch and continue
+00:07 +77: /Users/tarundawande/Developer/Projects/Sabsudhrega_Frontend/test/corporate_customer_registration_test.dart: CorporateCustomerRegistrationScreen add branch and continue
+00:07 +78: /Users/tarundawande/Developer/Projects/Sabsudhrega_Frontend/test/corporate_customer_registration_test.dart: CorporateCustomerRegistrationScreen add branch and continue
+00:07 +79: /Users/tarundawande/Developer/Projects/Sabsudhrega_Frontend/test/corporate_customer_registration_test.dart: CorporateCustomerRegistrationScreen add branch and continue
+00:07 +80: /Users/tarundawande/Developer/Projects/Sabsudhrega_Frontend/test/corporate_customer_registration_test.dart: CorporateCustomerRegistrationScreen add branch and continue
+00:07 +81: /Users/tarundawande/Developer/Projects/Sabsudhrega_Frontend/test/corporate_customer_registration_test.dart: CorporateCustomerRegistrationScreen add branch and continue
+00:07 +82: /Users/tarundawande/Developer/Projects/Sabsudhrega_Frontend/test/corporate_customer_registration_test.dart: CorporateCustomerRegistrationScreen add branch and continue
+00:07 +83: /Users/tarundawande/Developer/Projects/Sabsudhrega_Frontend/test/corporate_customer_registration_test.dart: CorporateCustomerRegistrationScreen add branch and continue
+00:07 +84: /Users/tarundawande/Developer/Projects/Sabsudhrega_Frontend/test/corporate_customer_registration_test.dart: CorporateCustomerRegistrationScreen add branch and continue
+00:07 +85: /Users/tarundawande/Developer/Projects/Sabsudhrega_Frontend/test/corporate_customer_registration_test.dart: CorporateCustomerRegistrationScreen add branch and continue
+00:07 +86: /Users/tarundawande/Developer/Projects/Sabsudhrega_Frontend/test/corporate_customer_registration_test.dart: CorporateCustomerRegistrationScreen add branch and continue
+00:07 +87: /Users/tarundawande/Developer/Projects/Sabsudhrega_Frontend/test/demo_profile_editor_test.dart: editor validates and saves a local profile
+00:07 +88: /Users/tarundawande/Developer/Projects/Sabsudhrega_Frontend/test/demo_profile_editor_test.dart: editor validates and saves a local profile
+00:07 +89: /Users/tarundawande/Developer/Projects/Sabsudhrega_Frontend/test/demo_profile_editor_test.dart: editor validates and saves a local profile
+00:07 +90: /Users/tarundawande/Developer/Projects/Sabsudhrega_Frontend/test/demo_profile_editor_test.dart: editor validates and saves a local profile
+00:08 +91: /Users/tarundawande/Developer/Projects/Sabsudhrega_Frontend/test/demo_profile_editor_test.dart: editor validates and saves a local profile
+00:08 +92: /Users/tarundawande/Developer/Projects/Sabsudhrega_Frontend/test/demo_profile_editor_test.dart: editor validates and saves a local profile
+00:08 +93: /Users/tarundawande/Developer/Projects/Sabsudhrega_Frontend/test/demo_profile_editor_test.dart: editor validates and saves a local profile
+00:08 +94: /Users/tarundawande/Developer/Projects/Sabsudhrega_Frontend/test/demo_profile_editor_test.dart: editor validates and saves a local profile
+00:08 +95: /Users/tarundawande/Developer/Projects/Sabsudhrega_Frontend/test/demo_profile_editor_test.dart: editor validates and saves a local profile
+00:08 +96: /Users/tarundawande/Developer/Projects/Sabsudhrega_Frontend/test/demo_profile_editor_test.dart: editor validates and saves a local profile
+00:08 +97: /Users/tarundawande/Developer/Projects/Sabsudhrega_Frontend/test/compact_layout_test.dart: Compact Hindi layout: ServiceProviderCompanyDashboard
+00:08 +98: /Users/tarundawande/Developer/Projects/Sabsudhrega_Frontend/test/corporate_customer_registration_test.dart: CorporateCustomerRegistrationScreen equipment validates quantity
+00:08 +99: /Users/tarundawande/Developer/Projects/Sabsudhrega_Frontend/test/corporate_customer_registration_test.dart: CorporateCustomerRegistrationScreen equipment validates quantity
+00:08 +100: /Users/tarundawande/Developer/Projects/Sabsudhrega_Frontend/test/corporate_customer_registration_test.dart: CorporateCustomerRegistrationScreen equipment validates quantity
+00:08 +101: /Users/tarundawande/Developer/Projects/Sabsudhrega_Frontend/test/corporate_customer_registration_test.dart: CorporateCustomerRegistrationScreen equipment validates quantity
+00:08 +102: /Users/tarundawande/Developer/Projects/Sabsudhrega_Frontend/test/corporate_customer_registration_test.dart: CorporateCustomerRegistrationScreen equipment validates quantity
+00:08 +103: /Users/tarundawande/Developer/Projects/Sabsudhrega_Frontend/test/corporate_customer_registration_test.dart: CorporateCustomerRegistrationScreen equipment validates quantity
+00:08 +104: /Users/tarundawande/Developer/Projects/Sabsudhrega_Frontend/test/corporate_customer_registration_test.dart: CorporateCustomerRegistrationScreen equipment validates quantity
+00:08 +105: /Users/tarundawande/Developer/Projects/Sabsudhrega_Frontend/test/corporate_customer_registration_test.dart: CorporateCustomerRegistrationScreen equipment validates quantity
+00:09 +106: /Users/tarundawande/Developer/Projects/Sabsudhrega_Frontend/test/corporate_customer_registration_test.dart: CorporateCustomerRegistrationScreen equipment validates quantity
+00:09 +107: /Users/tarundawande/Developer/Projects/Sabsudhrega_Frontend/test/corporate_customer_registration_test.dart: CorporateCustomerRegistrationScreen equipment validates quantity
+00:09 +108: /Users/tarundawande/Developer/Projects/Sabsudhrega_Frontend/test/corporate_customer_registration_test.dart: CorporateCustomerRegistrationScreen equipment validates quantity
+00:09 +109: /Users/tarundawande/Developer/Projects/Sabsudhrega_Frontend/test/corporate_customer_registration_test.dart: CorporateCustomerRegistrationScreen equipment validates quantity
+00:09 +110: /Users/tarundawande/Developer/Projects/Sabsudhrega_Frontend/test/corporate_customer_registration_test.dart: CorporateCustomerRegistrationScreen equipment validates quantity
+00:09 +111: /Users/tarundawande/Developer/Projects/Sabsudhrega_Frontend/test/corporate_customer_registration_test.dart: CorporateCustomerRegistrationScreen equipment validates quantity
+00:09 +112: /Users/tarundawande/Developer/Projects/Sabsudhrega_Frontend/test/widget_test.dart: Branded splash transitions to account entry
+00:09 +113: /Users/tarundawande/Developer/Projects/Sabsudhrega_Frontend/test/widget_test.dart: Branded splash transitions to account entry
+00:09 +114: /Users/tarundawande/Developer/Projects/Sabsudhrega_Frontend/test/widget_test.dart: Branded splash transitions to account entry
+00:09 +115: /Users/tarundawande/Developer/Projects/Sabsudhrega_Frontend/test/widget_test.dart: Branded splash transitions to account entry
+00:09 +116: /Users/tarundawande/Developer/Projects/Sabsudhrega_Frontend/test/corporate_customer_registration_test.dart: CorporateCustomerRegistrationScreen requirements can be added
+00:09 +117: /Users/tarundawande/Developer/Projects/Sabsudhrega_Frontend/test/otp_account_routing_test.dart: OTP verification gating incorrect OTP never opens the account type screen
+00:10 +118: /Users/tarundawande/Developer/Projects/Sabsudhrega_Frontend/test/otp_account_routing_test.dart: OTP verification gating incorrect OTP never opens the account type screen
+00:10 +119: /Users/tarundawande/Developer/Projects/Sabsudhrega_Frontend/test/otp_account_routing_test.dart: OTP verification gating incorrect OTP never opens the account type screen
+00:10 +120: /Users/tarundawande/Developer/Projects/Sabsudhrega_Frontend/test/otp_account_routing_test.dart: OTP verification gating incorrect OTP never opens the account type screen
+00:10 +121: /Users/tarundawande/Developer/Projects/Sabsudhrega_Frontend/test/otp_account_routing_test.dart: OTP verification gating incorrect OTP never opens the account type screen
+00:10 +122: /Users/tarundawande/Developer/Projects/Sabsudhrega_Frontend/test/otp_account_routing_test.dart: OTP verification gating incorrect OTP never opens the account type screen
+00:10 +123: /Users/tarundawande/Developer/Projects/Sabsudhrega_Frontend/test/otp_account_routing_test.dart: OTP verification gating incorrect OTP never opens the account type screen
+00:10 +124: /Users/tarundawande/Developer/Projects/Sabsudhrega_Frontend/test/otp_account_routing_test.dart: OTP verification gating incorrect OTP never opens the account type screen
+00:10 +125: /Users/tarundawande/Developer/Projects/Sabsudhrega_Frontend/test/otp_account_routing_test.dart: OTP verification gating incorrect OTP never opens the account type screen
+00:10 +126: /Users/tarundawande/Developer/Projects/Sabsudhrega_Frontend/test/otp_account_routing_test.dart: OTP verification gating incorrect OTP never opens the account type screen
+00:10 +127: /Users/tarundawande/Developer/Projects/Sabsudhrega_Frontend/test/otp_account_routing_test.dart: OTP verification gating incorrect OTP never opens the account type screen
+00:10 +128: /Users/tarundawande/Developer/Projects/Sabsudhrega_Frontend/test/otp_account_routing_test.dart: OTP verification gating incorrect OTP never opens the account type screen
+00:10 +129: /Users/tarundawande/Developer/Projects/Sabsudhrega_Frontend/test/corporate_customer_registration_test.dart: CorporateCustomerRegistrationScreen kyc validates pan and documents
+00:10 +130: /Users/tarundawande/Developer/Projects/Sabsudhrega_Frontend/test/corporate_customer_registration_test.dart: CorporateCustomerRegistrationScreen kyc validates pan and documents
+00:10 +131: /Users/tarundawande/Developer/Projects/Sabsudhrega_Frontend/test/corporate_customer_registration_test.dart: CorporateCustomerRegistrationScreen kyc validates pan and documents
+00:10 +132: /Users/tarundawande/Developer/Projects/Sabsudhrega_Frontend/test/corporate_customer_registration_test.dart: CorporateCustomerRegistrationScreen kyc validates pan and documents
+00:10 +133: /Users/tarundawande/Developer/Projects/Sabsudhrega_Frontend/test/corporate_customer_registration_test.dart: CorporateCustomerRegistrationScreen kyc validates pan and documents
+00:10 +134: /Users/tarundawande/Developer/Projects/Sabsudhrega_Frontend/test/corporate_customer_registration_test.dart: CorporateCustomerRegistrationScreen kyc validates pan and documents
+00:10 +135: /Users/tarundawande/Developer/Projects/Sabsudhrega_Frontend/test/corporate_customer_registration_test.dart: CorporateCustomerRegistrationScreen kyc validates pan and documents
+00:10 +136: /Users/tarundawande/Developer/Projects/Sabsudhrega_Frontend/test/corporate_customer_registration_test.dart: CorporateCustomerRegistrationScreen kyc validates pan and documents
+00:10 +137: /Users/tarundawande/Developer/Projects/Sabsudhrega_Frontend/test/otp_account_routing_test.dart: OTP verification gating correct OTP opens selection screen for unknown email
+00:10 +138: /Users/tarundawande/Developer/Projects/Sabsudhrega_Frontend/test/otp_account_routing_test.dart: OTP verification gating correct OTP opens selection screen for unknown email
+00:10 +139: /Users/tarundawande/Developer/Projects/Sabsudhrega_Frontend/test/otp_account_routing_test.dart: OTP verification gating correct OTP opens selection screen for unknown email
+00:10 +140: /Users/tarundawande/Developer/Projects/Sabsudhrega_Frontend/test/otp_account_routing_test.dart: OTP verification gating correct OTP opens selection screen for unknown email
+00:10 +141: /Users/tarundawande/Developer/Projects/Sabsudhrega_Frontend/test/otp_account_routing_test.dart: OTP verification gating correct OTP opens selection screen for unknown email
+00:10 +142: /Users/tarundawande/Developer/Projects/Sabsudhrega_Frontend/test/otp_account_routing_test.dart: OTP verification gating correct OTP opens selection screen for unknown email
+00:10 +143: /Users/tarundawande/Developer/Projects/Sabsudhrega_Frontend/test/otp_account_routing_test.dart: OTP verification gating correct OTP opens selection screen for unknown email
+00:10 +144: /Users/tarundawande/Developer/Projects/Sabsudhrega_Frontend/test/otp_account_routing_test.dart: OTP verification gating correct OTP opens selection screen for unknown email
+00:10 +145: /Users/tarundawande/Developer/Projects/Sabsudhrega_Frontend/test/compact_layout_test.dart: Compact Hindi layout: IndividualTechnicianDashboard
+00:10 +146: /Users/tarundawande/Developer/Projects/Sabsudhrega_Frontend/test/corporate_customer_registration_test.dart: CorporateCustomerRegistrationScreen kyc accepts documents and submits
+00:11 +147: /Users/tarundawande/Developer/Projects/Sabsudhrega_Frontend/test/corporate_customer_registration_test.dart: CorporateCustomerRegistrationScreen kyc accepts documents and submits
+00:11 +148: /Users/tarundawande/Developer/Projects/Sabsudhrega_Frontend/test/corporate_customer_registration_test.dart: CorporateCustomerRegistrationScreen kyc accepts documents and submits
+00:11 +149: /Users/tarundawande/Developer/Projects/Sabsudhrega_Frontend/test/corporate_customer_registration_test.dart: CorporateCustomerRegistrationScreen kyc accepts documents and submits
+00:11 +150: /Users/tarundawande/Developer/Projects/Sabsudhrega_Frontend/test/corporate_customer_registration_test.dart: CorporateCustomerRegistrationScreen kyc accepts documents and submits
+00:11 +151: /Users/tarundawande/Developer/Projects/Sabsudhrega_Frontend/test/corporate_customer_registration_test.dart: CorporateCustomerRegistrationScreen kyc accepts documents and submits
+00:11 +152: /Users/tarundawande/Developer/Projects/Sabsudhrega_Frontend/test/corporate_customer_registration_test.dart: CorporateCustomerRegistrationScreen kyc accepts documents and submits
+00:11 +153: /Users/tarundawande/Developer/Projects/Sabsudhrega_Frontend/test/corporate_customer_registration_test.dart: CorporateCustomerRegistrationScreen kyc accepts documents and submits
+00:11 +154: /Users/tarundawande/Developer/Projects/Sabsudhrega_Frontend/test/corporate_customer_registration_test.dart: CorporateCustomerRegistrationScreen kyc accepts documents and submits
+00:12 +155: /Users/tarundawande/Developer/Projects/Sabsudhrega_Frontend/test/corporate_customer_registration_test.dart: CorporateCustomerRegistrationScreen kyc accepts documents and submits
+00:12 +156: /Users/tarundawande/Developer/Projects/Sabsudhrega_Frontend/test/otp_account_routing_test.dart: OTP verification gating demo account demo_business opens its dashboard
+00:12 +157: /Users/tarundawande/Developer/Projects/Sabsudhrega_Frontend/test/demo_ui_widgets_test.dart: shared demo widgets render and search clears
+00:12 +158: /Users/tarundawande/Developer/Projects/Sabsudhrega_Frontend/test/demo_ui_widgets_test.dart: shared demo widgets render and search clears
+00:12 +159: /Users/tarundawande/Developer/Projects/Sabsudhrega_Frontend/test/demo_ui_widgets_test.dart: shared demo widgets render and search clears
+00:12 +160: /Users/tarundawande/Developer/Projects/Sabsudhrega_Frontend/test/demo_ui_widgets_test.dart: shared demo widgets render and search clears
+00:12 +161: /Users/tarundawande/Developer/Projects/Sabsudhrega_Frontend/test/demo_ui_widgets_test.dart: shared demo widgets render and search clears
+00:12 +162: /Users/tarundawande/Developer/Projects/Sabsudhrega_Frontend/test/corporate_customer_registration_test.dart: CorporateCustomerRegistrationScreen review lists sections and edit jumps
+00:13 +163: /Users/tarundawande/Developer/Projects/Sabsudhrega_Frontend/test/customer_search_refinement_test.dart: en suggestions never move hero/search; keyboard and Android back remain safe
+00:13 +164: /Users/tarundawande/Developer/Projects/Sabsudhrega_Frontend/test/customer_search_refinement_test.dart: en suggestions never move hero/search; keyboard and Android back remain safe
+00:13 +165: /Users/tarundawande/Developer/Projects/Sabsudhrega_Frontend/test/customer_search_refinement_test.dart: en suggestions never move hero/search; keyboard and Android back remain safe
+00:13 +166: /Users/tarundawande/Developer/Projects/Sabsudhrega_Frontend/test/customer_search_refinement_test.dart: en suggestions never move hero/search; keyboard and Android back remain safe
+00:13 +167: /Users/tarundawande/Developer/Projects/Sabsudhrega_Frontend/test/customer_search_refinement_test.dart: en suggestions never move hero/search; keyboard and Android back remain safe
+00:14 +168: /Users/tarundawande/Developer/Projects/Sabsudhrega_Frontend/test/customer_search_refinement_test.dart: en suggestions never move hero/search; keyboard and Android back remain safe
+00:14 +169: /Users/tarundawande/Developer/Projects/Sabsudhrega_Frontend/test/customer_search_refinement_test.dart: en suggestions never move hero/search; keyboard and Android back remain safe
+00:14 +170: /Users/tarundawande/Developer/Projects/Sabsudhrega_Frontend/test/customer_search_refinement_test.dart: en suggestions never move hero/search; keyboard and Android back remain safe
+00:14 +171: /Users/tarundawande/Developer/Projects/Sabsudhrega_Frontend/test/individual_technician_registration_test.dart: IndividualTechnicianRegistrationScreen shows personal details step with progress and contacts
+00:14 +172: /Users/tarundawande/Developer/Projects/Sabsudhrega_Frontend/test/customer_search_refinement_test.dart: hi suggestions never move hero/search; keyboard and Android back remain safe
+00:14 +173: /Users/tarundawande/Developer/Projects/Sabsudhrega_Frontend/test/customer_search_refinement_test.dart: hi suggestions never move hero/search; keyboard and Android back remain safe
+00:14 +174: /Users/tarundawande/Developer/Projects/Sabsudhrega_Frontend/test/customer_search_refinement_test.dart: hi suggestions never move hero/search; keyboard and Android back remain safe
+00:14 +175: /Users/tarundawande/Developer/Projects/Sabsudhrega_Frontend/test/customer_search_refinement_test.dart: hi suggestions never move hero/search; keyboard and Android back remain safe
+00:14 +176: /Users/tarundawande/Developer/Projects/Sabsudhrega_Frontend/test/customer_home_motion_test.dart: reduced motion keeps welcome and offer still but permits swiping
+00:15 +177: /Users/tarundawande/Developer/Projects/Sabsudhrega_Frontend/test/customer_home_motion_test.dart: reduced motion keeps welcome and offer still but permits swiping
+00:15 +178: /Users/tarundawande/Developer/Projects/Sabsudhrega_Frontend/test/customer_home_motion_test.dart: reduced motion keeps welcome and offer still but permits swiping
+00:15 +179: /Users/tarundawande/Developer/Projects/Sabsudhrega_Frontend/test/customer_home_motion_test.dart: reduced motion keeps welcome and offer still but permits swiping
+00:15 +180: /Users/tarundawande/Developer/Projects/Sabsudhrega_Frontend/test/customer_home_motion_test.dart: reduced motion keeps welcome and offer still but permits swiping
+00:15 +181: /Users/tarundawande/Developer/Projects/Sabsudhrega_Frontend/test/customer_home_motion_test.dart: reduced motion keeps welcome and offer still but permits swiping
+00:15 +182: /Users/tarundawande/Developer/Projects/Sabsudhrega_Frontend/test/individual_technician_registration_test.dart: IndividualTechnicianRegistrationScreen requires a category and a sub-service selection
+00:15 +183: /Users/tarundawande/Developer/Projects/Sabsudhrega_Frontend/test/individual_technician_registration_test.dart: IndividualTechnicianRegistrationScreen work location requires address and coverage; duplicate coverage is rejected
+00:16 +184: /Users/tarundawande/Developer/Projects/Sabsudhrega_Frontend/test/individual_technician_registration_test.dart: IndividualTechnicianRegistrationScreen work location requires address and coverage; duplicate coverage is rejected
+00:16 +185: /Users/tarundawande/Developer/Projects/Sabsudhrega_Frontend/test/individual_technician_registration_test.dart: IndividualTechnicianRegistrationScreen work location requires address and coverage; duplicate coverage is rejected
+00:16 +186: /Users/tarundawande/Developer/Projects/Sabsudhrega_Frontend/test/individual_technician_registration_test.dart: IndividualTechnicianRegistrationScreen work location requires address and coverage; duplicate coverage is rejected
+00:16 +187: /Users/tarundawande/Developer/Projects/Sabsudhrega_Frontend/test/individual_technician_registration_test.dart: IndividualTechnicianRegistrationScreen work location requires address and coverage; duplicate coverage is rejected
+00:16 +188: /Users/tarundawande/Developer/Projects/Sabsudhrega_Frontend/test/individual_technician_registration_test.dart: IndividualTechnicianRegistrationScreen work location requires address and coverage; duplicate coverage is rejected
+00:16 +189: /Users/tarundawande/Developer/Projects/Sabsudhrega_Frontend/test/individual_technician_registration_test.dart: IndividualTechnicianRegistrationScreen work location requires address and coverage; duplicate coverage is rejected
+00:16 +190: /Users/tarundawande/Developer/Projects/Sabsudhrega_Frontend/test/individual_technician_registration_test.dart: IndividualTechnicianRegistrationScreen work location requires address and coverage; duplicate coverage is rejected
+00:16 +191: /Users/tarundawande/Developer/Projects/Sabsudhrega_Frontend/test/individual_technician_registration_test.dart: IndividualTechnicianRegistrationScreen work location requires address and coverage; duplicate coverage is rejected
+00:16 +192: /Users/tarundawande/Developer/Projects/Sabsudhrega_Frontend/test/individual_technician_registration_test.dart: IndividualTechnicianRegistrationScreen work location requires address and coverage; duplicate coverage is rejected
+00:16 +193: /Users/tarundawande/Developer/Projects/Sabsudhrega_Frontend/test/individual_technician_registration_test.dart: IndividualTechnicianRegistrationScreen work location requires address and coverage; duplicate coverage is rejected
+00:16 +194: /Users/tarundawande/Developer/Projects/Sabsudhrega_Frontend/test/individual_technician_registration_test.dart: IndividualTechnicianRegistrationScreen work location requires address and coverage; duplicate coverage is rejected
+00:16 +195: /Users/tarundawande/Developer/Projects/Sabsudhrega_Frontend/test/individual_technician_registration_test.dart: IndividualTechnicianRegistrationScreen work location requires address and coverage; duplicate coverage is rejected
+00:16 +196: /Users/tarundawande/Developer/Projects/Sabsudhrega_Frontend/test/individual_technician_registration_test.dart: IndividualTechnicianRegistrationScreen work location requires address and coverage; duplicate coverage is rejected
+00:16 +197: /Users/tarundawande/Developer/Projects/Sabsudhrega_Frontend/test/account_type_selection_screen_test.dart: AccountTypeSelectionScreen shows heading, subtitle and all four options
+00:16 +198: /Users/tarundawande/Developer/Projects/Sabsudhrega_Frontend/test/service_provider_company_registration_test.dart: ServiceProviderCompanyRegistrationScreen shows company step with progress and continue later
+00:17 +199: /Users/tarundawande/Developer/Projects/Sabsudhrega_Frontend/test/service_provider_company_registration_test.dart: ServiceProviderCompanyRegistrationScreen shows company step with progress and continue later
+00:17 +200: /Users/tarundawande/Developer/Projects/Sabsudhrega_Frontend/test/service_provider_company_registration_test.dart: ServiceProviderCompanyRegistrationScreen shows company step with progress and continue later
+00:17 +201: /Users/tarundawande/Developer/Projects/Sabsudhrega_Frontend/test/individual_technician_registration_test.dart: IndividualTechnicianRegistrationScreen requires post office selection when lookup returns several
+00:17 +202: /Users/tarundawande/Developer/Projects/Sabsudhrega_Frontend/test/account_type_selection_screen_test.dart: AccountTypeSelectionScreen Continue opens Individual Customer registration
+00:17 +203: /Users/tarundawande/Developer/Projects/Sabsudhrega_Frontend/test/service_provider_company_registration_test.dart: ServiceProviderCompanyRegistrationScreen validates company name before advancing
+00:17 +204: /Users/tarundawande/Developer/Projects/Sabsudhrega_Frontend/test/service_provider_company_registration_test.dart: ServiceProviderCompanyRegistrationScreen validates company name before advancing
+00:17 +205: /Users/tarundawande/Developer/Projects/Sabsudhrega_Frontend/test/individual_customer_registration_test.dart: IndividualCustomerRegistrationScreen shows the verified mobile with a badge and no email row
+00:17 +206: /Users/tarundawande/Developer/Projects/Sabsudhrega_Frontend/test/individual_customer_registration_test.dart: IndividualCustomerRegistrationScreen shows the verified mobile with a badge and no email row
+00:18 +207: /Users/tarundawande/Developer/Projects/Sabsudhrega_Frontend/test/individual_customer_registration_test.dart: IndividualCustomerRegistrationScreen shows the verified mobile with a badge and no email row
+00:18 +208: /Users/tarundawande/Developer/Projects/Sabsudhrega_Frontend/test/individual_technician_registration_test.dart: IndividualTechnicianRegistrationScreen kyc validates fields and accepts picked documents
+00:18 +209: /Users/tarundawande/Developer/Projects/Sabsudhrega_Frontend/test/individual_technician_registration_test.dart: IndividualTechnicianRegistrationScreen kyc validates fields and accepts picked documents
+00:18 +210: /Users/tarundawande/Developer/Projects/Sabsudhrega_Frontend/test/individual_technician_registration_test.dart: IndividualTechnicianRegistrationScreen kyc validates fields and accepts picked documents
+00:18 +211: /Users/tarundawande/Developer/Projects/Sabsudhrega_Frontend/test/individual_technician_registration_test.dart: IndividualTechnicianRegistrationScreen kyc validates fields and accepts picked documents
+00:18 +212: /Users/tarundawande/Developer/Projects/Sabsudhrega_Frontend/test/service_provider_company_registration_test.dart: ServiceProviderCompanyRegistrationScreen authorized person validates name
+00:18 +213: /Users/tarundawande/Developer/Projects/Sabsudhrega_Frontend/test/service_provider_company_registration_test.dart: ServiceProviderCompanyRegistrationScreen authorized person validates name
+00:18 +214: /Users/tarundawande/Developer/Projects/Sabsudhrega_Frontend/test/individual_customer_registration_test.dart: IndividualCustomerRegistrationScreen review button stays disabled until name and address are valid
+00:18 +215: /Users/tarundawande/Developer/Projects/Sabsudhrega_Frontend/test/individual_customer_registration_test.dart: IndividualCustomerRegistrationScreen review button stays disabled until name and address are valid
+00:18 +216: /Users/tarundawande/Developer/Projects/Sabsudhrega_Frontend/test/individual_technician_registration_test.dart: IndividualTechnicianRegistrationScreen profile photo is required and can be picked from camera
+00:18 +217: /Users/tarundawande/Developer/Projects/Sabsudhrega_Frontend/test/individual_technician_registration_test.dart: IndividualTechnicianRegistrationScreen profile photo is required and can be picked from camera
+00:18 +218: /Users/tarundawande/Developer/Projects/Sabsudhrega_Frontend/test/individual_technician_registration_test.dart: IndividualTechnicianRegistrationScreen profile photo is required and can be picked from camera
+00:18 +219: /Users/tarundawande/Developer/Projects/Sabsudhrega_Frontend/test/individual_technician_registration_test.dart: IndividualTechnicianRegistrationScreen profile photo is required and can be picked from camera
+00:18 +220: /Users/tarundawande/Developer/Projects/Sabsudhrega_Frontend/test/individual_technician_registration_test.dart: IndividualTechnicianRegistrationScreen profile photo is required and can be picked from camera
+00:18 +221: /Users/tarundawande/Developer/Projects/Sabsudhrega_Frontend/test/individual_technician_registration_test.dart: IndividualTechnicianRegistrationScreen profile photo is required and can be picked from camera
+00:19 +222: /Users/tarundawande/Developer/Projects/Sabsudhrega_Frontend/test/individual_technician_registration_test.dart: IndividualTechnicianRegistrationScreen profile photo is required and can be picked from camera
+00:19 +223: /Users/tarundawande/Developer/Projects/Sabsudhrega_Frontend/test/individual_customer_registration_test.dart: IndividualCustomerRegistrationScreen shows a loading indicator while the lookup is running
+00:19 +224: /Users/tarundawande/Developer/Projects/Sabsudhrega_Frontend/test/service_provider_company_registration_test.dart: ServiceProviderCompanyRegistrationScreen catalogue search filters
+00:19 +225: /Users/tarundawande/Developer/Projects/Sabsudhrega_Frontend/test/service_provider_company_registration_test.dart: ServiceProviderCompanyRegistrationScreen catalogue search filters
+00:19 +226: /Users/tarundawande/Developer/Projects/Sabsudhrega_Frontend/test/individual_technician_registration_test.dart: IndividualTechnicianRegistrationScreen review lists every section and edit jumps to a step
+00:19 +227: /Users/tarundawande/Developer/Projects/Sabsudhrega_Frontend/test/individual_customer_registration_test.dart: IndividualCustomerRegistrationScreen offers a dropdown when several post offices are returned
+00:19 +228: /Users/tarundawande/Developer/Projects/Sabsudhrega_Frontend/test/service_provider_company_registration_test.dart: ServiceProviderCompanyRegistrationScreen branches required and primary required
+00:19 +229: /Users/tarundawande/Developer/Projects/Sabsudhrega_Frontend/test/service_provider_company_registration_test.dart: ServiceProviderCompanyRegistrationScreen branches required and primary required
+00:20 +230: /Users/tarundawande/Developer/Projects/Sabsudhrega_Frontend/test/service_provider_company_registration_test.dart: ServiceProviderCompanyRegistrationScreen branches required and primary required
+00:20 +231: /Users/tarundawande/Developer/Projects/Sabsudhrega_Frontend/test/individual_technician_registration_test.dart: IndividualTechnicianRegistrationScreen submitting shows the success screen and done pops
+00:20 +232: /Users/tarundawande/Developer/Projects/Sabsudhrega_Frontend/test/individual_customer_registration_test.dart: IndividualCustomerRegistrationScreen requires house and street address before saving
+00:20 +233: /Users/tarundawande/Developer/Projects/Sabsudhrega_Frontend/test/individual_customer_registration_test.dart: IndividualCustomerRegistrationScreen requires house and street address before saving
+00:20 +234: /Users/tarundawande/Developer/Projects/Sabsudhrega_Frontend/test/individual_customer_registration_test.dart: IndividualCustomerRegistrationScreen requires house and street address before saving
+00:20 +235: /Users/tarundawande/Developer/Projects/Sabsudhrega_Frontend/test/service_provider_company_registration_test.dart: ServiceProviderCompanyRegistrationScreen add branch, coverage, and continue
+00:20 +236: /Users/tarundawande/Developer/Projects/Sabsudhrega_Frontend/test/individual_customer_registration_test.dart: IndividualCustomerRegistrationScreen review screen lists every value and Edit returns to the form
+00:20 +237: /Users/tarundawande/Developer/Projects/Sabsudhrega_Frontend/test/service_provider_company_registration_test.dart: ServiceProviderCompanyRegistrationScreen teams optional skip
+00:20 +238: /Users/tarundawande/Developer/Projects/Sabsudhrega_Frontend/test/service_provider_company_registration_test.dart: ServiceProviderCompanyRegistrationScreen teams optional skip
+00:21 +239: /Users/tarundawande/Developer/Projects/Sabsudhrega_Frontend/test/service_provider_company_registration_test.dart: ServiceProviderCompanyRegistrationScreen teams optional skip
+00:21 +240: /Users/tarundawande/Developer/Projects/Sabsudhrega_Frontend/test/individual_customer_registration_test.dart: IndividualCustomerRegistrationScreen small screen shows the whole flow without overflow
+00:21 +241: /Users/tarundawande/Developer/Projects/Sabsudhrega_Frontend/test/service_provider_company_registration_test.dart: ServiceProviderCompanyRegistrationScreen add team with specializations and leader
+00:21 +242: /Users/tarundawande/Developer/Projects/Sabsudhrega_Frontend/test/service_provider_company_registration_test.dart: ServiceProviderCompanyRegistrationScreen add team with specializations and leader
+00:21 +243: /Users/tarundawande/Developer/Projects/Sabsudhrega_Frontend/test/service_provider_company_registration_test.dart: ServiceProviderCompanyRegistrationScreen kyc validates pan and required documents
+00:22 +244: /Users/tarundawande/Developer/Projects/Sabsudhrega_Frontend/test/service_provider_company_registration_test.dart: ServiceProviderCompanyRegistrationScreen kyc accepts documents and submits
+00:22 +245: /Users/tarundawande/Developer/Projects/Sabsudhrega_Frontend/test/service_provider_company_registration_test.dart: ServiceProviderCompanyRegistrationScreen review lists sections and edit jumps
+00:23 +246: /Users/tarundawande/Developer/Projects/Sabsudhrega_Frontend/test/service_provider_company_registration_test.dart: ServiceProviderCompanyRegistrationScreen submit shows success and done pops
+00:23 +247: /Users/tarundawande/Developer/Projects/Sabsudhrega_Frontend/test/service_provider_company_registration_test.dart: ServiceProviderCompanyRegistrationScreen continue later saves and restores draft
+00:23 +248: /Users/tarundawande/Developer/Projects/Sabsudhrega_Frontend/test/service_provider_company_registration_test.dart: ServiceProviderCompanyRegistrationScreen renders Hindi translations
+00:23 +249: /Users/tarundawande/Developer/Projects/Sabsudhrega_Frontend/test/service_provider_company_registration_test.dart: ServiceProviderCompanyRegistrationScreen small screen no overflow
+00:23 +250: All tests passed!

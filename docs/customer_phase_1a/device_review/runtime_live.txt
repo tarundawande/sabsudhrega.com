@@ -1,0 +1,490 @@
+Live app-process capture PID: 22266
+Actions: Home -> Explore -> scroll listing -> return -> Home
+--------- beginning of system
+12-01 18:10:01.989 22266 22266 V Configuration: Updating configuration, locales updated from [] to [en_IN]
+12-01 18:10:02.281 22266 22266 D ResourcesManagerExtImpl: applyConfigurationToAppResourcesLocked app.getDisplayId() return callback.displayId:-1
+12-01 18:10:02.333 22266 22296 I DisplayManager: Choreographer implicitly registered for the refresh rate.
+12-01 18:10:02.336 22266 22266 D ResourcesManagerExtImpl: applyConfigurationToAppResourcesLocked app.getDisplayId() return callback.displayId:0
+12-01 18:10:02.352 22266 22266 D OplusPredictiveBackController: should not HookOnBackInvokedCallbackEnabled for application com.example.sabsudhrega_frontend.MainActivity@bc33569 sdk: 36
+12-01 18:10:03.272 22266 22266 D OplusInputMethodUtil: init sDebug to false, init sDebugIme to false, init sAlwaysOn to false
+12-01 18:10:03.272 22266 22266 D OplusInputMethodUtil: updateDebugToClass InputMethodManager.DEBUG = false
+12-01 18:10:03.272 22266 22266 D OplusInputMethodUtil: updateDebugToClass ImeFocusController.DEBUG = false
+12-01 18:10:03.272 22266 22266 D OplusInputMethodUtil: updateDebugToClass OnBackInvokedDispatcher.DEBUG = false
+12-01 18:10:03.272 22266 22266 D OplusInputMethodUtil: updateDebugToClass InsetsController.DEBUG = false
+12-01 18:10:03.273 22266 22266 D OplusInputMethodUtil: updateDebugToClass BaseInputConnection.DEBUG = false
+12-01 18:10:03.338 22266 22266 D ActivityThread: ComponentInfo{com.example.sabsudhrega_frontend/com.example.sabsudhrega_frontend.MainActivity} checkFinished=false 2
+12-01 18:10:03.338 22266 22266 D ResourcesManagerExtImpl: applyConfigurationToAppResourcesLocked app.getDisplayId() return callback.displayId:0
+12-01 18:10:03.733 22266 22266 D ResourcesManagerExtImpl: applyConfigurationToAppResourcesLocked app.getDisplayId() return callback.displayId:0
+12-01 18:10:03.773 22266 22266 D VRI[MainActivity]: relayoutWindow result, sizeChanged:true, surfaceControlChanged:true, transformHintChanged:false, mSurfaceSize:Point(720, 1604), mLastSurfaceSize:Point(0, 0), mWidth:-1, mHeight:-1, requestedWidth:720, requestedHeight:1604, transformHint:0, installOrientation:0, displayRotation:0, isSurfaceValid:true, attr.flag:-2122252032, tmpFrames:ClientWindowFrames{frame=[0,0][720,1604] display=[0,0][720,1604] parentFrame=[0,0][0,0]}, relayoutAsync:false, mSyncSeqId:0
+12-01 18:10:03.773 22266 22266 W VRI[MainActivity]: updateBlastSurfaceIfNeeded, surfaceSize:Point(720, 1604), lastSurfaceSize:Point(0, 0), format:-3, blastBufferQueue:null
+12-01 18:10:03.931 22266 22266 W VRI[MainActivity]: handleResized, msg:, frameChanged:false, configChanged:false, displayChanged:false, attachedFrameChanged:false, compatScaleChanged:false, pendingDragResizing=false
+12-01 18:10:05.595 22266 22266 D VRI[MainActivity]: relayoutWindow result, sizeChanged:false, surfaceControlChanged:false, transformHintChanged:false, mSurfaceSize:Point(720, 1604), mLastSurfaceSize:Point(720, 1604), mWidth:720, mHeight:1604, requestedWidth:720, requestedHeight:1604, transformHint:0, installOrientation:0, displayRotation:0, isSurfaceValid:true, attr.flag:-2122252032, tmpFrames:ClientWindowFrames{frame=[0,0][720,1604] display=[0,0][720,1604] parentFrame=[0,0][0,0]}, relayoutAsync:false, mSyncSeqId:0
+12-01 18:10:05.595 22266 22266 W VRI[MainActivity]: updateBlastSurfaceIfNeeded, surfaceSize:Point(720, 1604), lastSurfaceSize:Point(720, 1604), format:-3, blastBufferQueue:android.graphics.BLASTBufferQueue@bb02d04
+12-01 18:10:08.501 22266 22266 I Quality : GetResourcesInfo:66952308,/data/app/~~06O5Gox86mBkudYZl0r25w==/com.google.android.marvin.talkback-Ka6KiYj6ha0bVQv8QGZhwg==/base.apk
+12-01 18:10:08.567 22266 22266 I Quality : GetResourcesInfo:64221154,/data/app/~~_HJuxmmH-NEYMHntzoylTQ==/com.coloros.note-lO2wlkoNfS84muMreqNM1Q==/base.apk
+12-01 18:10:08.677 22266 22266 I Quality : GetResourcesInfo:106396077,/data/app/~~U6zErcY0sAw3JZnq3GbJDw==/com.google.android.googlequicksearchbox-fYsDSOZnq9mdvMnnlQA0Vw==/base.apk
+12-01 18:10:09.881 22266 22266 D VRI[MainActivity]: relayoutWindow result, sizeChanged:false, surfaceControlChanged:false, transformHintChanged:false, mSurfaceSize:Point(720, 1604), mLastSurfaceSize:Point(720, 1604), mWidth:720, mHeight:1604, requestedWidth:720, requestedHeight:1604, transformHint:0, installOrientation:0, displayRotation:0, isSurfaceValid:true, attr.flag:-2122252032, tmpFrames:ClientWindowFrames{frame=[0,0][720,1604] display=[0,0][720,1604] parentFrame=[0,0][720,1604]}, relayoutAsync:true, mSyncSeqId:0
+12-01 18:10:09.881 22266 22266 W VRI[MainActivity]: updateBlastSurfaceIfNeeded, surfaceSize:Point(720, 1604), lastSurfaceSize:Point(720, 1604), format:-3, blastBufferQueue:android.graphics.BLASTBufferQueue@bb02d04
+12-01 18:10:09.884 22266 22266 I Quality : GetResourcesInfo:237569539,total
+12-01 18:10:10.399 22266 22266 D VRI[MainActivity]: relayoutWindow result, sizeChanged:false, surfaceControlChanged:false, transformHintChanged:false, mSurfaceSize:Point(720, 1604), mLastSurfaceSize:Point(720, 1604), mWidth:720, mHeight:1604, requestedWidth:720, requestedHeight:1604, transformHint:0, installOrientation:0, displayRotation:0, isSurfaceValid:true, attr.flag:-2122252032, tmpFrames:ClientWindowFrames{frame=[0,0][720,1604] display=[0,0][720,1604] parentFrame=[0,0][720,1604]}, relayoutAsync:true, mSyncSeqId:0
+12-01 18:10:10.399 22266 22266 W VRI[MainActivity]: updateBlastSurfaceIfNeeded, surfaceSize:Point(720, 1604), lastSurfaceSize:Point(720, 1604), format:-3, blastBufferQueue:android.graphics.BLASTBufferQueue@bb02d04
+12-01 18:10:20.452 22266 22266 D OplusInputMethodManagerInternal: get inputMethodManager extension: com.android.internal.view.IInputMethodManager$Stub$Proxy@3c5548d
+12-01 18:10:33.652 22266 22266 D VRI[MainActivity]: relayoutWindow result, sizeChanged:false, surfaceControlChanged:false, transformHintChanged:false, mSurfaceSize:Point(720, 1604), mLastSurfaceSize:Point(720, 1604), mWidth:720, mHeight:1604, requestedWidth:720, requestedHeight:1604, transformHint:0, installOrientation:0, displayRotation:0, isSurfaceValid:true, attr.flag:-2122252032, tmpFrames:ClientWindowFrames{frame=[0,0][720,1604] display=[0,0][720,1604] parentFrame=[0,0][720,1604]}, relayoutAsync:true, mSyncSeqId:0
+12-01 18:10:33.652 22266 22266 W VRI[MainActivity]: updateBlastSurfaceIfNeeded, surfaceSize:Point(720, 1604), lastSurfaceSize:Point(720, 1604), format:-3, blastBufferQueue:android.graphics.BLASTBufferQueue@bb02d04
+12-01 18:10:56.836 22266 22266 D VRI[MainActivity]: relayoutWindow result, sizeChanged:false, surfaceControlChanged:false, transformHintChanged:false, mSurfaceSize:Point(720, 1604), mLastSurfaceSize:Point(720, 1604), mWidth:720, mHeight:1604, requestedWidth:720, requestedHeight:1604, transformHint:0, installOrientation:0, displayRotation:0, isSurfaceValid:true, attr.flag:-2122252032, tmpFrames:ClientWindowFrames{frame=[0,0][720,1604] display=[0,0][720,1604] parentFrame=[0,0][720,1604]}, relayoutAsync:true, mSyncSeqId:0
+12-01 18:10:56.836 22266 22266 W VRI[MainActivity]: updateBlastSurfaceIfNeeded, surfaceSize:Point(720, 1604), lastSurfaceSize:Point(720, 1604), format:-3, blastBufferQueue:android.graphics.BLASTBufferQueue@bb02d04
+12-01 18:10:58.027 22266 22266 D VRI[MainActivity]: relayoutWindow result, sizeChanged:false, surfaceControlChanged:false, transformHintChanged:false, mSurfaceSize:Point(720, 1604), mLastSurfaceSize:Point(720, 1604), mWidth:720, mHeight:1604, requestedWidth:720, requestedHeight:1604, transformHint:0, installOrientation:0, displayRotation:0, isSurfaceValid:true, attr.flag:-2122252032, tmpFrames:ClientWindowFrames{frame=[0,0][720,1604] display=[0,0][720,1604] parentFrame=[0,0][720,1604]}, relayoutAsync:true, mSyncSeqId:0
+12-01 18:10:58.027 22266 22266 W VRI[MainActivity]: updateBlastSurfaceIfNeeded, surfaceSize:Point(720, 1604), lastSurfaceSize:Point(720, 1604), format:-3, blastBufferQueue:android.graphics.BLASTBufferQueue@bb02d04
+12-01 18:11:28.490 22266 22266 D VRI[MainActivity]: relayoutWindow result, sizeChanged:false, surfaceControlChanged:false, transformHintChanged:false, mSurfaceSize:Point(720, 1604), mLastSurfaceSize:Point(720, 1604), mWidth:720, mHeight:1604, requestedWidth:720, requestedHeight:1604, transformHint:0, installOrientation:0, displayRotation:0, isSurfaceValid:true, attr.flag:-2122252032, tmpFrames:ClientWindowFrames{frame=[0,0][720,1604] display=[0,0][720,1604] parentFrame=[0,0][720,1604]}, relayoutAsync:true, mSyncSeqId:0
+12-01 18:11:28.490 22266 22266 W VRI[MainActivity]: updateBlastSurfaceIfNeeded, surfaceSize:Point(720, 1604), lastSurfaceSize:Point(720, 1604), format:-3, blastBufferQueue:android.graphics.BLASTBufferQueue@bb02d04
+12-01 18:11:31.212 22266 22266 D InsetsController: Setting requestedVisibleTypes to -1 (was -9)
+12-01 18:11:31.372 22266 22266 W VRI[MainActivity]: handleResized abandoned!
+12-01 18:11:31.706 22266 22266 W VRI[MainActivity]: handleResized abandoned!
+12-01 18:11:31.776 22266 22266 W VRI[MainActivity]: handleResized abandoned!
+12-01 18:11:32.147 22266 22266 I Quality : local:ime_anim_jank,pkgName:com.google.android.inputmethod.latin/com.android.inputmethod.latin.LatinIME,flag:2,jankCount:1,jankCountLocal:2,preCount:1
+12-01 18:11:33.077 22266 22266 D InsetsController: Setting requestedVisibleTypes to -9 (was -1)
+12-01 18:11:33.099 22266 22266 W VRI[MainActivity]: handleResized abandoned!
+12-01 18:11:33.384 22266 22266 I Quality : local:ime_anim_jank,pkgName:com.google.android.inputmethod.latin/com.android.inputmethod.latin.LatinIME,flag:2,jankCount:2,jankCountLocal:4,preCount:1
+12-01 18:11:33.456 22266 22266 W VRI[MainActivity]: handleResized abandoned!
+12-01 18:11:33.464 22266 22266 W VRI[MainActivity]: handleResized abandoned!
+12-01 18:11:46.787 22266 22266 D InsetsController: Setting requestedVisibleTypes to -1 (was -9)
+12-01 18:11:46.799 22266 22266 W VRI[MainActivity]: handleResized abandoned!
+12-01 18:11:46.946 22266 22266 W VRI[MainActivity]: handleResized abandoned!
+12-01 18:11:46.946 22266 22266 W VRI[MainActivity]: handleResized abandoned!
+12-01 18:11:47.264 22266 22266 D InsetsController: Setting requestedVisibleTypes to -9 (was -1)
+12-01 18:11:47.296 22266 22266 W VRI[MainActivity]: handleResized abandoned!
+12-01 18:11:47.573 22266 22266 I Quality : local:ime_anim_jank,pkgName:com.google.android.inputmethod.latin/com.android.inputmethod.latin.LatinIME,flag:2,jankCount:3,jankCountLocal:5,preCount:1
+12-01 18:11:47.634 22266 22266 W VRI[MainActivity]: handleResized abandoned!
+12-01 18:11:47.647 22266 22266 W VRI[MainActivity]: handleResized abandoned!
+12-01 18:12:20.729 22266 22266 D VRI[MainActivity]: relayoutWindow result, sizeChanged:false, surfaceControlChanged:false, transformHintChanged:false, mSurfaceSize:Point(720, 1604), mLastSurfaceSize:Point(720, 1604), mWidth:720, mHeight:1604, requestedWidth:720, requestedHeight:1604, transformHint:0, installOrientation:0, displayRotation:0, isSurfaceValid:true, attr.flag:-2122252032, tmpFrames:ClientWindowFrames{frame=[0,0][720,1604] display=[0,0][720,1604] parentFrame=[0,0][720,1604]}, relayoutAsync:true, mSyncSeqId:0
+12-01 18:12:20.729 22266 22266 W VRI[MainActivity]: updateBlastSurfaceIfNeeded, surfaceSize:Point(720, 1604), lastSurfaceSize:Point(720, 1604), format:-3, blastBufferQueue:android.graphics.BLASTBufferQueue@bb02d04
+12-01 18:12:33.568 22266 22266 D VRI[MainActivity]: relayoutWindow result, sizeChanged:false, surfaceControlChanged:false, transformHintChanged:false, mSurfaceSize:Point(720, 1604), mLastSurfaceSize:Point(720, 1604), mWidth:720, mHeight:1604, requestedWidth:720, requestedHeight:1604, transformHint:0, installOrientation:0, displayRotation:0, isSurfaceValid:true, attr.flag:-2122252032, tmpFrames:ClientWindowFrames{frame=[0,0][720,1604] display=[0,0][720,1604] parentFrame=[0,0][720,1604]}, relayoutAsync:true, mSyncSeqId:0
+12-01 18:12:33.568 22266 22266 W VRI[MainActivity]: updateBlastSurfaceIfNeeded, surfaceSize:Point(720, 1604), lastSurfaceSize:Point(720, 1604), format:-3, blastBufferQueue:android.graphics.BLASTBufferQueue@bb02d04
+12-01 18:12:48.422 22266 22266 D VRI[MainActivity]: relayoutWindow result, sizeChanged:false, surfaceControlChanged:false, transformHintChanged:false, mSurfaceSize:Point(720, 1604), mLastSurfaceSize:Point(720, 1604), mWidth:720, mHeight:1604, requestedWidth:720, requestedHeight:1604, transformHint:0, installOrientation:0, displayRotation:0, isSurfaceValid:true, attr.flag:-2122252032, tmpFrames:ClientWindowFrames{frame=[0,0][720,1604] display=[0,0][720,1604] parentFrame=[0,0][720,1604]}, relayoutAsync:true, mSyncSeqId:0
+12-01 18:12:48.422 22266 22266 W VRI[MainActivity]: updateBlastSurfaceIfNeeded, surfaceSize:Point(720, 1604), lastSurfaceSize:Point(720, 1604), format:-3, blastBufferQueue:android.graphics.BLASTBufferQueue@bb02d04
+12-01 18:13:00.149 22266 22266 D VRI[MainActivity]: relayoutWindow result, sizeChanged:false, surfaceControlChanged:false, transformHintChanged:false, mSurfaceSize:Point(720, 1604), mLastSurfaceSize:Point(720, 1604), mWidth:720, mHeight:1604, requestedWidth:720, requestedHeight:1604, transformHint:0, installOrientation:0, displayRotation:0, isSurfaceValid:true, attr.flag:-2122252032, tmpFrames:ClientWindowFrames{frame=[0,0][720,1604] display=[0,0][720,1604] parentFrame=[0,0][720,1604]}, relayoutAsync:true, mSyncSeqId:0
+12-01 18:13:00.150 22266 22266 W VRI[MainActivity]: updateBlastSurfaceIfNeeded, surfaceSize:Point(720, 1604), lastSurfaceSize:Point(720, 1604), format:-3, blastBufferQueue:android.graphics.BLASTBufferQueue@bb02d04
+--------- beginning of main
+12-01 18:13:11.116 22266 25040 I CCodecConfig: query failed after returning 18 values (BAD_INDEX)
+12-01 18:13:11.117 22266 25040 W ColorUtils: expected specified color aspects (2:0:0:0)
+12-01 18:13:11.123 22266 25036 E MediaCodec: Media Quality Service not found.
+12-01 18:13:11.124 22266 25039 D SurfaceUtils: connecting to surface 0xb400006f32665b10, reason connectToSurface
+12-01 18:13:11.124 22266 25039 D SurfaceUtils: disconnecting from surface 0xb400006f32665b10, reason connectToSurface(reconnect)
+12-01 18:13:11.124 22266 25039 D SurfaceUtils: connecting to surface 0xb400006f32665b00, reason connectToSurface(reconnect-with-listener)
+12-01 18:13:11.126 22266 25039 W AString : ctor got NULL, using empty string instead
+12-01 18:13:11.126 22266 25039 W libc    : Access denied finding property "vendor.oplus.media.vpp.stutter"
+12-01 18:13:11.127 22266 25039 D AtlasEventUploadUtils: setEvent event:atlas_event_video_monitor_network_switch
+12-01 18:13:11.137 22266 25040 W Codec2Client: query -- param skipped: index = 1107298332.
+12-01 18:13:11.137 22266 25040 W CCodec  : This behavior is subject to change. It is recommended that app developers double check whether the requested max input size is in reasonable range.
+12-01 18:13:11.138 22266 25040 I CCodecConfig: query failed after returning 20 values (BAD_INDEX)
+12-01 18:13:11.138 22266 25040 E dhrega_frontend: Failed to query component interface for required system resources: 6
+12-01 18:13:11.142 22266 25040 W Codec2Client: query -- param skipped: index = 1342179345.
+12-01 18:13:11.142 22266 25040 W Codec2Client: query -- param skipped: index = 2415921170.
+12-01 18:13:11.142 22266 25040 W Codec2Client: query -- param skipped: index = 1610614798.
+12-01 18:13:11.146 22266 25040 D Codec2-OutputBufferQueue: remote graphic buffer migration 0/0
+12-01 18:13:11.146 22266 25040 D Codec2Client: setOutputSurface -- generation=22800398 consumer usage=0x900
+12-01 18:13:11.149 22266 25040 D Codec2Client: Surface configure completed
+12-01 18:13:11.186 22266 22266 I ExoPlayerImpl: Release 62ab126 [AndroidXMedia3/1.9.2] [RE6092, RMX3945, realme, 36] [media3.common, media3.exoplayer, media3.decoder, media3.datasource, media3.extractor]
+12-01 18:13:11.207 22266 25040 D Codec2-OutputBufferQueue: set max dequeue count 21 from update
+12-01 18:13:11.235 22266 25027 D PipelineWatcher: onWorkDone: frameIndex not found (18446744073709551615); ignored
+12-01 18:13:11.235 22266 25027 D PipelineWatcher: onWorkDone: frameIndex not found (18446744073709551615); ignored
+12-01 18:13:11.235 22266 25027 D PipelineWatcher: onWorkDone: frameIndex not found (18446744073709551615); ignored
+12-01 18:13:11.235 22266 25027 D PipelineWatcher: onWorkDone: frameIndex not found (18446744073709551615); ignored
+12-01 18:13:11.235 22266 25027 D PipelineWatcher: onWorkDone: frameIndex not found (18446744073709551615); ignored
+12-01 18:13:11.235 22266 25027 D PipelineWatcher: onWorkDone: frameIndex not found (18446744073709551615); ignored
+12-01 18:13:11.235 22266 25027 D PipelineWatcher: onWorkDone: frameIndex not found (18446744073709551615); ignored
+12-01 18:13:11.235 22266 25027 D PipelineWatcher: onWorkDone: frameIndex not found (18446744073709551615); ignored
+12-01 18:13:11.235 22266 25027 D PipelineWatcher: onWorkDone: frameIndex not found (18446744073709551615); ignored
+12-01 18:13:11.235 22266 25027 D PipelineWatcher: onWorkDone: frameIndex not found (18446744073709551615); ignored
+12-01 18:13:11.235 22266 25027 D PipelineWatcher: onWorkDone: frameIndex not found (18446744073709551615); ignored
+12-01 18:13:11.235 22266 25027 D PipelineWatcher: onWorkDone: frameIndex not found (18446744073709551615); ignored
+12-01 18:13:11.235 22266 25027 D PipelineWatcher: onWorkDone: frameIndex not found (18446744073709551615); ignored
+12-01 18:13:11.235 22266 25027 D PipelineWatcher: onWorkDone: frameIndex not found (18446744073709551615); ignored
+12-01 18:13:11.237 22266 25026 I CCodecConfig: query failed after returning 19 values (BAD_INDEX)
+12-01 18:13:11.239 22266 25026 W Codec2Client: query -- param skipped: index = 1342179345.
+12-01 18:13:11.240 22266 25026 W Codec2Client: query -- param skipped: index = 2415921170.
+12-01 18:13:11.240 22266 25026 W Codec2Client: query -- param skipped: index = 1610614798.
+12-01 18:13:11.242 22266 25026 W LegacyMessageQueue: Handler (android.media.MediaCodec$EventHandler) {dfb61a4} sending message to a Handler on a dead thread
+12-01 18:13:11.242 22266 25026 W LegacyMessageQueue: java.lang.IllegalStateException: Handler (android.media.MediaCodec$EventHandler) {dfb61a4} sending message to a Handler on a dead thread
+12-01 18:13:11.242 22266 25026 W LegacyMessageQueue: 	at android.os.MessageQueue.enqueueMessageLegacy(MessageQueue.java:1353)
+12-01 18:13:11.242 22266 25026 W LegacyMessageQueue: 	at android.os.MessageQueue.enqueueMessage(MessageQueue.java:1502)
+12-01 18:13:11.242 22266 25026 W LegacyMessageQueue: 	at android.os.Handler.enqueueMessage(Handler.java:818)
+12-01 18:13:11.242 22266 25026 W LegacyMessageQueue: 	at android.os.Handler.sendMessageAtTime(Handler.java:762)
+12-01 18:13:11.242 22266 25026 W LegacyMessageQueue: 	at android.os.Handler.sendMessageDelayed(Handler.java:732)
+12-01 18:13:11.242 22266 25026 W LegacyMessageQueue: 	at android.os.Handler.sendMessage(Handler.java:670)
+12-01 18:13:11.242 22266 25026 W LegacyMessageQueue: 	at android.media.MediaCodec.postEventFromNative(MediaCodec.java:6046)
+12-01 18:13:11.242 22266 25026 W LegacyMessageQueue: Handler (android.media.MediaCodec$EventHandler) {dfb61a4} sending message to a Handler on a dead thread
+12-01 18:13:11.242 22266 25026 W LegacyMessageQueue: java.lang.IllegalStateException: Handler (android.media.MediaCodec$EventHandler) {dfb61a4} sending message to a Handler on a dead thread
+12-01 18:13:11.242 22266 25026 W LegacyMessageQueue: 	at android.os.MessageQueue.enqueueMessageLegacy(MessageQueue.java:1353)
+12-01 18:13:11.242 22266 25026 W LegacyMessageQueue: 	at android.os.MessageQueue.enqueueMessage(MessageQueue.java:1502)
+12-01 18:13:11.242 22266 25026 W LegacyMessageQueue: 	at android.os.Handler.enqueueMessage(Handler.java:818)
+12-01 18:13:11.242 22266 25026 W LegacyMessageQueue: 	at android.os.Handler.sendMessageAtTime(Handler.java:762)
+12-01 18:13:11.242 22266 25026 W LegacyMessageQueue: 	at android.os.Handler.sendMessageDelayed(Handler.java:732)
+12-01 18:13:11.242 22266 25026 W LegacyMessageQueue: 	at android.os.Handler.sendMessage(Handler.java:670)
+12-01 18:13:11.242 22266 25026 W LegacyMessageQueue: 	at android.media.MediaCodec.postEventFromNative(MediaCodec.java:6046)
+12-01 18:13:11.243 22266 25026 W LegacyMessageQueue: Handler (android.media.MediaCodec$EventHandler) {dfb61a4} sending message to a Handler on a dead thread
+12-01 18:13:11.243 22266 25026 W LegacyMessageQueue: java.lang.IllegalStateException: Handler (android.media.MediaCodec$EventHandler) {dfb61a4} sending message to a Handler on a dead thread
+12-01 18:13:11.243 22266 25026 W LegacyMessageQueue: 	at android.os.MessageQueue.enqueueMessageLegacy(MessageQueue.java:1353)
+12-01 18:13:11.243 22266 25026 W LegacyMessageQueue: 	at android.os.MessageQueue.enqueueMessage(MessageQueue.java:1502)
+12-01 18:13:11.243 22266 25026 W LegacyMessageQueue: 	at android.os.Handler.enqueueMessage(Handler.java:818)
+12-01 18:13:11.243 22266 25026 W LegacyMessageQueue: 	at android.os.Handler.sendMessageAtTime(Handler.java:762)
+12-01 18:13:11.243 22266 25026 W LegacyMessageQueue: 	at android.os.Handler.sendMessageDelayed(Handler.java:732)
+12-01 18:13:11.243 22266 25026 W LegacyMessageQueue: 	at android.os.Handler.sendMessage(Handler.java:670)
+12-01 18:13:11.243 22266 25026 W LegacyMessageQueue: 	at android.media.MediaCodec.postEventFromNative(MediaCodec.java:6046)
+12-01 18:13:11.243 22266 25026 W LegacyMessageQueue: Handler (android.media.MediaCodec$EventHandler) {dfb61a4} sending message to a Handler on a dead thread
+12-01 18:13:11.243 22266 25026 W LegacyMessageQueue: java.lang.IllegalStateException: Handler (android.media.MediaCodec$EventHandler) {dfb61a4} sending message to a Handler on a dead thread
+12-01 18:13:11.243 22266 25026 W LegacyMessageQueue: 	at android.os.MessageQueue.enqueueMessageLegacy(MessageQueue.java:1353)
+12-01 18:13:11.243 22266 25026 W LegacyMessageQueue: 	at android.os.MessageQueue.enqueueMessage(MessageQueue.java:1502)
+12-01 18:13:11.243 22266 25026 W LegacyMessageQueue: 	at android.os.Handler.enqueueMessage(Handler.java:818)
+12-01 18:13:11.243 22266 25026 W LegacyMessageQueue: 	at android.os.Handler.sendMessageAtTime(Handler.java:762)
+12-01 18:13:11.243 22266 25026 W LegacyMessageQueue: 	at android.os.Handler.sendMessageDelayed(Handler.java:732)
+12-01 18:13:11.243 22266 25026 W LegacyMessageQueue: 	at android.os.Handler.sendMessage(Handler.java:670)
+12-01 18:13:11.243 22266 25026 W LegacyMessageQueue: 	at android.media.MediaCodec.postEventFromNative(MediaCodec.java:6046)
+12-01 18:13:11.244 22266 25026 W LegacyMessageQueue: Handler (android.media.MediaCodec$EventHandler) {dfb61a4} sending message to a Handler on a dead thread
+12-01 18:13:11.244 22266 25026 W LegacyMessageQueue: java.lang.IllegalStateException: Handler (android.media.MediaCodec$EventHandler) {dfb61a4} sending message to a Handler on a dead thread
+12-01 18:13:11.244 22266 25026 W LegacyMessageQueue: 	at android.os.MessageQueue.enqueueMessageLegacy(MessageQueue.java:1353)
+12-01 18:13:11.244 22266 25026 W LegacyMessageQueue: 	at android.os.MessageQueue.enqueueMessage(MessageQueue.java:1502)
+12-01 18:13:11.244 22266 25026 W LegacyMessageQueue: 	at android.os.Handler.enqueueMessage(Handler.java:818)
+12-01 18:13:11.244 22266 25026 W LegacyMessageQueue: 	at android.os.Handler.sendMessageAtTime(Handler.java:762)
+12-01 18:13:11.244 22266 25026 W LegacyMessageQueue: 	at android.os.Handler.sendMessageDelayed(Handler.java:732)
+12-01 18:13:11.244 22266 25026 W LegacyMessageQueue: 	at android.os.Handler.sendMessage(Handler.java:670)
+12-01 18:13:11.244 22266 25026 W LegacyMessageQueue: 	at android.media.MediaCodec.postEventFromNative(MediaCodec.java:6046)
+12-01 18:13:11.244 22266 25026 W LegacyMessageQueue: Handler (android.media.MediaCodec$EventHandler) {dfb61a4} sending message to a Handler on a dead thread
+12-01 18:13:11.244 22266 25026 W LegacyMessageQueue: java.lang.IllegalStateException: Handler (android.media.MediaCodec$EventHandler) {dfb61a4} sending message to a Handler on a dead thread
+12-01 18:13:11.244 22266 25026 W LegacyMessageQueue: 	at android.os.MessageQueue.enqueueMessageLegacy(MessageQueue.java:1353)
+12-01 18:13:11.244 22266 25026 W LegacyMessageQueue: 	at android.os.MessageQueue.enqueueMessage(MessageQueue.java:1502)
+12-01 18:13:11.244 22266 25026 W LegacyMessageQueue: 	at android.os.Handler.enqueueMessage(Handler.java:818)
+12-01 18:13:11.244 22266 25026 W LegacyMessageQueue: 	at android.os.Handler.sendMessageAtTime(Handler.java:762)
+12-01 18:13:11.244 22266 25026 W LegacyMessageQueue: 	at android.os.Handler.sendMessageDelayed(Handler.java:732)
+12-01 18:13:11.244 22266 25026 W LegacyMessageQueue: 	at android.os.Handler.sendMessage(Handler.java:670)
+12-01 18:13:11.244 22266 25026 W LegacyMessageQueue: 	at android.media.MediaCodec.postEventFromNative(MediaCodec.java:6046)
+12-01 18:13:11.245 22266 25026 W LegacyMessageQueue: Handler (android.media.MediaCodec$EventHandler) {dfb61a4} sending message to a Handler on a dead thread
+12-01 18:13:11.245 22266 25026 W LegacyMessageQueue: java.lang.IllegalStateException: Handler (android.media.MediaCodec$EventHandler) {dfb61a4} sending message to a Handler on a dead thread
+12-01 18:13:11.245 22266 25026 W LegacyMessageQueue: 	at android.os.MessageQueue.enqueueMessageLegacy(MessageQueue.java:1353)
+12-01 18:13:11.245 22266 25026 W LegacyMessageQueue: 	at android.os.MessageQueue.enqueueMessage(MessageQueue.java:1502)
+12-01 18:13:11.245 22266 25026 W LegacyMessageQueue: 	at android.os.Handler.enqueueMessage(Handler.java:818)
+12-01 18:13:11.245 22266 25026 W LegacyMessageQueue: 	at android.os.Handler.sendMessageAtTime(Handler.java:762)
+12-01 18:13:11.245 22266 25026 W LegacyMessageQueue: 	at android.os.Handler.sendMessageDelayed(Handler.java:732)
+12-01 18:13:11.245 22266 25026 W LegacyMessageQueue: 	at android.os.Handler.sendMessage(Handler.java:670)
+12-01 18:13:11.245 22266 25026 W LegacyMessageQueue: 	at android.media.MediaCodec.postEventFromNative(MediaCodec.java:6046)
+12-01 18:13:11.245 22266 25026 W LegacyMessageQueue: Handler (android.media.MediaCodec$EventHandler) {dfb61a4} sending message to a Handler on a dead thread
+12-01 18:13:11.245 22266 25026 W LegacyMessageQueue: java.lang.IllegalStateException: Handler (android.media.MediaCodec$EventHandler) {dfb61a4} sending message to a Handler on a dead thread
+12-01 18:13:11.245 22266 25026 W LegacyMessageQueue: 	at android.os.MessageQueue.enqueueMessageLegacy(MessageQueue.java:1353)
+12-01 18:13:11.245 22266 25026 W LegacyMessageQueue: 	at android.os.MessageQueue.enqueueMessage(MessageQueue.java:1502)
+12-01 18:13:11.245 22266 25026 W LegacyMessageQueue: 	at android.os.Handler.enqueueMessage(Handler.java:818)
+12-01 18:13:11.245 22266 25026 W LegacyMessageQueue: 	at android.os.Handler.sendMessageAtTime(Handler.java:762)
+12-01 18:13:11.245 22266 25026 W LegacyMessageQueue: 	at android.os.Handler.sendMessageDelayed(Handler.java:732)
+12-01 18:13:11.245 22266 25026 W LegacyMessageQueue: 	at android.os.Handler.sendMessage(Handler.java:670)
+12-01 18:13:11.245 22266 25026 W LegacyMessageQueue: 	at android.media.MediaCodec.postEventFromNative(MediaCodec.java:6046)
+12-01 18:13:11.246 22266 25026 D BufferQueueConsumer: [](id:56fa00000010,api:0,p:-1,c:22266) connect: controlledByApp=false
+12-01 18:13:11.246 22266 25026 D SurfaceUtils: connecting to surface 0xb400007003707e10, reason connectToSurface
+12-01 18:13:11.246 22266 25026 D SurfaceUtils: disconnecting from surface 0xb400007003707e10, reason connectToSurface(reconnect)
+12-01 18:13:11.246 22266 25026 D SurfaceUtils: connecting to surface 0xb400007003707e00, reason connectToSurface(reconnect-with-listener)
+12-01 18:13:11.246 22266 25026 D Codec2-OutputBufferQueue: remote graphic buffer migration 0/0
+12-01 18:13:11.246 22266 25026 D Codec2Client: setOutputSurface -- generation=22800399 consumer usage=0x900
+12-01 18:13:11.257 22266 25026 D Codec2Client: Surface configure completed
+12-01 18:13:11.257 22266 25026 D SurfaceUtils: disconnecting from surface 0xb400006f30890510, reason disconnectFromSurface
+12-01 18:13:11.264 22266 22266 D BufferQueueConsumer: [ImageReader-1x1f22m7-22266-6](id:56fa0000000e,api:0,p:-1,c:22266) disconnect
+12-01 18:13:11.307 22266 25026 D SurfaceUtils: disconnecting from surface 0xb400007003707e10, reason disconnectFromSurface
+12-01 18:13:11.307 22266 25027 I hw-BpHwBinder: onLastStrongRef automatically unlinking death recipients
+12-01 18:13:11.313 22266 25026 D AtlasEventUploadUtils: setEvent event:atlas_event_video_monitor_network_switch
+12-01 18:13:11.365 22266 22266 I DynamicFramerate [FRTCConfigManager]: initFrameRateConfig: 
+12-01 18:13:11.365 22266 22266 I DynamicFramerate [FRTCConfigManager]: 	levelsFor120hz: [120, 60]
+12-01 18:13:11.365 22266 22266 I DynamicFramerate [FRTCConfigManager]: 	thresholdsFor120hz: [200]
+12-01 18:13:11.365 22266 22266 I DynamicFramerate [FRTCConfigManager]: 	levelsFor90hz: [90]
+12-01 18:13:11.365 22266 22266 I DynamicFramerate [FRTCConfigManager]: 	thresholdsFor90hz: []
+12-01 18:13:11.365 22266 22266 I DynamicFramerate [FRTCConfigManager]: FRTCConfigManager: FRTC_CAPABILITY = 120, package name = com.example.sabsudhrega_frontend, WINDOW_ANIMATION_SPEED_RATE = 10, SCROLL_ANIMATION_SPEED_RATE = 20, PACKAGE_ENABLE = false
+12-01 18:13:11.365 22266 22266 I DynamicFramerate [DynamicFrameRateController]: init info: mPackageName = com.example.sabsudhrega_frontend, mIsEnabled = false
+12-01 18:13:12.152 22266 25040 W OplusFeedbackInfo: 0xb400006f308e9200 c2.mtk.avc.decoder codec[0xb400006f318df000] 720x1280 inputFps=52 outputFps=42 renderFps=22, discardFps=0
+12-01 18:13:13.154 22266 25040 W OplusFeedbackInfo: 0xb400006f308e9200 c2.mtk.avc.decoder codec[0xb400006f318df000] 720x1280 inputFps=24 outputFps=23 renderFps=24, discardFps=0
+12-01 18:13:14.154 22266 25040 W OplusFeedbackInfo: 0xb400006f308e9200 c2.mtk.avc.decoder codec[0xb400006f318df000] 720x1280 inputFps=24 outputFps=25 renderFps=24, discardFps=0
+12-01 18:13:15.155 22266 25040 W OplusFeedbackInfo: 0xb400006f308e9200 c2.mtk.avc.decoder codec[0xb400006f318df000] 720x1280 inputFps=25 outputFps=24 renderFps=24, discardFps=0
+12-01 18:13:15.853 22266 22722 D BufferPoolAccessor2.0: bufferpool2 0xb4000070037a2228 : 0(0 size) total buffers - 0(0 size) used buffers - 616/625 (recycle/alloc) - 9/625 (fetch/transfer)
+12-01 18:13:15.853 22266 22722 D BufferPoolAccessor2.0: evictor expired: 1, evicted: 1
+12-01 18:13:16.155 22266 25040 W OplusFeedbackInfo: 0xb400006f308e9200 c2.mtk.avc.decoder codec[0xb400006f318df000] 720x1280 inputFps=23 outputFps=23 renderFps=25, discardFps=0
+12-01 18:13:16.322 22266 22723 D BufferPoolAccessor2.0: bufferpool2 0xb40000700379e028 : 9(18846720 size) total buffers - 9(18846720 size) used buffers - 144/153 (recycle/alloc) - 9/152 (fetch/transfer)
+12-01 18:13:16.854 22266 22722 D BufferPoolAccessor2.0: bufferpool2 0xb400006f30627828 : 0(0 size) total buffers - 0(0 size) used buffers - 19/29 (recycle/alloc) - 10/25 (fetch/transfer)
+12-01 18:13:16.854 22266 22722 D BufferPoolAccessor2.0: evictor expired: 2, evicted: 1
+12-01 18:13:17.156 22266 25040 W OplusFeedbackInfo: 0xb400006f308e9200 c2.mtk.avc.decoder codec[0xb400006f318df000] 720x1280 inputFps=24 outputFps=25 renderFps=24, discardFps=0
+12-01 18:13:17.156 22266 25040 D AtlasEventUploadUtils: setEvent event:atlas_event_video_monitor_network_switch
+12-01 18:13:18.159 22266 25040 W OplusFeedbackInfo: 0xb400006f308e9200 c2.mtk.avc.decoder codec[0xb400006f318df000] 720x1280 inputFps=24 outputFps=24 renderFps=24, discardFps=0
+12-01 18:13:19.159 22266 25040 W OplusFeedbackInfo: 0xb400006f308e9200 c2.mtk.avc.decoder codec[0xb400006f318df000] 720x1280 inputFps=23 outputFps=23 renderFps=24, discardFps=0
+12-01 18:13:20.160 22266 25040 W OplusFeedbackInfo: 0xb400006f308e9200 c2.mtk.avc.decoder codec[0xb400006f318df000] 720x1280 inputFps=25 outputFps=25 renderFps=24, discardFps=0
+12-01 18:13:21.161 22266 25040 W OplusFeedbackInfo: 0xb400006f308e9200 c2.mtk.avc.decoder codec[0xb400006f318df000] 720x1280 inputFps=23 outputFps=23 renderFps=24, discardFps=0
+12-01 18:13:21.494 22266 22723 D BufferPoolAccessor2.0: bufferpool2 0xb40000700379e028 : 9(18846720 size) total buffers - 9(18846720 size) used buffers - 268/277 (recycle/alloc) - 9/276 (fetch/transfer)
+12-01 18:13:22.162 22266 25040 W OplusFeedbackInfo: 0xb400006f308e9200 c2.mtk.avc.decoder codec[0xb400006f318df000] 720x1280 inputFps=24 outputFps=25 renderFps=23, discardFps=0
+12-01 18:13:22.621 22266 22266 I ExoPlayerImpl: Release b14e3ae [AndroidXMedia3/1.9.2] [RE6092, RMX3945, realme, 36] [media3.common, media3.exoplayer, media3.decoder, media3.datasource, media3.extractor]
+12-01 18:13:22.678 22266 25040 D PipelineWatcher: onWorkDone: frameIndex not found (18446744073709551615); ignored
+12-01 18:13:22.678 22266 25040 D PipelineWatcher: onWorkDone: frameIndex not found (18446744073709551615); ignored
+12-01 18:13:22.678 22266 25040 D PipelineWatcher: onWorkDone: frameIndex not found (18446744073709551615); ignored
+12-01 18:13:22.678 22266 25040 D PipelineWatcher: onWorkDone: frameIndex not found (18446744073709551615); ignored
+12-01 18:13:22.678 22266 25040 D PipelineWatcher: onWorkDone: frameIndex not found (18446744073709551615); ignored
+12-01 18:13:22.678 22266 25040 D PipelineWatcher: onWorkDone: frameIndex not found (18446744073709551615); ignored
+12-01 18:13:22.678 22266 25040 D PipelineWatcher: onWorkDone: frameIndex not found (18446744073709551615); ignored
+12-01 18:13:22.682 22266 25039 I CCodecConfig: query failed after returning 19 values (BAD_INDEX)
+12-01 18:13:22.688 22266 25039 W Codec2Client: query -- param skipped: index = 1342179345.
+12-01 18:13:22.689 22266 25039 W Codec2Client: query -- param skipped: index = 2415921170.
+12-01 18:13:22.689 22266 25039 W Codec2Client: query -- param skipped: index = 1610614798.
+12-01 18:13:22.693 22266 25039 W LegacyMessageQueue: Handler (android.media.MediaCodec$EventHandler) {e44e68b} sending message to a Handler on a dead thread
+12-01 18:13:22.693 22266 25039 W LegacyMessageQueue: java.lang.IllegalStateException: Handler (android.media.MediaCodec$EventHandler) {e44e68b} sending message to a Handler on a dead thread
+12-01 18:13:22.693 22266 25039 W LegacyMessageQueue: 	at android.os.MessageQueue.enqueueMessageLegacy(MessageQueue.java:1353)
+12-01 18:13:22.693 22266 25039 W LegacyMessageQueue: 	at android.os.MessageQueue.enqueueMessage(MessageQueue.java:1502)
+12-01 18:13:22.693 22266 25039 W LegacyMessageQueue: 	at android.os.Handler.enqueueMessage(Handler.java:818)
+12-01 18:13:22.693 22266 25039 W LegacyMessageQueue: 	at android.os.Handler.sendMessageAtTime(Handler.java:762)
+12-01 18:13:22.693 22266 25039 W LegacyMessageQueue: 	at android.os.Handler.sendMessageDelayed(Handler.java:732)
+12-01 18:13:22.693 22266 25039 W LegacyMessageQueue: 	at android.os.Handler.sendMessage(Handler.java:670)
+12-01 18:13:22.693 22266 25039 W LegacyMessageQueue: 	at android.media.MediaCodec.postEventFromNative(MediaCodec.java:6046)
+12-01 18:13:22.694 22266 25039 W LegacyMessageQueue: Handler (android.media.MediaCodec$EventHandler) {e44e68b} sending message to a Handler on a dead thread
+12-01 18:13:22.694 22266 25039 W LegacyMessageQueue: java.lang.IllegalStateException: Handler (android.media.MediaCodec$EventHandler) {e44e68b} sending message to a Handler on a dead thread
+12-01 18:13:22.694 22266 25039 W LegacyMessageQueue: 	at android.os.MessageQueue.enqueueMessageLegacy(MessageQueue.java:1353)
+12-01 18:13:22.694 22266 25039 W LegacyMessageQueue: 	at android.os.MessageQueue.enqueueMessage(MessageQueue.java:1502)
+12-01 18:13:22.694 22266 25039 W LegacyMessageQueue: 	at android.os.Handler.enqueueMessage(Handler.java:818)
+12-01 18:13:22.694 22266 25039 W LegacyMessageQueue: 	at android.os.Handler.sendMessageAtTime(Handler.java:762)
+12-01 18:13:22.694 22266 25039 W LegacyMessageQueue: 	at android.os.Handler.sendMessageDelayed(Handler.java:732)
+12-01 18:13:22.694 22266 25039 W LegacyMessageQueue: 	at android.os.Handler.sendMessage(Handler.java:670)
+12-01 18:13:22.694 22266 25039 W LegacyMessageQueue: 	at android.media.MediaCodec.postEventFromNative(MediaCodec.java:6046)
+12-01 18:13:22.695 22266 25039 D BufferQueueConsumer: [](id:56fa00000011,api:0,p:-1,c:22266) connect: controlledByApp=false
+12-01 18:13:22.695 22266 25039 D SurfaceUtils: connecting to surface 0xb400006f30891910, reason connectToSurface
+12-01 18:13:22.695 22266 25039 D SurfaceUtils: disconnecting from surface 0xb400006f30891910, reason connectToSurface(reconnect)
+12-01 18:13:22.696 22266 25039 D SurfaceUtils: connecting to surface 0xb400006f30891900, reason connectToSurface(reconnect-with-listener)
+12-01 18:13:22.698 22266 25039 D Codec2-OutputBufferQueue: remote graphic buffer migration 0/0
+12-01 18:13:22.699 22266 25039 D Codec2Client: setOutputSurface -- generation=22800400 consumer usage=0x900
+12-01 18:13:22.722 22266 25039 D Codec2Client: Surface configure completed
+12-01 18:13:22.722 22266 25039 D SurfaceUtils: disconnecting from surface 0xb400006f32665b10, reason disconnectFromSurface
+12-01 18:13:22.750 22266 22266 D BufferQueueConsumer: [ImageReader-1x1f22m7-22266-7](id:56fa0000000f,api:0,p:-1,c:22266) disconnect
+12-01 18:13:22.795 22266 25040 I hw-BpHwBinder: onLastStrongRef automatically unlinking death recipients
+12-01 18:13:22.795 22266 25039 D SurfaceUtils: disconnecting from surface 0xb400006f30891910, reason disconnectFromSurface
+12-01 18:13:22.821 22266 25039 D AtlasEventUploadUtils: setEvent event:atlas_event_video_monitor_network_switch
+12-01 18:13:22.866 22266 22266 I ExoPlayerImpl: Init 8e83c26 [AndroidXMedia3/1.9.2] [RE6092, RMX3945, realme, 36]
+12-01 18:13:22.869 22266 22266 D BufferQueueConsumer: [](id:56fa00000012,api:0,p:-1,c:22266) connect: controlledByApp=true
+12-01 18:13:22.870 22266 22266 D BufferQueueConsumer: [unnamed-22266-10](id:56fa00000012,api:0,p:-1,c:22266) setMaxAcquiredBufferCount: 7
+12-01 18:13:22.894 22266 25115 I DMCodecAdapterFactory: Creating an asynchronous MediaCodec adapter for track type video
+12-01 18:13:22.896 22266 25115 W libc    : Access denied finding property "vendor.debug.stagefright.mediacodec.trace"
+12-01 18:13:22.920 22266 25119 D CCodecConfig: read media type: video/avc
+12-01 18:13:22.924 22266 25119 D ReflectedParamUpdater: extent() != 1 for single value type: algo.buffers.max-count.values
+12-01 18:13:22.924 22266 25119 D ReflectedParamUpdater: extent() != 1 for single value type: output.subscribed-indices.values
+12-01 18:13:22.924 22266 25119 D ReflectedParamUpdater: extent() != 1 for single value type: input.buffers.allocator-ids.values
+12-01 18:13:22.925 22266 25119 D ReflectedParamUpdater: extent() != 1 for single value type: output.buffers.allocator-ids.values
+12-01 18:13:22.925 22266 25119 D ReflectedParamUpdater: extent() != 1 for single value type: algo.buffers.allocator-ids.values
+12-01 18:13:22.925 22266 25119 D ReflectedParamUpdater: extent() != 1 for single value type: output.buffers.pool-ids.values
+12-01 18:13:22.925 22266 25119 D ReflectedParamUpdater: extent() != 1 for single value type: algo.buffers.pool-ids.values
+12-01 18:13:22.927 22266 25119 D ReflectedParamUpdater: ignored struct field coded.color-format.locations
+12-01 18:13:22.934 22266 25119 D ReflectedParamUpdater: Could not describe oplus.vpp.is.ff.mode
+12-01 18:13:22.934 22266 25119 D ReflectedParamUpdater: Could not describe oplus.vpp.white.list
+12-01 18:13:22.935 22266 25119 D CCodecConfig: ignoring local param raw.size (0xd2001800) as it is already supported
+12-01 18:13:22.935 22266 25119 D CCodecConfig: ignoring local param raw.crop (0xd2001801) as it is already supported
+12-01 18:13:22.935 22266 25119 D CCodecConfig: ignoring local param default.color (0x5200180b) as it is already supported
+12-01 18:13:22.935 22266 25119 D CCodecConfig: ignoring local param raw.hdr-static-info (0xd200180a) as it is already supported
+12-01 18:13:22.937 22266 25119 I CCodecConfig: query failed after returning 18 values (BAD_INDEX)
+12-01 18:13:22.938 22266 25119 W ColorUtils: expected specified color aspects (2:0:0:0)
+12-01 18:13:22.944 22266 25115 E MediaCodec: Media Quality Service not found.
+12-01 18:13:22.945 22266 25117 D SurfaceUtils: connecting to surface 0xb400006f30890010, reason connectToSurface
+12-01 18:13:22.945 22266 25117 D SurfaceUtils: disconnecting from surface 0xb400006f30890010, reason connectToSurface(reconnect)
+12-01 18:13:22.945 22266 25117 D SurfaceUtils: connecting to surface 0xb400006f30890000, reason connectToSurface(reconnect-with-listener)
+12-01 18:13:22.947 22266 25117 W AString : ctor got NULL, using empty string instead
+12-01 18:13:22.947 22266 25117 W libc    : Access denied finding property "vendor.oplus.media.vpp.stutter"
+12-01 18:13:22.948 22266 25117 D AtlasEventUploadUtils: setEvent event:atlas_event_video_monitor_network_switch
+12-01 18:13:22.958 22266 25119 W Codec2Client: query -- param skipped: index = 1107298332.
+12-01 18:13:22.958 22266 25119 W CCodec  : This behavior is subject to change. It is recommended that app developers double check whether the requested max input size is in reasonable range.
+12-01 18:13:22.959 22266 25119 I CCodecConfig: query failed after returning 20 values (BAD_INDEX)
+12-01 18:13:22.959 22266 25119 E dhrega_frontend: Failed to query component interface for required system resources: 6
+12-01 18:13:22.968 22266 25119 W Codec2Client: query -- param skipped: index = 1342179345.
+12-01 18:13:22.968 22266 25119 W Codec2Client: query -- param skipped: index = 2415921170.
+12-01 18:13:22.968 22266 25119 W Codec2Client: query -- param skipped: index = 1610614798.
+12-01 18:13:22.971 22266 25119 D Codec2-OutputBufferQueue: remote graphic buffer migration 0/0
+12-01 18:13:22.972 22266 25119 D Codec2Client: setOutputSurface -- generation=22800401 consumer usage=0x900
+12-01 18:13:22.974 22266 25119 D Codec2Client: Surface configure completed
+12-01 18:13:22.980 22266 22723 D BufferPoolAccessor2.0: bufferpool2 0xb4000070037a2228 : 0(0 size) total buffers - 0(0 size) used buffers - 616/625 (recycle/alloc) - 9/625 (fetch/transfer)
+12-01 18:13:22.980 22266 22723 D BufferPoolAccessor2.0: Destruction - bufferpool2 0xb4000070037a2228 cached: 0/0M, 0/0% in use; allocs: 625, 99% recycled; transfers: 625, 99% unfetched
+12-01 18:13:22.980 22266 22723 D BufferPoolAccessor2.0: bufferpool2 0xb400006f30627828 : 0(0 size) total buffers - 0(0 size) used buffers - 19/29 (recycle/alloc) - 10/25 (fetch/transfer)
+12-01 18:13:22.980 22266 22723 D BufferPoolAccessor2.0: Destruction - bufferpool2 0xb400006f30627828 cached: 0/0M, 0/0% in use; allocs: 29, 66% recycled; transfers: 25, 60% unfetched
+12-01 18:13:23.012 22266 25119 D Codec2-OutputBufferQueue: set max dequeue count 21 from update
+12-01 18:13:23.174 22266 22266 I DynamicFramerate [FRTCConfigManager]: initFrameRateConfig: 
+12-01 18:13:23.174 22266 22266 I DynamicFramerate [FRTCConfigManager]: 	levelsFor120hz: [120, 60]
+12-01 18:13:23.174 22266 22266 I DynamicFramerate [FRTCConfigManager]: 	thresholdsFor120hz: [200]
+12-01 18:13:23.174 22266 22266 I DynamicFramerate [FRTCConfigManager]: 	levelsFor90hz: [90]
+12-01 18:13:23.174 22266 22266 I DynamicFramerate [FRTCConfigManager]: 	thresholdsFor90hz: []
+12-01 18:13:23.174 22266 22266 I DynamicFramerate [FRTCConfigManager]: FRTCConfigManager: FRTC_CAPABILITY = 120, package name = com.example.sabsudhrega_frontend, WINDOW_ANIMATION_SPEED_RATE = 10, SCROLL_ANIMATION_SPEED_RATE = 20, PACKAGE_ENABLE = false
+12-01 18:13:23.174 22266 22266 I DynamicFramerate [DynamicFrameRateController]: init info: mPackageName = com.example.sabsudhrega_frontend, mIsEnabled = false
+12-01 18:13:23.977 22266 25119 W OplusFeedbackInfo: 0xb400006f308e8000 c2.mtk.avc.decoder codec[0xb400006f42e69800] 720x1280 inputFps=53 outputFps=42 renderFps=23, discardFps=0
+12-01 18:13:24.980 22266 25119 W OplusFeedbackInfo: 0xb400006f308e8000 c2.mtk.avc.decoder codec[0xb400006f42e69800] 720x1280 inputFps=24 outputFps=24 renderFps=24, discardFps=0
+12-01 18:13:25.980 22266 25119 W OplusFeedbackInfo: 0xb400006f308e8000 c2.mtk.avc.decoder codec[0xb400006f42e69800] 720x1280 inputFps=24 outputFps=24 renderFps=24, discardFps=0
+12-01 18:13:26.981 22266 25119 W OplusFeedbackInfo: 0xb400006f308e8000 c2.mtk.avc.decoder codec[0xb400006f42e69800] 720x1280 inputFps=24 outputFps=24 renderFps=24, discardFps=0
+12-01 18:13:27.860 22266 22722 D BufferPoolAccessor2.0: bufferpool2 0xb40000700379e028 : 0(0 size) total buffers - 0(0 size) used buffers - 304/313 (recycle/alloc) - 9/311 (fetch/transfer)
+12-01 18:13:27.860 22266 22722 D BufferPoolAccessor2.0: evictor expired: 1, evicted: 1
+12-01 18:13:27.981 22266 25119 W OplusFeedbackInfo: 0xb400006f308e8000 c2.mtk.avc.decoder codec[0xb400006f42e69800] 720x1280 inputFps=23 outputFps=23 renderFps=24, discardFps=0
+12-01 18:13:28.146 22266 22723 D BufferPoolAccessor2.0: bufferpool2 0xb400006f306a3628 : 9(18846720 size) total buffers - 9(18846720 size) used buffers - 144/153 (recycle/alloc) - 9/152 (fetch/transfer)
+12-01 18:13:28.860 22266 22722 D BufferPoolAccessor2.0: evictor expired: 2, evicted: 0
+12-01 18:13:28.982 22266 25119 W OplusFeedbackInfo: 0xb400006f308e8000 c2.mtk.avc.decoder codec[0xb400006f42e69800] 720x1280 inputFps=24 outputFps=24 renderFps=24, discardFps=0
+12-01 18:13:28.982 22266 25119 D AtlasEventUploadUtils: setEvent event:atlas_event_video_monitor_network_switch
+12-01 18:13:29.983 22266 25119 W OplusFeedbackInfo: 0xb400006f308e8000 c2.mtk.avc.decoder codec[0xb400006f42e69800] 720x1280 inputFps=25 outputFps=26 renderFps=24, discardFps=0
+12-01 18:13:30.619 22266 22266 I ExoPlayerImpl: Release 8e83c26 [AndroidXMedia3/1.9.2] [RE6092, RMX3945, realme, 36] [media3.common, media3.exoplayer, media3.decoder, media3.datasource, media3.extractor]
+12-01 18:13:30.660 22266 25119 D PipelineWatcher: onWorkDone: frameIndex not found (18446744073709551615); ignored
+12-01 18:13:30.661 22266 25119 D PipelineWatcher: onWorkDone: frameIndex not found (18446744073709551615); ignored
+12-01 18:13:30.661 22266 25119 D PipelineWatcher: onWorkDone: frameIndex not found (18446744073709551615); ignored
+12-01 18:13:30.661 22266 25119 D PipelineWatcher: onWorkDone: frameIndex not found (18446744073709551615); ignored
+12-01 18:13:30.661 22266 25119 D PipelineWatcher: onWorkDone: frameIndex not found (18446744073709551615); ignored
+12-01 18:13:30.661 22266 25119 D PipelineWatcher: onWorkDone: frameIndex not found (18446744073709551615); ignored
+12-01 18:13:30.661 22266 25119 D PipelineWatcher: onWorkDone: frameIndex not found (18446744073709551615); ignored
+12-01 18:13:30.661 22266 25119 D PipelineWatcher: onWorkDone: frameIndex not found (18446744073709551615); ignored
+12-01 18:13:30.661 22266 25119 D PipelineWatcher: onWorkDone: frameIndex not found (18446744073709551615); ignored
+12-01 18:13:30.661 22266 25119 D PipelineWatcher: onWorkDone: frameIndex not found (18446744073709551615); ignored
+12-01 18:13:30.661 22266 25119 D PipelineWatcher: onWorkDone: frameIndex not found (18446744073709551615); ignored
+12-01 18:13:30.663 22266 25117 I CCodecConfig: query failed after returning 19 values (BAD_INDEX)
+12-01 18:13:30.665 22266 25117 W Codec2Client: query -- param skipped: index = 1342179345.
+12-01 18:13:30.665 22266 25117 W Codec2Client: query -- param skipped: index = 2415921170.
+12-01 18:13:30.665 22266 25117 W Codec2Client: query -- param skipped: index = 1610614798.
+12-01 18:13:30.668 22266 25117 W LegacyMessageQueue: Handler (android.media.MediaCodec$EventHandler) {4bbcb58} sending message to a Handler on a dead thread
+12-01 18:13:30.668 22266 25117 W LegacyMessageQueue: java.lang.IllegalStateException: Handler (android.media.MediaCodec$EventHandler) {4bbcb58} sending message to a Handler on a dead thread
+12-01 18:13:30.668 22266 25117 W LegacyMessageQueue: 	at android.os.MessageQueue.enqueueMessageLegacy(MessageQueue.java:1353)
+12-01 18:13:30.668 22266 25117 W LegacyMessageQueue: 	at android.os.MessageQueue.enqueueMessage(MessageQueue.java:1502)
+12-01 18:13:30.668 22266 25117 W LegacyMessageQueue: 	at android.os.Handler.enqueueMessage(Handler.java:818)
+12-01 18:13:30.668 22266 25117 W LegacyMessageQueue: 	at android.os.Handler.sendMessageAtTime(Handler.java:762)
+12-01 18:13:30.668 22266 25117 W LegacyMessageQueue: 	at android.os.Handler.sendMessageDelayed(Handler.java:732)
+12-01 18:13:30.668 22266 25117 W LegacyMessageQueue: 	at android.os.Handler.sendMessage(Handler.java:670)
+12-01 18:13:30.668 22266 25117 W LegacyMessageQueue: 	at android.media.MediaCodec.postEventFromNative(MediaCodec.java:6046)
+12-01 18:13:30.670 22266 25117 W LegacyMessageQueue: Handler (android.media.MediaCodec$EventHandler) {4bbcb58} sending message to a Handler on a dead thread
+12-01 18:13:30.670 22266 25117 W LegacyMessageQueue: java.lang.IllegalStateException: Handler (android.media.MediaCodec$EventHandler) {4bbcb58} sending message to a Handler on a dead thread
+12-01 18:13:30.670 22266 25117 W LegacyMessageQueue: 	at android.os.MessageQueue.enqueueMessageLegacy(MessageQueue.java:1353)
+12-01 18:13:30.670 22266 25117 W LegacyMessageQueue: 	at android.os.MessageQueue.enqueueMessage(MessageQueue.java:1502)
+12-01 18:13:30.670 22266 25117 W LegacyMessageQueue: 	at android.os.Handler.enqueueMessage(Handler.java:818)
+12-01 18:13:30.670 22266 25117 W LegacyMessageQueue: 	at android.os.Handler.sendMessageAtTime(Handler.java:762)
+12-01 18:13:30.670 22266 25117 W LegacyMessageQueue: 	at android.os.Handler.sendMessageDelayed(Handler.java:732)
+12-01 18:13:30.670 22266 25117 W LegacyMessageQueue: 	at android.os.Handler.sendMessage(Handler.java:670)
+12-01 18:13:30.670 22266 25117 W LegacyMessageQueue: 	at android.media.MediaCodec.postEventFromNative(MediaCodec.java:6046)
+12-01 18:13:30.671 22266 25117 W LegacyMessageQueue: Handler (android.media.MediaCodec$EventHandler) {4bbcb58} sending message to a Handler on a dead thread
+12-01 18:13:30.671 22266 25117 W LegacyMessageQueue: java.lang.IllegalStateException: Handler (android.media.MediaCodec$EventHandler) {4bbcb58} sending message to a Handler on a dead thread
+12-01 18:13:30.671 22266 25117 W LegacyMessageQueue: 	at android.os.MessageQueue.enqueueMessageLegacy(MessageQueue.java:1353)
+12-01 18:13:30.671 22266 25117 W LegacyMessageQueue: 	at android.os.MessageQueue.enqueueMessage(MessageQueue.java:1502)
+12-01 18:13:30.671 22266 25117 W LegacyMessageQueue: 	at android.os.Handler.enqueueMessage(Handler.java:818)
+12-01 18:13:30.671 22266 25117 W LegacyMessageQueue: 	at android.os.Handler.sendMessageAtTime(Handler.java:762)
+12-01 18:13:30.671 22266 25117 W LegacyMessageQueue: 	at android.os.Handler.sendMessageDelayed(Handler.java:732)
+12-01 18:13:30.671 22266 25117 W LegacyMessageQueue: 	at android.os.Handler.sendMessage(Handler.java:670)
+12-01 18:13:30.671 22266 25117 W LegacyMessageQueue: 	at android.media.MediaCodec.postEventFromNative(MediaCodec.java:6046)
+12-01 18:13:30.671 22266 25117 W LegacyMessageQueue: Handler (android.media.MediaCodec$EventHandler) {4bbcb58} sending message to a Handler on a dead thread
+12-01 18:13:30.671 22266 25117 W LegacyMessageQueue: java.lang.IllegalStateException: Handler (android.media.MediaCodec$EventHandler) {4bbcb58} sending message to a Handler on a dead thread
+12-01 18:13:30.671 22266 25117 W LegacyMessageQueue: 	at android.os.MessageQueue.enqueueMessageLegacy(MessageQueue.java:1353)
+12-01 18:13:30.671 22266 25117 W LegacyMessageQueue: 	at android.os.MessageQueue.enqueueMessage(MessageQueue.java:1502)
+12-01 18:13:30.671 22266 25117 W LegacyMessageQueue: 	at android.os.Handler.enqueueMessage(Handler.java:818)
+12-01 18:13:30.671 22266 25117 W LegacyMessageQueue: 	at android.os.Handler.sendMessageAtTime(Handler.java:762)
+12-01 18:13:30.671 22266 25117 W LegacyMessageQueue: 	at android.os.Handler.sendMessageDelayed(Handler.java:732)
+12-01 18:13:30.671 22266 25117 W LegacyMessageQueue: 	at android.os.Handler.sendMessage(Handler.java:670)
+12-01 18:13:30.671 22266 25117 W LegacyMessageQueue: 	at android.media.MediaCodec.postEventFromNative(MediaCodec.java:6046)
+12-01 18:13:30.672 22266 25117 W LegacyMessageQueue: Handler (android.media.MediaCodec$EventHandler) {4bbcb58} sending message to a Handler on a dead thread
+12-01 18:13:30.672 22266 25117 W LegacyMessageQueue: java.lang.IllegalStateException: Handler (android.media.MediaCodec$EventHandler) {4bbcb58} sending message to a Handler on a dead thread
+12-01 18:13:30.672 22266 25117 W LegacyMessageQueue: 	at android.os.MessageQueue.enqueueMessageLegacy(MessageQueue.java:1353)
+12-01 18:13:30.672 22266 25117 W LegacyMessageQueue: 	at android.os.MessageQueue.enqueueMessage(MessageQueue.java:1502)
+12-01 18:13:30.672 22266 25117 W LegacyMessageQueue: 	at android.os.Handler.enqueueMessage(Handler.java:818)
+12-01 18:13:30.672 22266 25117 W LegacyMessageQueue: 	at android.os.Handler.sendMessageAtTime(Handler.java:762)
+12-01 18:13:30.672 22266 25117 W LegacyMessageQueue: 	at android.os.Handler.sendMessageDelayed(Handler.java:732)
+12-01 18:13:30.672 22266 25117 W LegacyMessageQueue: 	at android.os.Handler.sendMessage(Handler.java:670)
+12-01 18:13:30.672 22266 25117 W LegacyMessageQueue: 	at android.media.MediaCodec.postEventFromNative(MediaCodec.java:6046)
+12-01 18:13:30.672 22266 25117 W LegacyMessageQueue: Handler (android.media.MediaCodec$EventHandler) {4bbcb58} sending message to a Handler on a dead thread
+12-01 18:13:30.672 22266 25117 W LegacyMessageQueue: java.lang.IllegalStateException: Handler (android.media.MediaCodec$EventHandler) {4bbcb58} sending message to a Handler on a dead thread
+12-01 18:13:30.672 22266 25117 W LegacyMessageQueue: 	at android.os.MessageQueue.enqueueMessageLegacy(MessageQueue.java:1353)
+12-01 18:13:30.672 22266 25117 W LegacyMessageQueue: 	at android.os.MessageQueue.enqueueMessage(MessageQueue.java:1502)
+12-01 18:13:30.672 22266 25117 W LegacyMessageQueue: 	at android.os.Handler.enqueueMessage(Handler.java:818)
+12-01 18:13:30.672 22266 25117 W LegacyMessageQueue: 	at android.os.Handler.sendMessageAtTime(Handler.java:762)
+12-01 18:13:30.672 22266 25117 W LegacyMessageQueue: 	at android.os.Handler.sendMessageDelayed(Handler.java:732)
+12-01 18:13:30.672 22266 25117 W LegacyMessageQueue: 	at android.os.Handler.sendMessage(Handler.java:670)
+12-01 18:13:30.672 22266 25117 W LegacyMessageQueue: 	at android.media.MediaCodec.postEventFromNative(MediaCodec.java:6046)
+12-01 18:13:30.673 22266 25117 W LegacyMessageQueue: Handler (android.media.MediaCodec$EventHandler) {4bbcb58} sending message to a Handler on a dead thread
+12-01 18:13:30.673 22266 25117 W LegacyMessageQueue: java.lang.IllegalStateException: Handler (android.media.MediaCodec$EventHandler) {4bbcb58} sending message to a Handler on a dead thread
+12-01 18:13:30.673 22266 25117 W LegacyMessageQueue: 	at android.os.MessageQueue.enqueueMessageLegacy(MessageQueue.java:1353)
+12-01 18:13:30.673 22266 25117 W LegacyMessageQueue: 	at android.os.MessageQueue.enqueueMessage(MessageQueue.java:1502)
+12-01 18:13:30.673 22266 25117 W LegacyMessageQueue: 	at android.os.Handler.enqueueMessage(Handler.java:818)
+12-01 18:13:30.673 22266 25117 W LegacyMessageQueue: 	at android.os.Handler.sendMessageAtTime(Handler.java:762)
+12-01 18:13:30.673 22266 25117 W LegacyMessageQueue: 	at android.os.Handler.sendMessageDelayed(Handler.java:732)
+12-01 18:13:30.673 22266 25117 W LegacyMessageQueue: 	at android.os.Handler.sendMessage(Handler.java:670)
+12-01 18:13:30.673 22266 25117 W LegacyMessageQueue: 	at android.media.MediaCodec.postEventFromNative(MediaCodec.java:6046)
+12-01 18:13:30.674 22266 25117 D BufferQueueConsumer: [](id:56fa00000013,api:0,p:-1,c:22266) connect: controlledByApp=false
+12-01 18:13:30.674 22266 25117 D SurfaceUtils: connecting to surface 0xb400006f30891910, reason connectToSurface
+12-01 18:13:30.674 22266 25117 D SurfaceUtils: disconnecting from surface 0xb400006f30891910, reason connectToSurface(reconnect)
+12-01 18:13:30.674 22266 25117 D SurfaceUtils: connecting to surface 0xb400006f30891900, reason connectToSurface(reconnect-with-listener)
+12-01 18:13:30.676 22266 25117 D Codec2-OutputBufferQueue: remote graphic buffer migration 0/0
+12-01 18:13:30.677 22266 25117 D Codec2Client: setOutputSurface -- generation=22800402 consumer usage=0x900
+12-01 18:13:30.701 22266 25117 D Codec2Client: Surface configure completed
+12-01 18:13:30.701 22266 25117 D SurfaceUtils: disconnecting from surface 0xb400006f30890010, reason disconnectFromSurface
+12-01 18:13:30.728 22266 22266 D BufferQueueConsumer: [ImageReader-1x1f22m7-22266-8](id:56fa00000012,api:0,p:-1,c:22266) disconnect
+12-01 18:13:30.771 22266 25117 D SurfaceUtils: disconnecting from surface 0xb400006f30891910, reason disconnectFromSurface
+12-01 18:13:30.771 22266 25119 I hw-BpHwBinder: onLastStrongRef automatically unlinking death recipients
+12-01 18:13:30.791 22266 25117 D AtlasEventUploadUtils: setEvent event:atlas_event_video_monitor_network_switch
+12-01 18:13:30.838 22266 22266 I ExoPlayerImpl: Init 26cad70 [AndroidXMedia3/1.9.2] [RE6092, RMX3945, realme, 36]
+12-01 18:13:30.842 22266 22266 D BufferQueueConsumer: [](id:56fa00000014,api:0,p:-1,c:22266) connect: controlledByApp=true
+12-01 18:13:30.842 22266 22266 D BufferQueueConsumer: [unnamed-22266-11](id:56fa00000014,api:0,p:-1,c:22266) setMaxAcquiredBufferCount: 7
+12-01 18:13:30.874 22266 25155 I DMCodecAdapterFactory: Creating an asynchronous MediaCodec adapter for track type video
+12-01 18:13:30.876 22266 25155 W libc    : Access denied finding property "vendor.debug.stagefright.mediacodec.trace"
+12-01 18:13:30.898 22266 25158 D CCodecConfig: read media type: video/avc
+12-01 18:13:30.902 22266 25158 D ReflectedParamUpdater: extent() != 1 for single value type: algo.buffers.max-count.values
+12-01 18:13:30.903 22266 25158 D ReflectedParamUpdater: extent() != 1 for single value type: output.subscribed-indices.values
+12-01 18:13:30.903 22266 25158 D ReflectedParamUpdater: extent() != 1 for single value type: input.buffers.allocator-ids.values
+12-01 18:13:30.903 22266 25158 D ReflectedParamUpdater: extent() != 1 for single value type: output.buffers.allocator-ids.values
+12-01 18:13:30.903 22266 25158 D ReflectedParamUpdater: extent() != 1 for single value type: algo.buffers.allocator-ids.values
+12-01 18:13:30.904 22266 25158 D ReflectedParamUpdater: extent() != 1 for single value type: output.buffers.pool-ids.values
+12-01 18:13:30.904 22266 25158 D ReflectedParamUpdater: extent() != 1 for single value type: algo.buffers.pool-ids.values
+12-01 18:13:30.907 22266 22266 I ExoPlayerImpl: Init 1dc3f91 [AndroidXMedia3/1.9.2] [RE6092, RMX3945, realme, 36]
+12-01 18:13:30.907 22266 25158 D ReflectedParamUpdater: ignored struct field coded.color-format.locations
+12-01 18:13:30.910 22266 22266 D BufferQueueConsumer: [](id:56fa00000015,api:0,p:-1,c:22266) connect: controlledByApp=true
+12-01 18:13:30.910 22266 22266 D BufferQueueConsumer: [unnamed-22266-12](id:56fa00000015,api:0,p:-1,c:22266) setMaxAcquiredBufferCount: 7
+12-01 18:13:30.914 22266 25158 D ReflectedParamUpdater: Could not describe oplus.vpp.is.ff.mode
+12-01 18:13:30.914 22266 25158 D ReflectedParamUpdater: Could not describe oplus.vpp.white.list
+12-01 18:13:30.915 22266 25158 D CCodecConfig: ignoring local param raw.size (0xd2001800) as it is already supported
+12-01 18:13:30.915 22266 25158 D CCodecConfig: ignoring local param raw.crop (0xd2001801) as it is already supported
+12-01 18:13:30.915 22266 25158 D CCodecConfig: ignoring local param default.color (0x5200180b) as it is already supported
+12-01 18:13:30.915 22266 25158 D CCodecConfig: ignoring local param raw.hdr-static-info (0xd200180a) as it is already supported
+12-01 18:13:30.917 22266 25158 I CCodecConfig: query failed after returning 18 values (BAD_INDEX)
+12-01 18:13:30.918 22266 25158 W ColorUtils: expected specified color aspects (2:0:0:0)
+12-01 18:13:30.922 22266 25155 E MediaCodec: Media Quality Service not found.
+12-01 18:13:30.922 22266 25157 D SurfaceUtils: connecting to surface 0xb400006f30890010, reason connectToSurface
+12-01 18:13:30.922 22266 25157 D SurfaceUtils: disconnecting from surface 0xb400006f30890010, reason connectToSurface(reconnect)
+12-01 18:13:30.922 22266 25157 D SurfaceUtils: connecting to surface 0xb400006f30890000, reason connectToSurface(reconnect-with-listener)
+12-01 18:13:30.924 22266 25157 W AString : ctor got NULL, using empty string instead
+12-01 18:13:30.924 22266 25157 W libc    : Access denied finding property "vendor.oplus.media.vpp.stutter"
+12-01 18:13:30.925 22266 25157 D AtlasEventUploadUtils: setEvent event:atlas_event_video_monitor_network_switch
+12-01 18:13:30.930 22266 25166 I DMCodecAdapterFactory: Creating an asynchronous MediaCodec adapter for track type video
+12-01 18:13:30.930 22266 25166 W libc    : Access denied finding property "vendor.debug.stagefright.mediacodec.trace"
+12-01 18:13:30.933 22266 25158 W Codec2Client: query -- param skipped: index = 1107298332.
+12-01 18:13:30.933 22266 25158 W CCodec  : This behavior is subject to change. It is recommended that app developers double check whether the requested max input size is in reasonable range.
+12-01 18:13:30.933 22266 25158 I CCodecConfig: query failed after returning 20 values (BAD_INDEX)
+12-01 18:13:30.934 22266 25158 E dhrega_frontend: Failed to query component interface for required system resources: 6
+12-01 18:13:30.943 22266 25158 W Codec2Client: query -- param skipped: index = 1342179345.
+12-01 18:13:30.943 22266 25158 W Codec2Client: query -- param skipped: index = 2415921170.
+12-01 18:13:30.943 22266 25158 W Codec2Client: query -- param skipped: index = 1610614798.
+12-01 18:13:30.946 22266 25158 D Codec2-OutputBufferQueue: remote graphic buffer migration 0/0
+12-01 18:13:30.946 22266 25158 D Codec2Client: setOutputSurface -- generation=22800403 consumer usage=0x900
+12-01 18:13:30.948 22266 25170 D CCodecConfig: read media type: video/avc
+12-01 18:13:30.948 22266 25158 D Codec2Client: Surface configure completed
+12-01 18:13:30.951 22266 22723 D BufferPoolAccessor2.0: Destruction - bufferpool2 0xb40000700379e028 cached: 0/0M, 0/0% in use; allocs: 313, 97% recycled; transfers: 311, 97% unfetched
+12-01 18:13:30.954 22266 25170 D ReflectedParamUpdater: extent() != 1 for single value type: algo.buffers.max-count.values
+12-01 18:13:30.954 22266 25170 D ReflectedParamUpdater: extent() != 1 for single value type: output.subscribed-indices.values
+12-01 18:13:30.955 22266 25170 D ReflectedParamUpdater: extent() != 1 for single value type: input.buffers.allocator-ids.values
+12-01 18:13:30.955 22266 25170 D ReflectedParamUpdater: extent() != 1 for single value type: output.buffers.allocator-ids.values
+12-01 18:13:30.955 22266 25170 D ReflectedParamUpdater: extent() != 1 for single value type: algo.buffers.allocator-ids.values
+12-01 18:13:30.955 22266 25170 D ReflectedParamUpdater: extent() != 1 for single value type: output.buffers.pool-ids.values
+12-01 18:13:30.955 22266 25170 D ReflectedParamUpdater: extent() != 1 for single value type: algo.buffers.pool-ids.values
+12-01 18:13:30.958 22266 25170 D ReflectedParamUpdater: ignored struct field coded.color-format.locations
+12-01 18:13:30.965 22266 25170 D ReflectedParamUpdater: Could not describe oplus.vpp.is.ff.mode
+12-01 18:13:30.965 22266 25170 D ReflectedParamUpdater: Could not describe oplus.vpp.white.list
+12-01 18:13:30.965 22266 25170 D CCodecConfig: ignoring local param raw.size (0xd2001800) as it is already supported
+12-01 18:13:30.966 22266 25170 D CCodecConfig: ignoring local param raw.crop (0xd2001801) as it is already supported
+12-01 18:13:30.966 22266 25170 D CCodecConfig: ignoring local param default.color (0x5200180b) as it is already supported
+12-01 18:13:30.966 22266 25170 D CCodecConfig: ignoring local param raw.hdr-static-info (0xd200180a) as it is already supported
+12-01 18:13:30.967 22266 25170 I CCodecConfig: query failed after returning 18 values (BAD_INDEX)
+12-01 18:13:30.968 22266 25170 W ColorUtils: expected specified color aspects (2:0:0:0)
+12-01 18:13:30.973 22266 25166 E MediaCodec: Media Quality Service not found.
+12-01 18:13:30.973 22266 25169 D SurfaceUtils: connecting to surface 0xb400006f30891410, reason connectToSurface
+12-01 18:13:30.973 22266 25169 D SurfaceUtils: disconnecting from surface 0xb400006f30891410, reason connectToSurface(reconnect)
+12-01 18:13:30.973 22266 25169 D SurfaceUtils: connecting to surface 0xb400006f30891400, reason connectToSurface(reconnect-with-listener)
+12-01 18:13:30.974 22266 25169 W AString : ctor got NULL, using empty string instead
+12-01 18:13:30.975 22266 25169 W libc    : Access denied finding property "vendor.oplus.media.vpp.stutter"
+12-01 18:13:30.976 22266 25169 D AtlasEventUploadUtils: setEvent event:atlas_event_video_monitor_network_switch
+12-01 18:13:30.976 22266 25158 D Codec2-OutputBufferQueue: set max dequeue count 21 from update
+12-01 18:13:30.985 22266 25170 W Codec2Client: query -- param skipped: index = 1107298332.
+12-01 18:13:30.985 22266 25170 W CCodec  : This behavior is subject to change. It is recommended that app developers double check whether the requested max input size is in reasonable range.
+12-01 18:13:30.986 22266 25170 I CCodecConfig: query failed after returning 20 values (BAD_INDEX)
+12-01 18:13:30.986 22266 25170 E dhrega_frontend: Failed to query component interface for required system resources: 6
+12-01 18:13:30.989 22266 25170 W Codec2Client: query -- param skipped: index = 1342179345.
+12-01 18:13:30.989 22266 25170 W Codec2Client: query -- param skipped: index = 2415921170.
+12-01 18:13:30.989 22266 25170 W Codec2Client: query -- param skipped: index = 1610614798.
+12-01 18:13:30.992 22266 25170 D Codec2-OutputBufferQueue: remote graphic buffer migration 0/0
+12-01 18:13:30.992 

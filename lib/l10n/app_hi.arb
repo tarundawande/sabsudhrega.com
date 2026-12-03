@@ -1,0 +1,1251 @@
+{
+  "p1bProfile": "पेशेवर प्रोफ़ाइल",
+  "p1bCompany": "कंपनी प्रोफ़ाइल",
+  "p1bDemo": "काल्पनिक डेमो · सांकेतिक फ़ोटो, काम और समीक्षाएँ",
+  "p1bNotVerified": "डेमो — सत्यापित नहीं",
+  "p1bVerification": "सत्यापन की जानकारी",
+  "p1bVerificationBody": "यह काल्पनिक डेमो प्रोफ़ाइल है। पहचान, योग्यता, व्यवसाय और GST का सत्यापन नहीं हुआ है। स्टॉक फ़ोटो वास्तविक पेशेवरों की पहचान नहीं हैं। नीचे दिए सार्वजनिक प्रमाणपत्र के नमूने असली प्रमाणपत्र नहीं हैं।",
+  "p1bExperience": "अनुभव के वर्ष",
+  "p1bBusinessYears": "व्यवसाय के वर्ष",
+  "p1bCompleted": "पूरा हुआ काम",
+  "p1bTeam": "टीम क्षमता",
+  "p1bServices": "सेवाएँ और कीमतें",
+  "p1bPortfolio": "काम का पोर्टफ़ोलियो",
+  "p1bReviews": "रेटिंग और समीक्षाएँ",
+  "p1bAbout": "परिचय और विशेषज्ञता",
+  "p1bAvailability": "उपलब्धता और सेवा क्षेत्र",
+  "p1bLanguages": "बोली जाने वाली भाषाएँ",
+  "p1bCredentials": "योग्यता और सार्वजनिक प्रमाणपत्र",
+  "p1bBusiness": "व्यवसाय की जानकारी",
+  "p1bBranches": "सेवा शाखाएँ",
+  "p1bCapabilities": "आवासीय और व्यावसायिक सेवा क्षमता",
+  "p1bGst": "GST स्थिति: इस डेमो में सत्यापित नहीं। कोटेशन में कर की पुष्टि करें।",
+  "p1bAmc": "AMC और रखरखाव",
+  "p1bAmcBody": "योग्य सेवाओं के लिए नमूना रखरखाव योजनाएँ उपलब्ध हैं। उपकरण, विज़िट की संख्या, अपवाद और कीमत के लिए स्वीकृत कोटेशन आवश्यक है। यहाँ अनुबंध नहीं बनता।",
+  "p1bWarranty": "वारंटी और सेवा शर्तें",
+  "p1bQuote": "कोटेशन का अनुरोध",
+  "p1bAllWork": "सभी काम देखें",
+  "p1bAllServices": "सभी सेवाएँ देखें",
+  "p1bService": "सेवा का विवरण",
+  "p1bScope": "काम का दायरा",
+  "p1bIncluded": "क्या शामिल है",
+  "p1bExcluded": "क्या शामिल नहीं है",
+  "p1bDuration": "अनुमानित समय",
+  "p1bPriceNote": "सांकेतिक रुपये की कीमतें · अंतिम कोटेशन नहीं",
+  "p1bFixed": "तय नमूना कीमत",
+  "p1bStarting": "शुरुआती कीमत",
+  "p1bInspection": "जाँच शुल्क",
+  "p1bQuotation": "कोटेशन आवश्यक",
+  "p1bVisitFee": "विज़िट शुल्क",
+  "p1bNoExtraVisit": "इस नमूने में अतिरिक्त विज़िट शुल्क नहीं",
+  "p1bConfirmFee": "कोटेशन स्वीकार करने से पहले विज़िट शुल्क की पुष्टि करें",
+  "p1bApplies": "किसके लिए उपयुक्त",
+  "p1bEligible": "AMC के योग्य · रखरखाव कोटेशन माँगें",
+  "p1bChooseService": "अपनी ज़रूरत की सेवा चुनें",
+  "p1bContinueSelected": "अपनी चुनी हुई सेवा के साथ आगे बढ़ें",
+  "p1bRequestNotice": "यहाँ केवल स्थानीय डेमो आवश्यकता सहेजी जाती है। किसी पेशेवर से संपर्क नहीं होता और बुकिंग, स्लॉट, कोटेशन या भुगतान की पुष्टि नहीं होती।",
+  "p1bChat": "चैट",
+  "p1bChatBody": "इस पेशेवर से सुरक्षित बातचीत के लिए जुड़ी हुई संदेश सेवा आवश्यक है। कोई संदेश नहीं भेजा गया है। चुनी प्रोफ़ाइल सुरक्षित है; असंबंधित इनबॉक्स नहीं खुलेगा।",
+  "p1bShare": "प्रोफ़ाइल साझा करें",
+  "p1bShareBody": "सार्वजनिक प्रोफ़ाइल लिंक के लिए बैकएंड आवश्यक है। आप स्थानीय डेमो संदर्भ कॉपी कर सकते हैं; यह सार्वजनिक वेबसाइट या भेजा हुआ संदेश नहीं है।",
+  "p1bCopy": "डेमो संदर्भ कॉपी करें",
+  "p1bCopied": "डेमो संदर्भ कॉपी हुआ",
+  "p1bReport": "प्रोफ़ाइल की रिपोर्ट करें",
+  "p1bReportHint": "प्रोफ़ाइल की समस्या बताएँ। यह स्थानीय ड्राफ़्ट है, भेजी गई शिकायत नहीं।",
+  "p1bSaveDraft": "स्थानीय रिपोर्ट ड्राफ़्ट सहेजें",
+  "p1bDraftSaved": "ड्राफ़्ट इस डिवाइस पर सहेजा गया। कोई रिपोर्ट नहीं भेजी गई।",
+  "p1bEnterReport": "कम से कम 10 अक्षर लिखें",
+  "p1bProject": "प्रोजेक्ट का विवरण",
+  "p1bCompletion": "नमूना पूरा होने की तारीख़",
+  "p1bLocation": "प्रोजेक्ट का सामान्य स्थान",
+  "p1bEquipment": "सामग्री और उपकरण",
+  "p1bHighlights": "प्रोजेक्ट की मुख्य बातें",
+  "p1bRelated": "संबंधित सेवा",
+  "p1bFeedback": "नमूना ग्राहक प्रतिक्रिया",
+  "p1bBeforeAfter": "पहले और बाद में",
+  "p1bBefore": "पहले",
+  "p1bAfter": "बाद में",
+  "p1bNoPair": "इस नमूना प्रोजेक्ट के लिए पहले/बाद की फ़ोटो जोड़ी उपलब्ध नहीं है।",
+  "p1bPhotoUnavailable": "फ़ोटो उपलब्ध नहीं",
+  "p1bPhotos": "प्रोजेक्ट की फ़ोटो",
+  "p1bNoReviews": "अभी कोई नमूना समीक्षा नहीं",
+  "p1bNoReviewHint": "इस चयन में कोई समीक्षा नहीं है। रेटिंग फ़िल्टर हटाएँ या दूसरी नमूना प्रोफ़ाइल देखें।",
+  "p1bNewest": "नई समीक्षाएँ पहले",
+  "p1bHighest": "बेहतर रेटिंग पहले",
+  "p1bLowest": "कम रेटिंग पहले",
+  "p1bAllRatings": "सभी रेटिंग",
+  "p1bResponse": "पेशेवर का नमूना जवाब",
+  "p1bUnavailable": "यह रिकॉर्ड उपलब्ध नहीं है या इस पेशेवर का नहीं है।",
+  "p1bRetry": "प्रोफ़ाइल लोड नहीं हुई। फिर प्रयास करें।",
+  "p1bEmptyServices": "अभी कोई सार्वजनिक सेवा सूचीबद्ध नहीं",
+  "p1bEmptyPortfolio": "अभी कोई सार्वजनिक प्रोजेक्ट सूचीबद्ध नहीं",
+  "p1bPublicOnly": "केवल सार्वजनिक डेमो जानकारी · निजी कर्मचारी, पहचान या वित्तीय दस्तावेज़ नहीं",
+  "discoverDemo": "डेमो बाज़ार · सांकेतिक फ़ोटो और रेटिंग",
+  "discoverWork": "पेशेवर और उनके काम",
+  "discoverWorkHint": "नमूना प्रोजेक्ट और उनसे जुड़ी टीम से मिलें।",
+  "discoverViewWork": "काम देखें",
+  "discoverViewAll": "सभी श्रेणियाँ",
+  "discoverResults": "संबंधित पेशेवर",
+  "discoverRecent": "हाल की खोजें",
+  "discoverSuggestions": "सुझाव",
+  "discoverClear": "हटाएँ",
+  "discoverLocal": "सिर्फ़ चुना हुआ शहर",
+  "discoverAnyCity": "सभी डेमो शहर",
+  "discoverSort": "क्रम चुनें",
+  "discoverRelevant": "स्थानीय पहले",
+  "discoverRating": "बेहतर रेटिंग पहले",
+  "discoverExperience": "अधिक अनुभव पहले",
+  "discoverEmpty": "कोई डेमो पेशेवर नहीं मिला। शहर, खोज या फ़िल्टर बदलकर देखें।",
+  "discoverUnavailable": "यह पेशेवर उपलब्ध नहीं है।",
+  "discoverRetry": "फिर प्रयास करें",
+  "discoverLoadError": "स्थानीय खोज डेटा लोड नहीं हुआ।",
+  "discoverSave": "पेशेवर सहेजें",
+  "discoverSaved": "सहेजा हुआ पेशेवर",
+  "discoverDemoSettings": "डेमो डेटा सेटिंग",
+  "discoverSelected": "चुनी हुई सेवा",
+  "discoverBrowse": "सेवाएँ देखें",
+  "discoverSearchAll": "सभी परिणाम देखें",
+  "discoverQuote": "अनुरोध पर कोटेशन",
+  "discoverNoWork": "कोई नमूना प्रोजेक्ट उपलब्ध नहीं है।",
+  "discoverCityHint": "डेमो स्थान",
+  "discoverReviews": "नमूना समीक्षाएँ",
+  "navRequestsShort": "अनुरोध",
+  "navWork": "कार्य",
+  "navJobs": "जॉब",
+  "navContracts": "अनुबंध",
+  "navTickets": "टिकट",
+  "profileVisibility": "प्रोफ़ाइल की दृश्यता",
+  "listedProducts": "सूचीबद्ध उत्पाद",
+  "noListedProducts": "अभी कोई उत्पाद सूचीबद्ध नहीं है।",
+  "equipmentUpdates": "उपकरण और कंपनी के अपडेट",
+  "noEquipmentUpdates": "कोई नया अपडेट नहीं है।",
+  "maintenanceSchedule": "आगामी रखरखाव",
+  "noScheduledMaintenance": "अभी कोई विज़िट तय नहीं है।",
+  "@@locale": "hi",
+  "appTitle": "Sabsudhrega",
+  "tagline": "Har Kaam Ka, Sahi Technician.",
+  "welcomeTitle": "सबसुधरेगा में आपका स्वागत है",
+  "serviceProfessionalRegistration": "सेवा पेशेवर पंजीकरण",
+  "mobileOrEmailLabel": "मोबाइल नंबर या ईमेल",
+  "mobileOrEmailHint": "9876543210 या you@example.com",
+  "continueButton": "जारी रखें",
+  "validationEmpty": "अपना मोबाइल नंबर या ईमेल दर्ज करें।",
+  "validationEmail": "सही ईमेल पता दर्ज करें।",
+  "validationMobile": "सही 10 अंकों का मोबाइल नंबर दर्ज करें।",
+  "orDivider": "या",
+  "continueWithGoogle": "Google से जारी रखें",
+  "continueWithApple": "Apple से जारी रखें",
+  "continueWithFacebook": "Facebook से जारी रखें",
+  "continueAsGuest": "अतिथि के रूप में जारी रखें",
+  "providerCtaTitle": "क्या आप सेवा पेशेवर हैं?",
+  "providerCtaSubtitle": "व्यक्तिगत तकनीशियन या व्यवसाय के रूप में जुड़ें",
+  "footerCopyright": "© TEETASK. सर्वाधिकार सुरक्षित।",
+  "termsAndConditions": "नियम और शर्तें",
+  "termsComingSoon": "नियम और शर्तें जल्द आ रही हैं।",
+  "verificationContinue": "सत्यापन अगले चरण में जारी रहेगा।",
+  "providerRegistrationContinue": "सेवा पेशेवर पंजीकरण प्रमाणीकरण के बाद जारी रहेगा।",
+  "googleComingSoon": "Google साइन-इन जल्द आ रहा है।",
+  "appleComingSoon": "Apple साइन-इन जल्द आ रहा है।",
+  "facebookComingSoon": "Facebook साइन-इन जल्द आ रहा है।",
+  "customerHomeTitle": "ग्राहक होम",
+  "browseAsGuest": "अतिथि के रूप में सेवाएं देखें।",
+  "languageSelectorTitle": "भाषा चुनें",
+  "searchLanguages": "भाषा खोजें",
+  "popularLanguages": "लोकप्रिय",
+  "indianLanguages": "भारतीय भाषाएं",
+  "internationalLanguages": "अंतरराष्ट्रीय भाषाएं",
+  "selectedLanguage": "चुनी हुई भाषा",
+  "comingSoon": "जल्द आ रहा है",
+  "languageUpdated": "भाषा अपडेट हो गई।",
+  "continueWithMobile": "मोबाइल नंबर से जारी रखें",
+  "continueWithEmail": "ईमेल से जारी रखें",
+  "mobileLoginTitle": "मोबाइल नंबर से जारी रखें",
+  "countryCodeLabel": "देश कोड",
+  "mobileNumberLabel": "मोबाइल नंबर",
+  "emailLoginTitle": "ईमेल से जारी रखें",
+  "emailLabel": "ईमेल पता",
+  "accountTypeSelectionTitle": "खाता बनाएं",
+  "accountTypeSelectionSubtitle": "आप सबसुधरेगा पर किस रूप में जुड़ना चाहते हैं?",
+  "individualCustomerTitle": "Mujhe Service Chahiye",
+  "individualCustomerDescription": "Ghar ya personal kaam ke liye technician dhoondhein.",
+  "individualTechnicianTitle": "Main Technician Hoon",
+  "individualTechnicianDescription": "Apni skills aur services ke through kaam paayein.",
+  "serviceProviderCompanyTitle": "Meri Service Company Hai",
+  "serviceProviderCompanyDescription": "Apni company, team aur services manage karein.",
+  "corporateCustomerCompanyTitle": "Meri Company Ko Maintenance Chahiye",
+  "corporateCustomerCompanyDescription": "AMC, equipment aur maintenance requests manage karein.",
+  "accountTypeNextStep": "Is account type ke next steps jald uplabdh honge.",
+  "accountTypeSelectionHeading": "अपना खाता प्रकार चुनें",
+  "accountTypeIndividualCustomerTitle": "व्यक्तिगत ग्राहक",
+  "accountTypeIndividualCustomerDescription": "Ghar ya personal kaam ke liye service book karein.",
+  "accountTypeIndividualTechnicianTitle": "Individual Technician",
+  "accountTypeIndividualTechnicianDescription": "Main repair ya service kaam karta hoon aur kaam paana chahta hoon.",
+  "accountTypeServiceProviderTitle": "Service Provider Company / Business",
+  "accountTypeServiceProviderDescription": "Meri company ya business customers ko services deti hai.",
+  "accountTypeCorporateCustomerTitle": "Corporate Grahak Company (AMC Customer)",
+  "accountTypeCorporateCustomerDescription": "Meri company ke equipment ki AMC aur maintenance chahiye.",
+  "accountTypePlaceholderBadge": "Registration jald aa raha hai",
+  "accountTypePlaceholderNote": "Yeh registration form abhi taiyar nahi hai. Abhi koi account nahi bana hai - pura form bharne ke baad hi account banega.",
+  "individualCustomerRegistrationTitle": "व्यक्तिगत ग्राहक पंजीकरण",
+  "fullNameLabel": "पूरा नाम",
+  "fullNameHint": "अपना पूरा नाम दर्ज करें",
+  "fullNameRequired": "Pura naam zaroori hai.",
+  "verifiedMobileLabel": "Verified mobile number",
+  "verifiedEmailLabel": "Verified email",
+  "verifiedIndicator": "Verified",
+  "notAvailable": "Upalabdha nahin",
+  "savedAddressSection": "Registered address",
+  "addAddress": "Address joden",
+  "saveAddress": "Address save karein",
+  "addressLabel": "Address label",
+  "homeLabel": "Home",
+  "officeLabel": "Office",
+  "otherLabel": "Other",
+  "stateLabel": "State",
+  "cityLabel": "City",
+  "areaLabel": "Area / Locality",
+  "pincodeLabel": "Pincode",
+  "fullAddressLabel": "Pura address (optional)",
+  "defaultAddress": "Default address",
+  "requiredField": "Yeh field zaroori hai.",
+  "pincodeInvalid": "Sahi 6 digit pincode darj karein.",
+  "atLeastOneAddress": "Kam se kam ek saved address joden.",
+  "currentServiceLocationSection": "Current service location",
+  "useCurrentGpsLocation": "Current GPS location use karein",
+  "gpsPermissionMessage": "Permission tabhi mange jaayegi jab aap yeh option chunein.",
+  "chooseSavedAddress": "Saved address chunein",
+  "searchAnotherLocation": "Koi aur location chunein",
+  "selectedServiceLocation": "Chuna hua service location",
+  "changeLocation": "स्थान बदलें",
+  "noServiceLocationSelected": "Koi service location selected nahin hai.",
+  "reviewRegistration": "पंजीकरण की समीक्षा करें",
+  "temporaryReviewTitle": "पंजीकरण समीक्षा",
+  "temporaryReviewMessage": "Yeh temporary review screen hai. Koi account create nahin hua.",
+  "editRegistration": "Edit",
+  "verifiedMobileUnavailable": "Verified mobile number yahan dikhega.",
+  "verifiedEmailUnavailable": "Verified email available hone par yahan dikhega.",
+  "otpVerificationTitle": "OTP verification",
+  "verifyButton": "Verify karein",
+  "resendOtp": "OTP resend karein",
+  "incorrectOtp": "Galat OTP. Demo ke liye 123456 use karein.",
+  "demoAuthDisabled": "Demo authentication is disabled in this build.",
+  "serviceProfessionalSelectionTitle": "Service professional ke roop mein juden",
+  "serviceProfessionalSelectionSubtitle": "Sabsudhrega par register karne ka tarika chunein.",
+  "addressSectionTitle": "आपका पता",
+  "addressSectionSubtitle": "स्वतः स्थान खोजने के लिए अपना PIN कोड दर्ज करें।",
+  "pincodeInputLabel": "PIN कोड",
+  "pincodeLookupLoading": "आपका स्थान खोज रहे हैं...",
+  "pincodeInvalidError": "सही 6 अंकों का PIN कोड दर्ज करें।",
+  "pincodeNotFoundError": "इस PIN कोड पर कोई डाकघर नहीं मिला। PIN कोड जांचकर दोबारा प्रयास करें।",
+  "pincodeNetworkError": "नेटवर्क त्रुटि। अपना इंटरनेट कनेक्शन जांचें और दोबारा प्रयास करें।",
+  "pincodeApiError": "स्थान विवरण प्राप्त नहीं हो सका। कृपया दोबारा प्रयास करें।",
+  "retryButton": "Dobara try karein",
+  "districtLabel": "Zila (District)",
+  "postOfficeLabel": "Post Office / Area",
+  "selectPostOfficeHint": "Post Office / Area chunein",
+  "postOfficeRequiredError": "Apna Post Office / Area chunein.",
+  "houseNumberLabel": "House / Flat / Door Number",
+  "buildingLabel": "Building / Apartment / Society",
+  "streetLabel": "Street / Road / Locality",
+  "landmarkLabel": "Landmark",
+  "optionalField": "Optional",
+  "houseNumberRequiredError": "House / Flat / Door Number zaroori hai.",
+  "streetRequiredError": "Street / Road / Locality zaroori hai.",
+  "autoFilledFromPincode": "PIN कोड से स्वतः भर गया",
+  "addressSavedMessage": "Address save ho gaya.",
+  "fullNameInvalidError": "Apna pura naam enter karein (kam se kam 2 character).",
+  "registrationPendingMessage": "सबसुधरेगा बैकेंड कनेक्ट होने के बाद पंजीकरण पूरा होगा। आपकी जानकारी अभी केवल इस समीक्षा में सहेजी गई है।",
+  "locationDetailsLabel": "स्थान विवरण (PIN कोड से)",
+  "personalDetailsLabel": "आपकी जानकारी",
+  "aadhaarHelp": "Aadhaar number sirf aapki identity verify karne ke liye use hota hai.",
+  "aadhaarHint": "12 digit ka Aadhaar number",
+  "aadhaarInvalidError": "Sahi 12 digit Aadhaar number enter karein.",
+  "aadhaarLabel": "Aadhaar number",
+  "addAnotherCoverage": "Aur coverage area jodein",
+  "addButton": "Jodein",
+  "addCoverageArea": "Coverage area jodein",
+  "addWorkLocationAsCoverage": "Work location ko coverage area ke roop mein jodein",
+  "addressAndCoverageLabel": "Address aur Coverage",
+  "addressProofLabel": "Address proof",
+  "addressProofRequired": "Address proof document zaroori hai.",
+  "backButton": "Wapas",
+  "cameraOption": "Camera",
+  "cancelOption": "Cancel",
+  "catalogLoadError": "Services load nahi ho paye. Dobara try karein.",
+  "categoriesLabel": "Categories",
+  "changeButton": "Badlein",
+  "changePhotoButton": "Photo badlein",
+  "chooseDocumentSource": "Document jodein",
+  "choosePhotoButton": "Photo chunein",
+  "completeAllSectionsMessage": "जारी रखने से पहले हाइलाइट किए गए अनुभाग पूरे करें।",
+  "choosePhotoSource": "फ़ोटो जोड़ें",
+  "chooseSubcategoriesHint": "एक या अधिक उप-सेवाएं चुनें",
+  "continueLater": "बाद में जारी रखें",
+  "coverageAlreadyAdded": "यह कवरेज क्षेत्र पहले से जोड़ा जा चुका है।",
+  "coverageAreasSubtitle": "वे क्षेत्र जहां आप काम ले सकते हैं",
+  "coverageAreasTitle": "कवरेज क्षेत्र",
+  "coverageEmptyHint": "अभी कोई कवरेज क्षेत्र नहीं जोड़ा गया।",
+  "coverageFormHelper": "जिस क्षेत्र में आप सेवा देते हैं उसका PIN कोड दर्ज करें।",
+  "coverageFormTitle": "कवरेज क्षेत्र जोड़ें",
+  "coverageRequiredError": "कम से कम एक कवरेज क्षेत्र जोड़ें।",
+  "dashboardRestrictedNote": "आप ऐप ब्राउज़ कर सकते हैं, लेकिन प्रोफ़ाइल स्वीकृत होने के बाद ही काम मिलेंगे।",
+  "documentUploadHint": "दस्तावेज़ की साफ़ फ़ोटो या PDF अपलोड करें।",
+  "doneButton": "हो गया",
+  "draftRestoredMessage": "ड्राफ्ट बहाल हो गया। बाकी चरण पूरे करें।",
+  "draftSavedMessage": "ड्राफ्ट सहेजा गया। आप बाद में जारी रख सकते हैं।",
+  "fileOption": "फ़ाइल",
+  "galleryOption": "गैलरी",
+  "identityProofLabel": "पहचान प्रमाण",
+  "identityProofRequired": "पहचान प्रमाण दस्तावेज़ आवश्यक है।",
+  "individualTechnicianRegistrationTitle": "व्यक्तिगत तकनीशियन पंजीकरण",
+  "kycDetailsLabel": "KYC details",
+  "kycPendingNote": "Submit karne ke baad Sabsudhrega team aapka KYC review karti hai.",
+  "kycStatusLabel": "KYC status",
+  "kycStatusPending": "Pending",
+  "kycStatusRejected": "Rejected",
+  "kycStatusVerified": "Verified",
+  "kycVerificationPendingNote": "Aapke KYC documents verify ho rahe hain.",
+  "kycVerificationSubtitle": "Apni identity details enter karein aur zaroori documents upload karein",
+  "kycVerificationTitle": "KYC verification",
+  "legalNameLabel": "Legal naam (ID par jaisa)",
+  "noServicesFound": "Aapki search se koi service nahi mili.",
+  "notAddedLabel": "Nahi joda",
+  "notApplicableLabel": "N/A",
+  "panHint": "jaise ABCDE1234F",
+  "panInvalidError": "Sahi PAN enter karein (jaise ABCDE1234F).",
+  "panLabel": "PAN number",
+  "personalDetailsSubtitle": "Aapki basic details, jo customers ko dikhengi",
+  "photoNotAdded": "Photo nahi joda",
+  "profilePhotoHelp": "Apne chehri ki saaf photo use karein. Customers yeh aapki profile par dekhte hain.",
+  "profilePhotoRequired": "Profile photo zaroori hai.",
+  "profilePhotoStepSubtitle": "Saaf photo jodein jisse customers aapko pehchan sakein",
+  "profilePhotoSubtitle": "Saaf photo customers ko aap par bharosa dilata hai",
+  "profilePhotoTitle": "Profile photo",
+  "registrationReviewIntro": "Submit karne se pehle details check karein. Badalne ke liye Edit par tap karein.",
+  "registrationSubmittedNote": "Aapka registration submit ho gaya hai.",
+  "registrationSuccessTitle": "Registration submit ho gaya!",
+  "removeButton": "हटाएं",
+  "removePhotoButton": "Photo hatayein",
+  "reviewIncompleteHint": "Kuch sections poori nahi hain. Poora karne ke liye Edit par tap karein.",
+  "reviewRegistrationTitle": "पंजीकरण समीक्षा",
+  "searchServicesHint": "Services khojen",
+  "selectServicesSubtitle": "Woh services chunein jo aap dena chahte hain",
+  "selectServicesTitle": "Services chunein",
+  "selectedCountLabel": "{count} chune",
+  "@selectedCountLabel": {
+    "description": "",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "selectedServicesLabel": "Chuni hui services",
+  "servicesRequiredError": "Kam se kam ek service aur ek sub-service chunein.",
+  "stepProgress": "चरण {current} / {total}",
+  "@stepProgress": {
+    "description": "",
+    "placeholders": {
+      "current": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "subcategoriesLabel": "Sub-services",
+  "subcategoryCountLabel": "{count} sub-services",
+  "@subcategoryCountLabel": {
+    "description": "",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "submitRegistration": "Registration submit karein",
+  "takePhotoButton": "Photo khinchein",
+  "workAddressLabel": "Work address",
+  "workLocationSubtitle": "Aap kahan kaam karte hain aur kaunse area serve karte hain",
+  "workLocationTitle": "Work location",
+  "addBranchButton": "Branch jodein",
+  "addLogoButton": "Company logo jodein",
+  "addTeamButton": "Team jodein",
+  "alternateContactHint": "Alternate phone ya email",
+  "alternateContactLabel": "Alternate contact",
+  "atLeastOneBranchError": "Kam se kam ek branch jodein.",
+  "authorizedPersonFullNameHint": "Authorized person ka pura naam",
+  "authorizedPersonFullNameLabel": "Pura naam",
+  "authorizedPersonIdLabel": "Authorized person ID proof",
+  "authorizedPersonSubtitle": "Kaun is company ko register kar raha hai",
+  "authorizedPersonTitle": "Authorized person details",
+  "branchContactPersonHint": "Is branch ka contact person",
+  "branchContactPersonLabel": "Contact person",
+  "branchEmailHint": "branch@example.com",
+  "branchEmailLabel": "Branch email",
+  "branchNameHint": "jaise Head Office, Pune Branch",
+  "branchNameLabel": "Branch naam",
+  "branchPhoneHint": "Branch phone number",
+  "branchPhoneLabel": "Branch phone",
+  "branchesAndLocationsSubtitle": "Aapke offices aur jo area aap serve karte hain",
+  "branchesAndLocationsTitle": "Branches aur work locations",
+  "branchesEmptyHint": "Abhi koi branch nahi joda.",
+  "buildingHint": "Building / apartment / society",
+  "businessAddressProofLabel": "Business address proof",
+  "businessDescriptionHint": "Aapki company kya karti hai",
+  "businessDescriptionLabel": "Business description",
+  "businessDisplayNameHint": "Customers ko dikhne wala naam",
+  "businessDisplayNameLabel": "Business display naam",
+  "businessTypeLabel": "Business type",
+  "businessTypeLlp": "LLP",
+  "businessTypeOther": "Other",
+  "businessTypePartnership": "Partnership",
+  "businessTypePrivateLimited": "Private Limited",
+  "businessTypeProprietorship": "Proprietorship",
+  "businessTypePublicLimited": "Public Limited",
+  "companyBasicDetailsSubtitle": "आपकी कंपनी की मूल जानकारी",
+  "companyBasicDetailsTitle": "कंपनी की मूल जानकारी",
+  "companyKycSubtitle": "Company verification documents",
+  "companyKycTitle": "Company KYC aur documents",
+  "companyLogoLabel": "Company logo",
+  "companyPanHint": "jaise ABCDE1234F",
+  "companyPanInvalid": "Sahi company PAN enter karein.",
+  "companyPanLabel": "Company PAN",
+  "companyRegistrationCertLabel": "Business registration certificate",
+  "designationAuthorizedRepresentative": "Authorized representative",
+  "designationDirector": "Director",
+  "designationLabel": "Designation",
+  "designationOther": "Other",
+  "designationOwner": "Owner",
+  "designationPartner": "Partner",
+  "editBranchButton": "Branch edit karein",
+  "editTeamButton": "Team edit karein",
+  "gstCertificateLabel": "GST certificate",
+  "gstinHint": "15 character ka GSTIN",
+  "gstinInvalid": "Sahi 15 character ka GSTIN enter karein.",
+  "gstinLabel": "GSTIN",
+  "houseNumberHint": "House / flat / door number",
+  "landmarkHint": "Paas ka landmark",
+  "otherDocumentLabel": "Anya document",
+  "primaryBranchLabel": "Primary branch",
+  "primaryBranchRequiredError": "Ek branch ko primary mark karein.",
+  "registeredCompanyNameHint": "Registered company naam",
+  "registeredCompanyNameLabel": "Registered company / business naam",
+  "registeredCompanyNameRequired": "Company naam zaroori hai.",
+  "requiredDocumentsMissingError": "Saare zaroori documents upload karein.",
+  "serviceProviderCompanyRegistrationTitle": "सेवा प्रदाता कंपनी पंजीकरण",
+  "streetHint": "Street / road / locality",
+  "teamBranchLabel": "Branch",
+  "teamLeaderEmailHint": "leader@example.com",
+  "teamLeaderEmailLabel": "Team leader email",
+  "teamLeaderNameHint": "Team leader ka naam",
+  "teamLeaderNameLabel": "Team leader naam",
+  "teamLeaderPhoneHint": "Team leader phone",
+  "teamLeaderPhoneLabel": "Team leader phone",
+  "teamNameHint": "jaise AC installation team",
+  "teamNameLabel": "Team naam",
+  "teamSpecializationsHint": "Woh services chunein jo yeh team handle karegi",
+  "teamSpecializationsLabel": "Specializations",
+  "teamsEmptyHint": "Abhi koi team nahi joda.",
+  "teamsOptionalNote": "Team setup optional hai. Aap baad mein teams add kar sakte hain.",
+  "teamsSetupSubtitle": "Apne workforce ko teams mein organize karein",
+  "teamsSetupTitle": "Teams aur workforce setup",
+  "websiteHint": "https://example.com",
+  "websiteInvalid": "Sahi website URL enter karein.",
+  "websiteLabel": "Website",
+  "yearOfEstablishmentHint": "jaise 2015",
+  "yearOfEstablishmentInvalid": "Sahi year enter karein.",
+  "yearOfEstablishmentLabel": "Establishment ka year",
+  "addEquipmentButton": "Equipment jodein",
+  "addRequirementButton": "Requirement jodein",
+  "addServiceLocationButton": "Service location jodein",
+  "companyTypeGovernment": "Government",
+  "companyTypeLabel": "Company type",
+  "companyTypeSocietyTrust": "Society / Trust",
+  "corporateCompanyDetailsSubtitle": "आपके संगठन की मूल जानकारी",
+  "corporateCompanyDetailsTitle": "कॉर्पोरेट कंपनी विवरण",
+  "corporateCustomerRegistrationTitle": "कॉर्पोरेट ग्राहक पंजीकरण",
+  "corporateKycSubtitle": "Company verification documents",
+  "corporateKycTitle": "Corporate KYC aur documents",
+  "designationAdmin": "Admin",
+  "designationFacilityManager": "Facility manager",
+  "designationPurchaseManager": "Purchase manager",
+  "editEquipmentButton": "Equipment edit karein",
+  "editRequirementButton": "Requirement edit karein",
+  "equipmentAssetsSubtitle": "ऐसे उपकरण जिन्हें रखरखाव चाहिए",
+  "equipmentAssetsTitle": "उपकरण और संपत्ति",
+  "equipmentBranchLabel": "Kis branch mein installed",
+  "equipmentBrandHint": "Brand naam",
+  "equipmentBrandLabel": "Brand",
+  "equipmentCategoryHint": "jaise Air Conditioner",
+  "equipmentCategoryLabel": "Equipment category",
+  "equipmentEmptyHint": "Abhi koi equipment nahi joda.",
+  "equipmentModelHint": "Model number",
+  "equipmentModelLabel": "Model",
+  "equipmentNameHint": "jaise Split AC 1.5 Ton",
+  "equipmentNameLabel": "Equipment naam / type",
+  "equipmentNotesHint": "Additional notes",
+  "equipmentNotesLabel": "Notes",
+  "equipmentOptionalNote": "Equipment inventory optional hai. Aap baad mein add kar sakte hain.",
+  "equipmentQuantityHint": "Quantity",
+  "equipmentQuantityLabel": "Quantity",
+  "frequencyAsNeeded": "Jab zaroorat ho",
+  "frequencyHalfYearly": "Half-yearly",
+  "frequencyMonthly": "Monthly",
+  "frequencyQuarterly": "Quarterly",
+  "frequencyYearly": "Yearly",
+  "industryHint": "jaise Healthcare, Manufacturing",
+  "industryLabel": "Industry / business sector",
+  "installationYearHint": "jaise 2022",
+  "installationYearLabel": "Installation year",
+  "maintenanceRequirementsEmptyHint": "Abhi koi maintenance requirement nahi joda.",
+  "maintenanceRequirementsNote": "Sirf initial requirement profile, confirmed contract nahi.",
+  "maintenanceRequirementsSubtitle": "Aapki company ko kaunsi services chahiye",
+  "maintenanceRequirementsTitle": "Maintenance requirements",
+  "quantityInvalidError": "Sahi quantity enter karein (1 ya zyada).",
+  "requirementDescriptionHint": "Apni maintenance zaroorat batayein",
+  "requirementDescriptionLabel": "Requirement description",
+  "requirementTypeAmc": "AMC",
+  "requirementTypeLabel": "Requirement type",
+  "requirementTypeOnDemand": "On-demand service",
+  "requirementTypeRegular": "Regular maintenance",
+  "serviceFrequencyLabel": "Preferred frequency",
+  "serviceLocationsEmptyHint": "Abhi koi service location nahi joda.",
+  "serviceLocationsSubtitle": "Jahan services chahiye",
+  "serviceLocationsTitle": "Service locations",
+  "emailRequiredError": "Email zaroori hai.",
+  "emailInvalidError": "Sahi email address enter karein.",
+  "mobileRequiredError": "Mobile number zaroori hai.",
+  "mobileInvalidError": "Sahi mobile number enter karein.",
+  "navHome": "होम",
+  "navExplore": "एक्सप्लोर",
+  "navMyRequests": "मेरे अनुरोध",
+  "navChat": "चैट",
+  "navProfile": "प्रोफ़ाइल",
+  "customerGreeting": "नमस्ते, {name}",
+  "@customerGreeting": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "customerFallbackName": "ग्राहक",
+  "technicianFallbackName": "तकनीशियन",
+  "companyFallbackName": "कंपनी",
+  "corporateFallbackName": "कॉर्पोरेट",
+  "locationNotSet": "अपना सेवा स्थान सेट करें",
+  "searchHint": "सेवाएं, टेक्निशियन खोजें...",
+  "serviceCategoriesTitle": "सेवा श्रेणियाँ",
+  "viewAll": "सभी देखें",
+  "needTechnicianTitle": "टेक्निशियन चाहिए?",
+  "needTechnicianDescription": "बताएं आपको क्या चाहिए और सही प्रोफेशनल खोजें।",
+  "findTechnicianButton": "टेक्निशियन खोजें",
+  "postRequirementButton": "आवश्यकता पोस्ट करें",
+  "yourServiceRequestsTitle": "आपके सेवा अनुरोध",
+  "activeRequests": "सक्रिय",
+  "pendingResponses": "लंबित",
+  "acceptedRequests": "स्वीकृत",
+  "completedRequests": "पूर्ण",
+  "professionalsNearYouTitle": "आपके आस-पास के प्रोफेशनल",
+  "emptyNoProfessionalsTitle": "आस-पास कोई प्रोफेशनल नहीं",
+  "emptyNoProfessionalsHint": "आपके क्षेत्र के प्रोफेशनल यहाँ दिखेंगे।",
+  "quickActionsTitle": "क्विक एक्शन",
+  "myRequirementsQuick": "मेरे अनुरोध",
+  "findServicesQuick": "सेवाएं खोजें",
+  "savedProfessionalsQuick": "सहेजे गए प्रोफेशनल",
+  "chatMessagesQuick": "चैट और मैसेज",
+  "emptyNoRequestsTitle": "अभी कोई सेवा अनुरोध नहीं",
+  "emptyNoRequestsHint": "अनुरोध बनाने के बाद यहाँ दिखेगा।",
+  "emptyNoChatsTitle": "अभी कोई चैट नहीं",
+  "emptyNoChatsHint": "प्रोफेशनल के साथ बातचीत यहाँ दिखेगी।",
+  "emptyNoSavedProfessionalsTitle": "कोई सहेजा गया प्रोफेशनल नहीं",
+  "emptyNoSavedProfessionalsHint": "जो प्रोफेशनल आप सहेजेंगे वे यहाँ दिखेंगे।",
+  "emptyNoNotificationsTitle": "कोई सूचना नहीं",
+  "emptyNoNotificationsHint": "अपडेट और अलर्ट यहाँ दिखेंगे।",
+  "exploreTitle": "एक्सप्लोर",
+  "myRequestsTitle": "मेरे अनुरोध",
+  "chatTitle": "चैट",
+  "profileTitle": "प्रोफ़ाइल",
+  "notificationsTitle": "सूचनाएं",
+  "savedProfessionalsTitle": "सहेजे गए प्रोफेशनल",
+  "postRequirementTitle": "आवश्यकता पोस्ट करें",
+  "serviceCategoryDetailsTitle": "सेवा श्रेणी",
+  "serviceCategoryDetailsHint": "इस श्रेणी की सेवाएं यहाँ दिखेंगी।",
+  "technicianSearchResultsTitle": "टेक्निशियन खोजें",
+  "technicianSearchResultsHint": "टेक्निशियन परिणाम यहाँ दिखेंगे।",
+  "technicianProfileTitle": "प्रोफेशनल प्रोफ़ाइल",
+  "technicianProfileHint": "प्रोफेशनल विवरण यहाँ दिखेंगे।",
+  "requirementDetailsTitle": "अनुरोध विवरण",
+  "requirementDetailsHint": "अनुरोध विवरण यहाँ दिखेंगे।",
+  "postRequirementHint": "आवश्यकता पोस्ट करना जल्द उपलब्ध होगा।",
+  "noServicesAvailableHint": "अभी कोई सेवा उपलब्ध नहीं।",
+  "servicesCount": "{count} सेवाएं",
+  "@servicesCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "logoutButton": "लॉगआउट",
+  "viewDetails": "विवरण देखें",
+  "homeSearchHint": "आज आपको कौन सी सेवा चाहिए?",
+  "promoTrustedTitle": "विश्वसनीय प्रोफेशनल खोजें",
+  "promoTrustedSubtitle": "हर घरेलू जरूरत के लिए विशेषज्ञ",
+  "promoAmcTitle": "वार्षिक मेंटेनेंस प्लान",
+  "promoAmcSubtitle": "सालाना सेवा प्लान से बचत",
+  "promoEmergencyTitle": "इमरजेंसी सेवाएं",
+  "promoEmergencySubtitle": "जब जरूरत हो तब तुरंत मदद",
+  "promoTopRatedTitle": "आपके आस-पास टॉप रेटेड",
+  "promoTopRatedSubtitle": "आपके क्षेत्र के उच्च रेटेड प्रोफेशनल",
+  "recommendedForYouTitle": "अनुशंसित प्रोफेशनल",
+  "recommendedForYouSubtitle": "आपकी सेवाओं और स्थान के अनुसार प्रोफेशनल",
+  "workShowcaseTitle": "टॉप प्रोफेशनल – वर्क शोकेस",
+  "workShowcaseSubtitle": "फैसला लेने से पहले वास्तविक काम देखें",
+  "individualTechnicianLabel": "इंडिविजुअल टेक्निशियन",
+  "serviceProviderCompanyLabel": "सर्विस प्रोवाइडर कंपनी",
+  "verifiedLabel": "वेरिफाइड",
+  "ratingLabel": "रेटिंग",
+  "reviewsLabel": "रिव्यू",
+  "experienceLabel": "अनुभव",
+  "servicesLabel": "सेवाएं",
+  "distanceLabel": "दूर",
+  "completedJobsLabel": "पूर्ण काम",
+  "viewProfileButton": "प्रोफ़ाइल देखें",
+  "requestServiceButton": "सेवा अनुरोध",
+  "viewWorkButton": "काम देखें",
+  "likesLabel": "लाइक्स",
+  "beforeLabel": "पहले",
+  "afterLabel": "बाद",
+  "sampleDemoLabel": "सैंपल",
+  "loginRequiredTitle": "लॉगिन आवश्यक",
+  "loginRequiredMessage": "इस क्रिया के लिए कृपया लॉगिन करें।",
+  "loginButton": "लॉगिन",
+  "cancelButton": "रद्द करें",
+  "guestBrowseHint": "गेस्ट के रूप में ब्राउज़",
+  "exploreServicesTitle": "सेवाएं एक्सप्लोर करें",
+  "exploreServicesSubtitle": "सेवाएं, टेक्निशियन और कंपनियां खोजें",
+  "exploreSearchHint": "सेवाएं, टेक्निशियन या कंपनियां खोजें",
+  "popularCategoriesTitle": "लोकप्रिय श्रेणियाँ",
+  "popularServicesTitle": "लोकप्रिय सेवाएं",
+  "professionalsTitle": "प्रोफेशनल",
+  "filtersTitle": "फ़िल्टर",
+  "filterAll": "सभी",
+  "filterIndividual": "इंडिविजुअल",
+  "filterCompany": "कंपनी",
+  "filterVerified": "वेरिफाइड",
+  "filterRating": "रेटिंग 4+",
+  "filterExperience": "3+ साल",
+  "emptyProfessionalsTitle": "कोई प्रोफेशनल नहीं मिला",
+  "emptyProfessionalsHint": "फ़िल्टर या खोज बदलें।",
+  "emptyServicesTitle": "कोई सेवा नहीं मिली",
+  "emptyServicesHint": "अलग खोज आज़माएं।",
+  "serviceOptionsTitle": "सेवा विकल्प",
+  "whatsIncludedTitle": "क्या शामिल है",
+  "availableProfessionalsTitle": "उपलब्ध प्रोफेशनल",
+  "relatedServicesTitle": "संबंधित सेवाएं",
+  "viewProfessionalsButton": "प्रोफेशनल देखें",
+  "serviceIntroSubtitle": "विश्वसनीय विशेषज्ञों द्वारा प्रोफेशनल सेवा",
+  "serviceDescriptionFallback": "सेवा विकल्प चुनें और उपयुक्त प्रोफेशनल से जुड़ें।",
+  "noCategoryFoundTitle": "सेवा नहीं मिली",
+  "noCategoryFoundHint": "यह सेवा अभी उपलब्ध नहीं है।",
+  "aboutTitle": "परिचय",
+  "servicesOfferedTitle": "उपलब्ध सेवाएं",
+  "serviceAreasTitle": "सेवा क्षेत्र",
+  "skillsTitle": "कौशल और योग्यता",
+  "reviewsTitle": "रिव्यू",
+  "ratingSummaryTitle": "रेटिंग सारांश",
+  "contactButton": "संपर्क",
+  "availableStatus": "उपलब्ध",
+  "sampleReviewLabel": "सैंपल",
+  "noReviewsTitle": "अभी कोई रिव्यू नहीं",
+  "noReviewsHint": "उपलब्ध होने पर रिव्यू यहाँ दिखेंगे।",
+  "workDetailTitle": "काम विवरण",
+  "experienceYearsLabel": "साल का अनुभव",
+  "requestServiceFlowTitle": "सेवा अनुरोध",
+  "stepSelectService": "सेवा चुनें",
+  "stepRequirements": "आवश्यकताएं",
+  "stepLocation": "स्थान",
+  "stepSchedule": "शेड्यूल",
+  "stepReview": "रिव्यू",
+  "stepConfirm": "पुष्टि",
+  "problemDescriptionLabel": "समस्या बताएं",
+  "problemDescriptionHint": "क्या ठीक करना है बताएं",
+  "addPhotosButton": "फोटो जोड़ें",
+  "savedLocationLabel": "सहेजा गया स्थान",
+  "addNewAddressButton": "नया पता जोड़ें",
+  "preferredDateLabel": "पसंदीदा तारीख",
+  "preferredTimeLabel": "पसंदीदा समय",
+  "reviewRequestTitle": "अनुरोध रिव्यू",
+  "confirmRequestButton": "अनुरोध पुष्टि करें",
+  "requestCreatedMessage": "डेमो अनुरोध बना",
+  "requestIdLabel": "अनुरोध ID",
+  "allRequestsTab": "सभी",
+  "pendingTab": "लंबित",
+  "acceptedTab": "स्वीकृत",
+  "inProgressTab": "प्रगति में",
+  "completedTab": "पूर्ण",
+  "cancelledTab": "रद्द",
+  "requestDetailsTitle": "अनुरोध विवरण",
+  "assignedProfessionalLabel": "नियुक्त प्रोफेशनल",
+  "statusTimelineTitle": "स्टेटस टाइमलाइन",
+  "cancelRequestButton": "अनुरोध रद्द करें",
+  "requestCancelledMessage": "डेमो अनुरोध रद्द",
+  "searchConversationsHint": "बातचीत खोजें",
+  "noConversationsTitle": "अभी कोई बातचीत नहीं",
+  "noConversationsHint": "बातचीत यहाँ दिखेगी।",
+  "typeMessageHint": "मैसेज लिखें",
+  "sendButton": "भेजें",
+  "removeSavedButton": "हटाएं",
+  "noSavedProfessionalsHint2": "प्रोफेशनल सहेजें तो यहाँ दिखेंगे।",
+  "customerProfileTitle": "मेरा प्रोफ़ाइल",
+  "editProfileButton": "प्रोफ़ाइल एडिट",
+  "savedAddressesTitle": "सहेजे गए पते",
+  "notificationsTitle2": "सूचनाएं",
+  "languageTitle": "भाषा",
+  "settingsTitle": "सेटिंग्स",
+  "helpSupportTitle": "मदद और सपोर्ट",
+  "termsTitle": "नियम और शर्तें",
+  "privacyTitle": "प्राइवेसी पॉलिसी",
+  "technicianDashboardTitle": "टेक्निशियन डैशबोर्ड",
+  "technicianRequirementsTitle": "नए अनुरोध",
+  "technicianJobsTitle": "मेरे काम",
+  "technicianServicesTitle": "मेरी सेवाएं",
+  "technicianLocationsTitle": "मेरे स्थान",
+  "technicianPortfolioTitle": "मेरा पोर्टफोलियो",
+  "technicianProfileTitle2": "मेरा प्रोफ़ाइल",
+  "newRequirementsLabel": "नए अनुरोध",
+  "appliedRequirementsLabel": "आवेदित",
+  "incomingRequestsLabel": "आने वाले अनुरोध",
+  "activeJobsLabel": "सक्रिय काम",
+  "viewDetailsButton": "विवरण देखें",
+  "interestedButton": "रुचि",
+  "applyButton": "आवेदन",
+  "acceptButton": "स्वीकार",
+  "rejectButton": "अस्वीकार",
+  "scheduleButton": "शेड्यूल",
+  "markInProgressButton": "प्रगति में",
+  "markCompletedButton": "पूर्ण",
+  "addServiceButton": "सेवा जोड़ें",
+  "addLocationButton": "स्थान जोड़ें",
+  "addWorkButton": "काम जोड़ें",
+  "editButton": "एडिट",
+  "activateButton": "सक्रिय",
+  "deactivateButton": "निष्क्रिय",
+  "primaryLocationLabel": "प्राथमिक",
+  "onlineStatus": "ऑनलाइन",
+  "offlineStatus": "ऑफलाइन",
+  "technicianChatTitle": "टेक्निशियन चैट",
+  "companyDashboardTitle": "कंपनी डैशबोर्ड",
+  "companyRequirementsTitle": "बिज़नेस अनुरोध",
+  "companyJobsTitle": "कंपनी काम",
+  "companyServicesTitle": "कंपनी सेवाएं",
+  "companyLocationsTitle": "कंपनी स्थान",
+  "companyPortfolioTitle": "कंपनी पोर्टफोलियो",
+  "companyProfileTitle": "कंपनी प्रोफ़ाइल",
+  "corporateProfileTitle": "कॉर्पोरेट प्रोफ़ाइल",
+  "companyTeamTitle": "टीम ओवरव्यू",
+  "activeJobsLabel2": "सक्रिय काम",
+  "newRequirementsLabel2": "नए अनुरोध",
+  "pendingRequestsLabel2": "लंबित अनुरोध",
+  "completedJobsLabel2": "पूर्ण काम",
+  "teamSizeLabel": "टीम साइज़",
+  "activeTechniciansLabel": "सक्रिय टेक्निशियन",
+  "assignedWorkLabel": "असाइन काम",
+  "recentActivityTitle": "हाल की गतिविधि",
+  "manageServicesButton": "सेवाएं मैनेज",
+  "manageLocationsButton": "स्थान मैनेज",
+  "addWorkButton2": "काम जोड़ें",
+  "viewRequirementsButton": "अनुरोध देखें",
+  "manageTeamButton": "टीम मैनेज",
+  "businessRequestsTitle": "बिज़नेस अनुरोध",
+  "legalSectionTitle": "कानूनी",
+  "supportSectionTitle": "सपोर्ट",
+  "aboutSectionTitle": "ऐप के बारे में",
+  "privacyPolicyTitle": "प्राइवेसी पॉलिसी",
+  "termsTitle2": "नियम और शर्तें",
+  "refundTitle": "रिफंड और रद्दीकरण नीति",
+  "paymentTitle": "भुगतान नीति",
+  "disclaimerTitle": "अस्वीकरण",
+  "serviceTermsTitle": "सेवा शर्तें और नीति",
+  "userConductTitle": "उपयोगकर्ता आचरण / सामुदायिक दिशानिर्देश",
+  "technicianGuidelinesTitle": "तकनीशियन और सेवा प्रदाता दिशानिर्देश",
+  "safetyTitle": "सुरक्षा दिशानिर्देश",
+  "accountDeletionTitle": "खाता हटाने और डेटा हटाने की नीति",
+  "aboutTitle2": "सबसुधरेगा के बारे में",
+  "contactTitle": "संपर्क करें",
+  "helpTitle": "मदद और सपोर्ट",
+  "grievanceTitle": "शिकायत और शिकायत सहायता",
+  "reportUserTitle": "उपयोगकर्ता की रिपोर्ट करें",
+  "appInfoTitle": "ऐप की जानकारी",
+  "licensesTitle": "ओपन सोर्स लाइसेंस",
+  "privacyPolicyBody": "Privacy Policy\n\nThis page provides general information about Sabsudhrega and its services. Sabsudhrega is a platform that connects customers with individual technicians and service provider companies.\n\nInformation may be provided by users when they create accounts, browse services, submit requirements, communicate with professionals, upload profile or work portfolio images, and use available features.\n\nSabsudhrega does not claim that all backend features are currently live. Some features may be introduced or improved over time.\n\nFor questions or support, contact:\nPhone: 7987497838\nEmail: teetaskindia@gmail.com\n\nThis content is a static informational draft and is not legal advice.",
+  "termsBody2": "Terms & Conditions\n\nThis page provides general information about Sabsudhrega and its services. Sabsudhrega is a platform that connects customers with individual technicians and service provider companies.\n\nInformation may be provided by users when they create accounts, browse services, submit requirements, communicate with professionals, upload profile or work portfolio images, and use available features.\n\nSabsudhrega does not claim that all backend features are currently live. Some features may be introduced or improved over time.\n\nFor questions or support, contact:\nPhone: 7987497838\nEmail: teetaskindia@gmail.com\n\nThis content is a static informational draft and is not legal advice.",
+  "refundBody": "Refund & Cancellation Policy\n\nThis page provides general information about Sabsudhrega and its services. Sabsudhrega is a platform that connects customers with individual technicians and service provider companies.\n\nInformation may be provided by users when they create accounts, browse services, submit requirements, communicate with professionals, upload profile or work portfolio images, and use available features.\n\nSabsudhrega does not claim that all backend features are currently live. Some features may be introduced or improved over time.\n\nFor questions or support, contact:\nPhone: 7987497838\nEmail: teetaskindia@gmail.com\n\nThis content is a static informational draft and is not legal advice.",
+  "paymentBody": "Payment Policy\n\nThis page provides general information about Sabsudhrega and its services. Sabsudhrega is a platform that connects customers with individual technicians and service provider companies.\n\nInformation may be provided by users when they create accounts, browse services, submit requirements, communicate with professionals, upload profile or work portfolio images, and use available features.\n\nSabsudhrega does not claim that all backend features are currently live. Some features may be introduced or improved over time.\n\nFor questions or support, contact:\nPhone: 7987497838\nEmail: teetaskindia@gmail.com\n\nThis content is a static informational draft and is not legal advice.",
+  "disclaimerBody": "Disclaimer\n\nThis page provides general information about Sabsudhrega and its services. Sabsudhrega is a platform that connects customers with individual technicians and service provider companies.\n\nInformation may be provided by users when they create accounts, browse services, submit requirements, communicate with professionals, upload profile or work portfolio images, and use available features.\n\nSabsudhrega does not claim that all backend features are currently live. Some features may be introduced or improved over time.\n\nFor questions or support, contact:\nPhone: 7987497838\nEmail: teetaskindia@gmail.com\n\nThis content is a static informational draft and is not legal advice.",
+  "serviceTermsBody": "Service Terms & Policy\n\nThis page provides general information about Sabsudhrega and its services. Sabsudhrega is a platform that connects customers with individual technicians and service provider companies.\n\nInformation may be provided by users when they create accounts, browse services, submit requirements, communicate with professionals, upload profile or work portfolio images, and use available features.\n\nSabsudhrega does not claim that all backend features are currently live. Some features may be introduced or improved over time.\n\nFor questions or support, contact:\nPhone: 7987497838\nEmail: teetaskindia@gmail.com\n\nThis content is a static informational draft and is not legal advice.",
+  "userConductBody": "User Conduct / Community Guidelines\n\nThis page provides general information about Sabsudhrega and its services. Sabsudhrega is a platform that connects customers with individual technicians and service provider companies.\n\nInformation may be provided by users when they create accounts, browse services, submit requirements, communicate with professionals, upload profile or work portfolio images, and use available features.\n\nSabsudhrega does not claim that all backend features are currently live. Some features may be introduced or improved over time.\n\nFor questions or support, contact:\nPhone: 7987497838\nEmail: teetaskindia@gmail.com\n\nThis content is a static informational draft and is not legal advice.",
+  "technicianGuidelinesBody": "Technician & Service Provider Guidelines\n\nThis page provides general information about Sabsudhrega and its services. Sabsudhrega is a platform that connects customers with individual technicians and service provider companies.\n\nInformation may be provided by users when they create accounts, browse services, submit requirements, communicate with professionals, upload profile or work portfolio images, and use available features.\n\nSabsudhrega does not claim that all backend features are currently live. Some features may be introduced or improved over time.\n\nFor questions or support, contact:\nPhone: 7987497838\nEmail: teetaskindia@gmail.com\n\nThis content is a static informational draft and is not legal advice.",
+  "safetyBody": "Safety Guidelines\n\nThis page provides general information about Sabsudhrega and its services. Sabsudhrega is a platform that connects customers with individual technicians and service provider companies.\n\nInformation may be provided by users when they create accounts, browse services, submit requirements, communicate with professionals, upload profile or work portfolio images, and use available features.\n\nSabsudhrega does not claim that all backend features are currently live. Some features may be introduced or improved over time.\n\nFor questions or support, contact:\nPhone: 7987497838\nEmail: teetaskindia@gmail.com\n\nThis content is a static informational draft and is not legal advice.",
+  "accountDeletionBody": "Account Deletion & Data Deletion Policy\n\nThis page provides general information about Sabsudhrega and its services. Sabsudhrega is a platform that connects customers with individual technicians and service provider companies.\n\nInformation may be provided by users when they create accounts, browse services, submit requirements, communicate with professionals, upload profile or work portfolio images, and use available features.\n\nSabsudhrega does not claim that all backend features are currently live. Some features may be introduced or improved over time.\n\nFor questions or support, contact:\nPhone: 7987497838\nEmail: teetaskindia@gmail.com\n\nThis content is a static informational draft and is not legal advice.",
+  "aboutBody2": "About Sabsudhrega\n\nThis page provides general information about Sabsudhrega and its services. Sabsudhrega is a platform that connects customers with individual technicians and service provider companies.\n\nInformation may be provided by users when they create accounts, browse services, submit requirements, communicate with professionals, upload profile or work portfolio images, and use available features.\n\nSabsudhrega does not claim that all backend features are currently live. Some features may be introduced or improved over time.\n\nFor questions or support, contact:\nPhone: 7987497838\nEmail: teetaskindia@gmail.com\n\nThis content is a static informational draft and is not legal advice.",
+  "contactBody": "Contact Us\n\nThis page provides general information about Sabsudhrega and its services. Sabsudhrega is a platform that connects customers with individual technicians and service provider companies.\n\nInformation may be provided by users when they create accounts, browse services, submit requirements, communicate with professionals, upload profile or work portfolio images, and use available features.\n\nSabsudhrega does not claim that all backend features are currently live. Some features may be introduced or improved over time.\n\nFor questions or support, contact:\nPhone: 7987497838\nEmail: teetaskindia@gmail.com\n\nThis content is a static informational draft and is not legal advice.",
+  "helpBody": "Help & Support\n\nThis page provides general information about Sabsudhrega and its services. Sabsudhrega is a platform that connects customers with individual technicians and service provider companies.\n\nInformation may be provided by users when they create accounts, browse services, submit requirements, communicate with professionals, upload profile or work portfolio images, and use available features.\n\nSabsudhrega does not claim that all backend features are currently live. Some features may be introduced or improved over time.\n\nFor questions or support, contact:\nPhone: 7987497838\nEmail: teetaskindia@gmail.com\n\nThis content is a static informational draft and is not legal advice.",
+  "grievanceBody": "Grievance & Complaint Support\n\nThis page provides general information about Sabsudhrega and its services. Sabsudhrega is a platform that connects customers with individual technicians and service provider companies.\n\nInformation may be provided by users when they create accounts, browse services, submit requirements, communicate with professionals, upload profile or work portfolio images, and use available features.\n\nSabsudhrega does not claim that all backend features are currently live. Some features may be introduced or improved over time.\n\nFor questions or support, contact:\nPhone: 7987497838\nEmail: teetaskindia@gmail.com\n\nThis content is a static informational draft and is not legal advice.",
+  "reportUserBody": "Report a User\n\nThis page provides general information about Sabsudhrega and its services. Sabsudhrega is a platform that connects customers with individual technicians and service provider companies.\n\nInformation may be provided by users when they create accounts, browse services, submit requirements, communicate with professionals, upload profile or work portfolio images, and use available features.\n\nSabsudhrega does not claim that all backend features are currently live. Some features may be introduced or improved over time.\n\nFor questions or support, contact:\nPhone: 7987497838\nEmail: teetaskindia@gmail.com\n\nThis content is a static informational draft and is not legal advice.",
+  "appInfoBody": "App Information\n\nThis page provides general information about Sabsudhrega and its services. Sabsudhrega is a platform that connects customers with individual technicians and service provider companies.\n\nInformation may be provided by users when they create accounts, browse services, submit requirements, communicate with professionals, upload profile or work portfolio images, and use available features.\n\nSabsudhrega does not claim that all backend features are currently live. Some features may be introduced or improved over time.\n\nFor questions or support, contact:\nPhone: 7987497838\nEmail: teetaskindia@gmail.com\n\nThis content is a static informational draft and is not legal advice.",
+  "licensesBody": "Open Source Licenses\n\nThis page provides general information about Sabsudhrega and its services. Sabsudhrega is a platform that connects customers with individual technicians and service provider companies.\n\nInformation may be provided by users when they create accounts, browse services, submit requirements, communicate with professionals, upload profile or work portfolio images, and use available features.\n\nSabsudhrega does not claim that all backend features are currently live. Some features may be introduced or improved over time.\n\nFor questions or support, contact:\nPhone: 7987497838\nEmail: teetaskindia@gmail.com\n\nThis content is a static informational draft and is not legal advice.",
+  "faqQ1": "How do I find a technician?",
+  "faqA1": "Use Explore or Home categories, search services, and open professional profiles.",
+  "faqQ2": "How can I request a service?",
+  "faqA2": "Open a professional profile or service details and use Request Service. Login is required.",
+  "faqQ3": "Can I browse without creating an account?",
+  "faqA3": "Yes, guests can browse Home, Explore, services, profiles and work showcase.",
+  "faqQ4": "How do I contact a professional?",
+  "faqA4": "Use the Contact/Chat option after logging in.",
+  "faqQ5": "How can I cancel a request?",
+  "faqA5": "Open My Requests and use Cancel Request where permitted.",
+  "faqQ6": "How can I report an issue?",
+  "faqA6": "Use Report a User or Grievance & Complaint Support.",
+  "faqQ7": "How do technicians register?",
+  "faqA7": "Use service professional registration from the welcome screen.",
+  "faqQ8": "How can a company register?",
+  "faqA8": "Use service professional registration and choose company account.",
+  "faqQ9": "How can I manage my profile?",
+  "faqA9": "Open Profile and edit your details, addresses and settings.",
+  "faqQ10": "How do I delete my account?",
+  "faqA10": "Use Account Deletion & Data Deletion Policy or contact support.",
+  "complaintTypeLabel": "शिकायत प्रकार",
+  "complaintSubjectLabel": "विषय",
+  "complaintDescriptionLabel": "विवरण",
+  "complaintReferenceLabel": "संदर्भ/अनुरोध ID (वैकल्पिक)",
+  "submitComplaintButton": "शिकायत भेजें",
+  "complaintNotConnectedMessage": "शिकायत सबमिशन अभी बैकएंड से जुड़ा नहीं है। कृपया सपोर्ट से संपर्क करें।",
+  "contactSupportButton": "सपोर्ट से संपर्क",
+  "legalSupportTitle": "लीगल और सपोर्ट",
+  "corporateDashboardTitle": "कॉर्पोरेट डैशबोर्ड",
+  "amcOverviewTitle": "AMC ओवरव्यू",
+  "activeAmcLabel": "सक्रिय AMC",
+  "upcomingExpiryLabel": "जल्द समाप्ति",
+  "openTicketsLabel": "खुले टिकट",
+  "completedServicesLabel": "पूर्ण सेवाएं",
+  "amcContractsTitle": "AMC अनुबंध",
+  "equipmentTitle": "उपकरण / एसेट",
+  "serviceRequestsTitle": "सेवा अनुरोध",
+  "maintenanceProvidersTitle": "मेंटेनेंस प्रोवाइडर",
+  "branchesTitle": "ब्रांच और स्थान",
+  "serviceHistoryTitle": "सेवा इतिहास",
+  "billingTitle": "बिलिंग और इनवॉइस",
+  "raiseRequestTitle": "मेंटेनेंस अनुरोध",
+  "contractDetailsTitle": "अनुबंध विवरण",
+  "ticketDetailsTitle": "टिकट विवरण",
+  "equipmentDetailsTitle": "उपकरण विवरण",
+  "invoiceDetailsTitle": "इनवॉइस विवरण",
+  "invitationsTitle": "आमंत्रण",
+  "acceptInvitationButton": "स्वीकार",
+  "rejectInvitationButton": "अस्वीकार",
+  "raiseServiceRequestButton": "सेवा अनुरोध",
+  "viewAmcButton": "AMC देखें",
+  "myEquipmentButton": "मेरे उपकरण",
+  "serviceHistoryButton": "सेवा इतिहास",
+  "contactProviderButton": "प्रोवाइडर संपर्क",
+  "viewInvoicesButton": "इनवॉइस देखें",
+  "profileAccountSection": "खाता",
+  "profilePreferencesSection": "प्राथमिकताएं",
+  "profileSupportSection": "सहायता",
+  "profileSecuritySection": "सुरक्षा",
+  "profileBusinessSection": "व्यवसाय",
+  "profileProfessionalSection": "पेशेवर",
+  "profileOrganizationSection": "संगठन",
+  "profileVerificationPending": "सत्यापन लंबित",
+  "profileVerified": "सत्यापित खाता",
+  "editProfileButton2": "प्रोफ़ाइल एडिट करें",
+  "addressesTitle": "मेरे पते",
+  "bookingHistoryTitle": "बुकिंग इतिहास",
+  "privacySecurityTitle": "प्राइवेसी और सुरक्षा",
+  "aboutUsTitle": "सबसुधरेगा के बारे में",
+  "deleteAccountTitle": "खाता हटाएं",
+  "skillsCategoriesTitle": "कौशल और सेवा श्रेणियां",
+  "workExperienceTitle": "कार्य अनुभव",
+  "serviceAreasTitle": "सेवा क्षेत्र",
+  "documentsKycTitle": "दस्तावेज़ और KYC",
+  "availabilityTitle": "उपलब्धता सेटिंग्स",
+  "workPreferencesTitle": "कार्य प्राथमिकताएं",
+  "earningsPayoutTitle": "कमाई और भुगतान",
+  "bankAccountTitle": "बैंक खाता विवरण",
+  "ratingsReviewsTitle": "रेटिंग और समीक्षाएं",
+  "businessDetailsTitle": "व्यवसाय विवरण",
+  "contactInformationTitle": "संपर्क जानकारी",
+  "registeredAddressTitle": "पंजीकृत पता",
+  "registrationDetailsTitle": "GST / पंजीकरण विवरण",
+  "branchManagementTitle": "ब्रांच प्रबंधन",
+  "teamMembersTitle": "टीम सदस्य",
+  "serviceCategoriesTitle": "सेवा श्रेणियां",
+  "operatingLocationsTitle": "कार्य क्षेत्र",
+  "businessDocumentsTitle": "व्यवसाय दस्तावेज़",
+  "paymentBillingTitle": "भुगतान और बिलिंग विवरण",
+  "organizationDetailsTitle": "संगठन विवरण",
+  "authorizedContactTitle": "अधिकृत संपर्क व्यक्ति",
+  "employeeManagementTitle": "कर्मचारी / उपयोगकर्ता प्रबंधन",
+  "rolesPermissionsTitle": "भूमिकाएं और अनुमतियां",
+  "contractsTitle": "AMC / सेवा अनुबंध",
+  "billingInformationTitle": "बिलिंग जानकारी",
+  "invoicesPaymentsTitle": "इनवॉइस और भुगतान",
+  "notificationPreferencesTitle": "सूचना प्राथमिकताएं",
+  "securitySettingsTitle": "सुरक्षा सेटिंग्स",
+  "backendDependencyTitle": "बैकएंड कनेक्शन आवश्यक है",
+  "backendDependencyMessage": "यह खाता सुविधा प्रोफ़ाइल सेवा कनेक्ट होने पर उपलब्ध होगी। कोई बदलाव नहीं किया गया।",
+  "profileNameLabel": "नाम",
+  "profileMobileReadOnlyMessage": "मोबाइल नंबर डेमो पहचान से जुड़ा है।",
+  "profileDetailsInvalidMessage": "नाम और सही ईमेल पता दर्ज करें।",
+  "saveProfileButton": "प्रोफ़ाइल सेव करें",
+  "profileAddressLabel": "पता",
+  "profileCityLabel": "शहर",
+  "profileServiceCategoryLabel": "मुख्य सेवा श्रेणी",
+  "profileServiceAreasLabel": "सेवा क्षेत्र",
+  "profileExperienceLabel": "अनुभव",
+  "profileBusinessTypeLabel": "व्यवसाय प्रकार",
+  "profileWebsiteLabel": "वेबसाइट",
+  "profileIndustryLabel": "उद्योग",
+  "profileAuthorizedContactLabel": "अधिकृत संपर्क",
+  "profileAddressesLabel": "सहेजे गए पते",
+  "profileListHint": "हर आइटम नई लाइन में जोड़ें",
+  "profilePortfolioLabel": "पोर्टफोलियो आइटम",
+  "profileDocumentsLabel": "डेमो दस्तावेज़",
+  "profileEmailNotificationsLabel": "ईमेल नोटिफिकेशन",
+  "profilePushNotificationsLabel": "पुश नोटिफिकेशन",
+  "oneTimeServiceTitle": "वन-टाइम सेवा अनुरोध",
+  "serviceLabel": "सेवा",
+  "branchLabel": "कॉर्पोरेट ब्रांच",
+  "requirementsLabel": "आवश्यकताएं",
+  "requirementsHint": "समस्या, उपकरण और एक्सेस निर्देश लिखें",
+  "requirementsValidationMessage": "कम से कम 10 अक्षरों में आवश्यकता लिखें।",
+  "preferredDateLabel": "पसंदीदा तारीख",
+  "preferredTimeLabel": "पसंदीदा समय",
+  "attachmentsLabel": "अटैचमेंट",
+  "attachmentsHint": "डेमो: हर फाइल का नाम नई लाइन में जोड़ें",
+  "reviewRequestButton": "अनुरोध देखें",
+  "saveRequestDraftButton": "ड्राफ्ट सेव करें",
+  "serviceDraftSavedMessage": "सेवा अनुरोध का ड्राफ्ट स्थानीय रूप से सेव हुआ।",
+  "reviewRequestTitle": "सेवा अनुरोध की समीक्षा",
+  "submitServiceRequestButton": "डेमो अनुरोध सबमिट करें",
+  "editRequestButton": "अनुरोध एडिट करें",
+  "requestConfirmationTitle": "अनुरोध सबमिट हुआ",
+  "serviceRequestSubmittedMessage": "डेमो अनुरोध स्थानीय रूप से सबमिट हुआ। किसी प्रोवाइडर से संपर्क नहीं किया गया।",
+  "requestIdLabel": "अनुरोध आईडी",
+  "myServiceRequestsTitle": "मेरे सेवा अनुरोध",
+  "noServiceRequestsMessage": "अभी कोई वन-टाइम सेवा अनुरोध नहीं है।",
+  "requestDetailsTitle": "सेवा अनुरोध विवरण",
+  "statusLabel": "स्थिति",
+  "demoContactUnavailableMessage": "इस डिवाइस पर डेमो संपर्क उपलब्ध नहीं है।",
+  "demoContactOptionsTitle": "डेमो संपर्क विकल्प",
+  "callButton": "कॉल",
+  "whatsappButton": "व्हाट्सऐप",
+  "emailButton": "ईमेल",
+  "inAppEnquiryButton": "ऐप में पूछताछ",
+  "providerSearchHint": "प्रोवाइडर खोजें",
+  "noProvidersFoundMessage": "इस खोज से कोई प्रोवाइडर नहीं मिला।",
+  "providerVerified": "सत्यापित प्रोवाइडर",
+  "providerPending": "सत्यापन लंबित",
+  "providerCoverageTitle": "कवरेज",
+  "requestAmcQuoteButton": "AMC कोटेशन मांगें",
+  "amcEnquiryNextStepMessage": "AMC पूछताछ फॉर्म अगला स्थानीय वर्कफ़्लो है।",
+  "amcEnquiryTitle": "AMC पूछताछ",
+  "equipmentLabel": "उपकरण",
+  "amcNotesLabel": "नोट्स (वैकल्पिक)",
+  "amcEquipmentRequired": "कवरेज वाले उपकरण का नाम दर्ज करें।",
+  "submitAmcEnquiryButton": "AMC पूछताछ सबमिट करें",
+  "amcEnquirySubmittedMessage": "AMC पूछताछ स्थानीय रूप से सबमिट हुई। किसी प्रोवाइडर से संपर्क नहीं किया गया।",
+  "doneButton": "पूरा हुआ",
+  "amcDraftSavedMessage": "AMC पूछताछ का ड्राफ्ट स्थानीय रूप से सेव हुआ।",
+  "amcBranchLabel": "ब्रांच",
+  "amcFrequencyLabel": "विज़िट की आवृत्ति",
+  "reviewAmcButton": "पूछताछ देखें",
+  "saveAmcDraftButton": "ड्राफ्ट सेव करें",
+  "reviewAmcTitle": "AMC पूछताछ की समीक्षा",
+  "providerLabel": "प्रोवाइडर",
+  "notProvidedLabel": "उपलब्ध नहीं",
+  "editAmcButton": "पूछताछ एडिट करें",
+  "enquiryIdLabel": "पूछताछ आईडी",
+  "myAmcEnquiriesTitle": "मेरी AMC पूछताछ",
+  "noAmcEnquiriesMessage": "अभी कोई AMC पूछताछ नहीं है।",
+  "enquiryDetailsTitle": "पूछताछ विवरण",
+  "amcStatusLabel": "स्थिति",
+  "amcStatusTrackingTitle": "स्थिति ट्रैकिंग",
+  "simulateNextStatusButton": "अगली स्थिति सिमुलेट करें",
+  "amcStatusDraft": "ड्राफ्ट",
+  "amcStatusSubmitted": "सबमिट हुआ",
+  "amcStatusUnderReview": "समीक्षा में",
+  "amcStatusQuoted": "कोटेशन मिला",
+  "amcStatusAccepted": "स्वीकृत",
+  "deleteAccountConfirmTitle": "खाता हटाएं?",
+  "deleteAccountConfirmMessage": "इस कार्रवाई के लिए बैकएंड पुष्टि आवश्यक है। आपका खाता हटाया नहीं गया है।",
+  "cancelButton": "रद्द करें",
+  "confirmButton": "पुष्टि करें",
+  "cookiePolicyTitle": "कुकी नीति",
+  "helpCenterTitle": "सहायता केंद्र",
+  "faqsTitle": "अक्सर पूछे जाने वाले प्रश्न",
+  "contactSupportTitle": "सपोर्ट से संपर्क करें",
+  "reportProblemTitle": "समस्या रिपोर्ट करें",
+  "workReportsTitle": "कार्य रिपोर्ट",
+  "receiptsTitle": "भुगतान रसीदें",
+  "documentsTitle": "दस्तावेज़",
+  "searchRecordsHint": "डेमो रिकॉर्ड खोजें",
+  "filterStatusLabel": "स्थिति से फ़िल्टर करें",
+  "allStatusesLabel": "सभी स्थितियाँ",
+  "noMatchingRecordsMessage": "कोई मिलान वाला डेमो रिकॉर्ड नहीं मिला",
+  "previewPdfButton": "PDF देखें",
+  "sharePdfButton": "डेमो PDF साझा करें",
+  "demoRecordNotice": "काल्पनिक डेमो रिकॉर्ड। कोई बाहरी प्रक्रिया नहीं हुई है।",
+  "workOrderLabel": "कार्य आदेश",
+  "technicianLabel": "तकनीशियन",
+  "customerLabel": "ग्राहक",
+  "completionLabel": "पूरा होने का समय",
+  "paymentReceiptLabel": "भुगतान रसीद",
+  "invoiceLabel": "इनवॉइस",
+  "amountLabel": "राशि",
+  "paidOnLabel": "भुगतान तिथि",
+  "methodLabel": "भुगतान माध्यम",
+  "documentVersionLabel": "दस्तावेज़ संस्करण",
+  "fileNameLabel": "फ़ाइल नाम",
+  "createdAtLabel": "बनाया गया",
+  "gstSettingsTitle": "GST सेटिंग्स",
+  "businessLegalNameLabel": "व्यवसाय का कानूनी नाम",
+  "gstRegisteredLabel": "GST पंजीकृत है",
+  "gstinDemoIdentifierLabel": "GSTIN / डेमो पहचान",
+  "supplierStateCodeLabel": "आपूर्तिकर्ता राज्य कोड",
+  "saveGstSettingsButton": "GST सेटिंग्स सहेजें",
+  "gstSettingsSavedMessage": "GST सेटिंग्स डेमो डेटा के रूप में स्थानीय रूप से सहेजी गईं।",
+  "invoicePreviewTitle": "इनवॉइस पूर्वावलोकन",
+  "paymentDetailsTitle": "भुगतान विवरण",
+  "recordStatusLabel": "रिकॉर्ड स्थिति"
+  ,"invoicesTitle": "इनवॉइस"
+  ,"paymentsTitle": "भुगतान"
+  ,"amcCoveredServicesLabel": "शामिल सेवाएं"
+  ,"relatedInvoiceLabel": "संबंधित इनवॉइस"
+  ,"demoBillingNotice": "काल्पनिक डेमो बिलिंग रिकॉर्ड। कोई भुगतान संसाधित नहीं हुआ।"
+  ,"problemLabel": "समस्या"
+  ,"workPerformedLabel": "किया गया कार्य"
+  ,"versionLabel": "संस्करण"
+  ,"invoiceNumberLabel": "इनवॉइस नंबर"
+  ,"supplierLabel": "आपूर्तिकर्ता"
+  ,"recipientLabel": "प्राप्तकर्ता"
+  ,"invoiceDateLabel": "इनवॉइस तिथि"
+  ,"placeOfSupplyLabel": "आपूर्ति का स्थान"
+  ,"descriptionLabel": "विवरण"
+  ,"taxableValueLabel": "कर योग्य राशि"
+  ,"cgstLabel": "CGST"
+  ,"sgstLabel": "SGST"
+  ,"igstLabel": "IGST"
+  ,"totalLabel": "कुल"
+  ,"contractNumberLabel": "अनुबंध नंबर"
+  ,"providerLabel": "प्रोवाइडर"
+  ,"clientLabel": "क्लाइंट"
+  ,"effectivePeriodLabel": "प्रभावी अवधि"
+  ,"closeButton": "बंद करें"
+  ,"gstDemoNotice": "GSTIN और पंजीकरण विवरण काल्पनिक हैं और सत्यापित नहीं किए गए हैं।"
+  ,"maharashtraStateOption": "27 - महाराष्ट्र"
+   ,"karnatakaStateOption": "29 - कर्नाटक"
+   ,"companyWorkforceTitle": "कार्यबल प्रबंधन"
+   ,"workforceOverviewTitle": "अवलोकन"
+   ,"workforceTeamTitle": "टीम"
+   ,"workforceWorkOrdersTitle": "कार्य आदेश"
+    ,"workforceAttendanceTitle": "उपस्थिति"
+    ,"workforcePerformanceTitle": "प्रदर्शन"
+    ,"companySettingsTitle": "कंपनी सेटिंग्स"
+    ,"companyLocalSettingsTitle": "खाते के लिए स्थानीय सेटिंग्स"
+    ,"companyLocalSettingsNotice": "ये प्राथमिकताएँ इस कंपनी डेमो खाते पर लागू होती हैं। डिलीवरी और अधिकार backend की जिम्मेदारी हैं।"
+    ,"companyLanguageLabel": "भाषा"
+    ,"companyEmailNotificationsLabel": "ईमेल सूचनाएँ"
+    ,"companyInAppUpdatesLabel": "ऐप के अंदर अपडेट"
+    ,"companySmsNotificationsLabel": "SMS सूचनाएँ"
+    ,"companySecurityTitle": "सुरक्षा और पहुँच"
+    ,"companySecurityNotice": "वास्तविक पहचान, भूमिका अधिकार, सेशन और खाता हटाना backend सहायता पर निर्भर हैं।"
+    ,"companyWorkspaceTitle": "कंपनी कार्यक्षेत्र"
+    ,"companyWorkspaceLoadError": "कंपनी कार्यक्षेत्र लोड नहीं हो सका।"
+    ,"companyWorkspaceCrmLeads": "सीआरएम और लीड"
+    ,"companyWorkspaceServicesBranches": "सेवाएँ और शाखाएँ"
+    ,"companyWorkspaceFinance": "वित्त"
+    ,"companyWorkspaceAmcMaintenance": "एएमसी और रखरखाव"
+    ,"companyWorkspaceReports": "रिपोर्ट"
+    ,"companyPortfolioReviews": "पोर्टफोलियो और समीक्षाएँ"
+    ,"companySupportComplaints": "सहायता और शिकायतें"
+    ,"companyAddRecord": "रिकॉर्ड जोड़ें"
+    ,"companyAddRecordTitle": "कंपनी रिकॉर्ड जोड़ें"
+    ,"companyNameTitleLabel": "नाम / शीर्षक"
+    ,"companySummaryLabel": "सारांश"
+    ,"companyDetailsLabel": "विवरण"
+    ,"companyRecordTypeLabel": "रिकॉर्ड प्रकार"
+    ,"companyCancel": "रद्द करें"
+    ,"companySave": "सहेजें"
+    ,"companyCreatedLocally": "स्थानीय रूप से बनाया गया"
+    ,"companyFollowUpRequired": "फॉलो-अप आवश्यक है"
+    ,"companyRecordsLabel": "रिकॉर्ड"
+    ,"companyActiveLabel": "सक्रिय"
+    ,"companyQuoteLabel": "कोटेशन"
+    ,"companyNoRecords": "अभी कोई रिकॉर्ड नहीं है। शुरू करने के लिए स्थानीय डेमो रिकॉर्ड जोड़ें।"
+    ,"companyAdvanceStatus": "स्थिति आगे बढ़ाएँ"
+    ,"companyToggleActive": "सक्रिय स्थिति बदलें"
+    ,"companyOpenDetailNote": "विवरण नोट खोलें"
+    ,"companyStatusLabel": "स्थिति"
+    ,"companyBranchLabel": "शाखा"
+    ,"companyClose": "बंद करें"
+    ,"companyMarketplaceTitle": "मार्केटप्लेस संचालन"
+    ,"companyLeadOffers": "लीड ऑफर"
+    ,"companyAcceptedJobs": "स्वीकृत काम"
+    ,"companyHistory": "इतिहास"
+    ,"companyNoEligibleOffers": "कोई योग्य कंपनी ऑफर नहीं है। नए ऑफर क्रमिक और सहमति-आधारित रहेंगे।"
+    ,"companyNoAcceptedJobs": "अभी कोई स्वीकृत कंपनी काम नहीं है।"
+    ,"companyNoHandledOffers": "अस्वीकृत, समाप्त या संभाले गए कंपनी ऑफर अभी नहीं हैं।"
+    ,"companyRetryMarketplace": "मार्केटप्लेस फिर आज़माएँ"
+    ,"companyDecline": "अस्वीकार करें"
+    ,"companyAcceptOffer": "ऑफर स्वीकार करें"
+    ,"companyConsentLabel": "सहमति"
+    ,"companyAuthorizedChannels": "अनुमत चैनल उपलब्ध हैं"
+    ,"companyContactScoped": "संपर्क सीमित है"
+    ,"companySendToDispatch": "कंपनी डिस्पैच को भेजें"
+    ,"companyCrmLeadLabel": "सीआरएम लीड"
+    ,"subscriptionLabel": "सदस्यता"
+    ,"portfolioLabel": "पोर्टफोलियो"
+    ,"quoteLabel": "कोटेशन"
+    ,"expenseLabel": "खर्च"
+    ,"amcContractLabel": "एएमसी अनुबंध"
+    ,"reportLabel": "रिपोर्ट"
+    ,"notificationLabel": "सूचना"
+    ,"companyAddProject": "प्रोजेक्ट जोड़ें"
+    ,"companyRetryPortfolio": "पोर्टफोलियो फिर आज़माएँ"
+    ,"companyPublicationBoundaryTitle": "समीक्षा और प्रकाशन सीमा"
+    ,"companyPublicationBoundaryNotice": "Backend मीडिया और समीक्षा मॉडरेशन उपलब्ध होने तक प्रकाशित काम केवल उदाहरण है।"
+    ,"companyNoProjects": "अभी कोई प्रोजेक्ट नहीं है। शुरू करने के लिए ड्राफ्ट जोड़ें।"
+    ,"companyPortfolioSubmitted": "पोर्टफोलियो भेज दिया गया"
+    ,"companyProjectPendingReview": "प्रोजेक्ट स्थानीय समीक्षा के लिए लंबित है।"
+    ,"companyProjectDetails": "प्रोजेक्ट विवरण"
+    ,"companyEditProject": "प्रोजेक्ट संपादित करें"
+    ,"companySubmitForReview": "समीक्षा के लिए भेजें"
+    ,"companyDelete": "हटाएँ"
+    ,"companyReviewNote": "समीक्षा नोट"
+    ,"companyMediaMetadata": "मीडिया मेटाडेटा"
+    ,"companyBefore": "पहले"
+    ,"companyAfter": "बाद में"
+    ,"companyNewProject": "नया पोर्टफोलियो प्रोजेक्ट"
+    ,"companyEditPortfolioProject": "पोर्टफोलियो प्रोजेक्ट संपादित करें"
+    ,"companyProjectTitle": "प्रोजेक्ट शीर्षक"
+    ,"companyLocationLabel": "स्थान"
+    ,"companyDescriptionLabel": "विवरण"
+    ,"companyStatusLabel2": "स्थिति"
+    ,"companyAddBefore": "पहले की तस्वीर जोड़ें"
+    ,"companyAddAfter": "बाद की तस्वीर जोड़ें"
+    ,"companyMediaMetadataNotice": "स्थानीय मीडिया मेटाडेटा रिकॉर्ड; फाइलें अपलोड नहीं की गई हैं।"
+    ,"companyServiceProject": "सेवा प्रोजेक्ट"
+    ,"companyNotSpecified": "निर्दिष्ट नहीं"
+    ,"companyNewTicket": "नया टिकट"
+    ,"companyRetrySupport": "सहायता फिर आज़माएँ"
+    ,"companyLocalSupportHistory": "स्थानीय सहायता इतिहास"
+    ,"companyNoSupportTickets": "अभी कोई सहायता टिकट नहीं है।"
+    ,"companyCreateSupportTicket": "सहायता टिकट बनाएँ"
+    ,"companyGeneral": "सामान्य"
+    ,"companyComplaint": "शिकायत"
+    ,"companyAccount": "खाता"
+    ,"companyPortfolioReview": "पोर्टफोलियो समीक्षा"
+    ,"companyCategory": "श्रेणी"
+    ,"companySubject": "विषय"
+    ,"companyChooseAttachment": "अटैचमेंट मेटाडेटा चुनें"
+    ,"companyDetails": "विवरण"
+    ,"companyAttachmentName": "अटैचमेंट नाम (केवल मेटाडेटा)"
+    ,"companyCreate": "बनाएँ"
+    ,"companyTicketSaved": "सहायता टिकट सहेजा गया"
+    ,"companyNoLocalReplies": "अभी कोई स्थानीय उत्तर नहीं है।"
+    ,"companyAddLocalMessage": "स्थानीय संदेश जोड़ें"
+    ,"companyAttachmentMetadata": "अटैचमेंट मेटाडेटा"
+    ,"companySaveMessage": "संदेश सहेजें"
+    ,"draftStatus": "ड्राफ्ट"
+    ,"pendingReviewStatus": "समीक्षा लंबित"
+    ,"publishedStatus": "प्रकाशित"
+    ,"rejectedStatus": "अस्वीकृत"
+    ,"companySupportHistoryNotice": "टिकट स्थानीय रूप से सहेजे जाते हैं। कोई बाहरी टिकट नहीं खोला गया है।"
+    ,"companyConversation": "बातचीत"
+    ,"companySupportDemo": "सहायता डेमो"
+    ,"companyStartReview": "समीक्षा शुरू करें"
+    ,"companyAdvanceStatus": "स्थिति आगे बढ़ाएँ"
+    ,"companyOpenStatus": "खुला"
+    ,"companyInProgressStatus": "प्रगति में"
+    ,"companyResolvedStatus": "हल किया गया"
+    ,"companyClosedStatus": "बंद"
+    ,"companyLocalTicketNotice": "आपका स्थानीय कंपनी सहायता टिकट समीक्षा के लिए तैयार है।"
+    ,"companyLabel": "कंपनी"
+    ,"workforceActiveEmployees": "सक्रिय कर्मचारी"
+    ,"workforceActiveJobs": "सक्रिय काम"
+    ,"workforceHighPriorityJobs": "उच्च प्राथमिकता वाले काम"
+    ,"workforceClosedJobs": "बंद काम"
+    ,"workforceOperationsWorkflow": "ऑपरेशंस वर्कफ़्लो"
+    ,"workforceSearchHint": "नाम, कर्मचारी आईडी या शाखा खोजें"
+    ,"workforceActiveOnly": "केवल सक्रिय कर्मचारी"
+    ,"workforceNoEmployees": "इन फ़िल्टर से कोई कर्मचारी नहीं मिला।"
+    ,"workforceAddEmployee": "कर्मचारी जोड़ें"
+    ,"workforceFullName": "पूरा नाम"
+    ,"workforceFullNameRequired": "पूरा नाम दर्ज करें"
+    ,"workforceDesignation": "पदनाम"
+    ,"workforceDesignationRequired": "पदनाम दर्ज करें"
+    ,"workforceSaveEmployee": "कर्मचारी सेव करें"
+    ,"workforceEditEmployee": "कर्मचारी संपादित करें"
+    ,"workforceBranch": "शाखा"
+    ,"workforceSaveChanges": "बदलाव सेव करें"
+    ,"workforceApproveClose": "अनुमोदित करके काम बंद करें"
+    ,"workforceReassignTechnician": "तकनीशियन फिर सौंपें"
+    ,"workforceAssignTechnician": "तकनीशियन सौंपें"
+    ,"workforceCustomerLocation": "ग्राहक और स्थान"
+    ,"workforceServiceEquipment": "सेवा और उपकरण"
+    ,"workforceSchedulePriority": "शेड्यूल और प्राथमिकता"
+    ,"workforceRequiredSkills": "आवश्यक कौशल"
+    ,"workforceInstructions": "निर्देश"
+    ,"workforceProgressUpdate": "प्रगति अपडेट"
+    ,"workforceAssignedTechnicians": "सौंपे गए तकनीशियन"
+    ,"workforceUnassigned": "असाइन नहीं किया गया"
+    ,"workforceStatusTimeline": "स्थिति समयरेखा"
+    ,"workforceCheckIn": "चेक इन"
+    ,"workforceAttendanceRecords": "उपस्थिति रिकॉर्ड"
+    ,"workforceTrackedJobs": "ट्रैक किए गए काम"
+    ,"workforceCompletedJobs": "पूरे किए गए काम"
+    ,"workforceCompletionRate": "पूरा होने की दर"
+    ,"workforcePendingWorkload": "लंबित कार्यभार"
+    ,"workforceTechnicianWorkload": "तकनीशियन कार्यभार"
+    ,"workforceCompleted": "पूरे"
+    ,"workforcePending": "लंबित"
+    ,"workforceJobs": "काम"
+    ,"workforcePriority": "प्राथमिकता"
+    ,"workforceAssignedJobs": "सौंपे गए कार्य"
+    ,"workforceNoAssignedJobs": "आपको कोई कार्य नहीं सौंपा गया है।"
+    ,"workforceProgress": "प्रगति"
+    ,"workforceAccept": "स्वीकार करें"
+    ,"workforceReject": "अस्वीकार करें"
+    ,"workforceStartWork": "काम शुरू करें"
+    ,"workforceUpdateProgress": "प्रगति अपडेट करें"
+    ,"workforceSubmitReport": "रिपोर्ट जमा करें"
+    ,"workforceRejectJob": "कार्य अस्वीकार करें"
+    ,"workforceRejectionReason": "अस्वीकृति का कारण"
+    ,"workforceConfirmRejection": "अस्वीकृति की पुष्टि करें"
+    ,"workforceProgressDetails": "प्रगति का विवरण"
+    ,"workforceDescribeProgress": "अब तक पूरे हुए काम का विवरण दें"
+    ,"workforceSaveProgress": "प्रगति सेव करें"
+    ,"workforceCompletionReport": "पूर्णता रिपोर्ट जमा करें"
+    ,"workforceDiagnosticFindings": "निदान निष्कर्ष"
+    ,"workforceServiceNotes": "सेवा नोट्स"
+    ,"workforceDemoNotice": "स्थानीय डेमो वर्कफोर्स डेटा। असाइनमेंट, उपस्थिति और अनुमोदन की कार्रवाइयां बैकएंड से जुड़ी नहीं हैं।"
+    ,"workforceNewRequest": "नया अनुरोध"
+    ,"workforceAssigned": "असाइन किया गया"
+    ,"workforceAccepted": "स्वीकार किया गया"
+    ,"workforceOnTheWay": "रास्ते में"
+    ,"workforceArrived": "पहुंच गया"
+    ,"workforceWorkStarted": "काम शुरू"
+    ,"workforceInProgress": "काम जारी"
+    ,"workforceOnHold": "रुका हुआ"
+    ,"workforceAwaitingParts": "पुर्जों की प्रतीक्षा"
+    ,"workforceAwaitingCustomer": "ग्राहक की प्रतीक्षा"
+    ,"workforceCompletedStatus": "पूरा हुआ"
+    ,"workforceAwaitingApproval": "अनुमोदन की प्रतीक्षा"
+    ,"workforceClosed": "बंद"
+    ,"workforceCancelled": "रद्द"
+  }
