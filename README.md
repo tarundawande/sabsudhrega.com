@@ -1,4 +1,4 @@
-# sabsudhrega_frontend
+# sabsudhrega.com
 
 SabSudhrega is a requirement-driven service marketplace. The [marketplace business rules](SABSUDHREGA_MARKETPLACE_BUSINESS_RULES.md) govern all customer, professional, booking, communication and backend changes. Review this contract before adding public fields or conversion actions.
 
